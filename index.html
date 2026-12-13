@@ -1,503 +1,630 @@
 <!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vztrajnost ideologij</title>
+<meta name="claude:search" content="Spletna stran s celotnim slovenskim besedilom eseja o tem, zakaj ideologije vztrajajo, zakaj ljudje molčijo in kako se ideologije spreminjajo. Bralec se po osmih poglavjih premika z vrstico povezav, prebere model petih vlog v tabeli in seznam literature. Na vrhu je ilustracija branjevčeve izložbe z geslom, po Havlovi prispodobi; besedilo je postavljeno kot dolgo branje.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141012);--ink:light-dark(#1c1416,#ece6e7);--mute:light-dark(#6b5d60,#a8999c);--line:light-dark(#e6dcdd,#3a2f32);--soft:light-dark(#f7f1f1,#1f181a);--red:#d7263d;--ox:#3b0f1c;--head:light-dark(#3b0f1c,#ffffff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Serif 4",Georgia,serif;overflow-x:clip}
+h1,h2,h3,h4,nav,th,.core b{font-family:Archivo,"Helvetica Neue",Arial,sans-serif}
+.band{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
 
-<html lang="sl"><head><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-759FXHN16D"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+<style>
+header{background:var(--ox);color:#fff;padding-block:clamp(32px,5vw,72px)}
+.hero{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+header h1{font-size:clamp(36px,5.4vw,58px);line-height:1.05;margin:0 0 18px;font-weight:800;letter-spacing:-.01em}
+header .sub{font-size:clamp(18px,2vw,22px);line-height:1.4;color:#f3d9dd;margin:0 0 26px;font-style:italic}
+header .quote{border-left:3px solid var(--red);padding-left:16px;color:#f0e4e6;font-size:16px;margin:0}
+header svg{width:100%;height:auto;display:block}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band">
+ <div class="hero">
+  <div>
+   <h1>Vztrajnost ideologij</h1>
+   <p class="sub">Kako prepričanja preživijo, zakaj ljudje molčijo in kako se ideologije spreminjajo</p>
+   <p class="quote">Branjevec v izložbo postavi geslo, ki ga nihče ne bere. Njegovo pravo sporočilo je »Sem poslušen«. Prispodoba Václava Havla, s katero se esej začne in konča.</p>
+  </div>
+  <svg viewBox="0 0 640 460" role="img" aria-label="Branjevčeva izložba z zabojčki zelenjave in napisom »Proletarci vseh dežel, združite se!«">
+   <defs>
+    <linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a4a5c"/><stop offset="1" stop-color="#14262f"/></linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9ddd0"/><stop offset="1" stop-color="#cdbba8"/></linearGradient>
+   </defs>
+   <rect x="20" y="20" width="600" height="420" fill="url(#wall)"/>
+   <rect x="20" y="420" width="600" height="20" fill="#8f7d6b"/>
+   <!-- napis trgovine -->
+   <rect x="70" y="38" width="500" height="44" rx="3" fill="#5a1626"/>
+   <text x="320" y="68" text-anchor="middle" fill="#f5e9da" font-family="Archivo,Arial,sans-serif" font-weight="700" font-size="22" letter-spacing="2">SADJE · ZELENJAVA</text>
+   <!-- markiza -->
+   <path d="M44 96h552l-16 52H60z" fill="#f4efe7"/>
+   <g fill="#d7263d"><path d="M44 96h46l-6 52H60z"/><path d="M136 96h46l-3 52h-46z"/><path d="M228 96h46v52h-46z"/><path d="M320 96h46l3 52h-46z"/><path d="M412 96h46l6 52h-46z"/><path d="M504 96h46l10 52h-46z"/></g>
+   <path d="M60 148h520" stroke="#9b1b30" stroke-width="3"/>
+   <path d="M60 148q23 14 46 0q23 14 46 0q23 14 46 0q23 14 46 0q23 14 46 0q23 14 46 0q23 14 46 0q23 14 46 0q23 14 46 0q23 14 46 0q23 14 40 0" fill="#d7263d"/>
+   <!-- izložba -->
+   <rect x="58" y="170" width="380" height="236" fill="#4a3a2e"/>
+   <rect x="70" y="182" width="356" height="212" fill="url(#gl)"/>
+   <path d="M70 182l140 0l-90 212h-50z" fill="#ffffff" opacity=".07"/>
+   <!-- napis v izložbi -->
+   <g transform="rotate(-2 250 236)">
+    <rect x="118" y="204" width="264" height="66" fill="#fbf7ef"/>
+    <rect x="118" y="204" width="264" height="66" fill="none" stroke="#d7263d" stroke-width="3"/>
+    <text x="250" y="232" text-anchor="middle" fill="#b0122a" font-family="Archivo,Arial,sans-serif" font-weight="800" font-size="17">PROLETARCI VSEH DEŽEL,</text>
+    <text x="250" y="256" text-anchor="middle" fill="#b0122a" font-family="Archivo,Arial,sans-serif" font-weight="800" font-size="17">ZDRUŽITE SE!</text>
+   </g>
+   <!-- zabojčki -->
+   <g>
+    <rect x="84" y="330" width="104" height="56" fill="#b98a55"/><path d="M84 346h104M84 366h104" stroke="#8a6338" stroke-width="3"/>
+    <g fill="#d7263d"><circle cx="100" cy="326" r="13"/><circle cx="124" cy="322" r="14"/><circle cx="150" cy="326" r="13"/><circle cx="174" cy="324" r="12"/><circle cx="112" cy="312" r="12"/><circle cx="138" cy="308" r="12"/><circle cx="162" cy="311" r="11"/></g>
+    <g fill="#f3a3ad" opacity=".7"><circle cx="96" cy="322" r="3"/><circle cx="120" cy="317" r="3"/><circle cx="146" cy="322" r="3"/></g>
+    <rect x="200" y="330" width="104" height="56" fill="#b98a55"/><path d="M200 346h104M200 366h104" stroke="#8a6338" stroke-width="3"/>
+    <g fill="#7fae4a"><circle cx="222" cy="318" r="19"/><circle cx="254" cy="314" r="21"/><circle cx="284" cy="320" r="18"/></g>
+    <g fill="none" stroke="#5e8a32" stroke-width="2"><path d="M222 304q-8 14 0 28M254 298q-9 16 0 32M284 307q-7 13 0 26"/></g>
+    <rect x="316" y="330" width="96" height="56" fill="#b98a55"/><path d="M316 346h96M316 366h96" stroke="#8a6338" stroke-width="3"/>
+    <g fill="#f08a24"><path d="M326 328l40-22l4 8z"/><path d="M334 330l44-18l3 9z"/><path d="M346 331l50-14l2 9z"/><path d="M360 331l46-10l1 9z"/></g>
+    <g stroke="#6b9a3a" stroke-width="3"><path d="M366 306l8-10M378 312l9-9M396 317l10-7M406 321l9-4"/></g>
+   </g>
+   <!-- vrata -->
+   <rect x="458" y="170" width="132" height="236" fill="#4a3a2e"/>
+   <rect x="470" y="182" width="108" height="224" fill="#5a1626"/>
+   <rect x="482" y="196" width="84" height="110" fill="url(#gl)"/>
+   <circle cx="560" cy="330" r="5" fill="#e0c27a"/>
+   <rect x="488" y="232" width="72" height="26" fill="#fbf7ef"/>
+   <text x="524" y="250" text-anchor="middle" fill="#3b0f1c" font-family="Archivo,Arial,sans-serif" font-weight="700" font-size="13">ODPRTO</text>
+   <rect x="20" y="406" width="600" height="14" fill="#a89380"/>
+  </svg>
+ </div>
+</header>
 
-  gtag('config', 'G-759FXHN16D');
-</script><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Interaktivna matematična analiza slovenskega Lota: verjetnost dobitka, delitev Šestice, pričakovana vrednost in ROI." name="description"/><title>Loto: koliko stane upanje? · Interaktivna analiza</title><style>
-:root{--bg:#0b1120;--panel:#141e31;--panel2:#1b2940;--ink:#eef4ff;--muted:#afc0d6;--line:#304158;--gold:#f2c66d;--blue:#87baff;--red:#ff9494;--green:#78dcc5}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 90% 0%,#22365a 0%,transparent 34%),var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}a{color:var(--blue)}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(2.65rem,7vw,5rem);line-height:1.04;letter-spacing:-.055em;max-width:950px}h2{font-size:clamp(1.65rem,3.2vw,2.45rem);line-height:1.22;letter-spacing:-.035em}h3{font-size:1.17rem}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}header{padding:28px 0 84px}nav{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:88px}nav .brand{font-weight:800;letter-spacing:.1em;color:var(--gold)}nav a{text-decoration:none;font-size:.88rem}.eyebrow{font-size:.83rem;text-transform:uppercase;letter-spacing:.18em;color:var(--gold);font-weight:750}.lead{font-size:1.25rem;max-width:700px;color:#d9e5f6}.pill{display:inline-block;border:1px solid #6e5b3d;border-radius:99px;padding:6px 13px;color:var(--gold);font-size:.85rem}.hero-number{margin-top:35px;border-left:3px solid var(--gold);padding-left:24px}.hero-number strong{font-size:clamp(2rem,5vw,3.5rem);display:block;line-height:1.1;color:var(--gold)}main section{padding:30px 0 65px;border-top:1px solid var(--line)}p,li{color:#d1dced}ul{padding-left:23px}.statgrid,.grid2,.grid3{display:grid;gap:15px}.statgrid{grid-template-columns:repeat(3,1fr)}.grid2{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:repeat(3,1fr)}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:23px}.card strong.big{font-size:clamp(1.35rem,2.8vw,2rem);font-variant-numeric:tabular-nums;line-height:1.25;display:block;margin:6px 0}.dim,.tiny{color:var(--muted)}.tiny{font-size:.83rem}.label{font-size:.89rem;color:var(--muted);font-weight:650}.math{background:#0d182b;border:1px solid var(--line);border-radius:12px;padding:16px 20px;font-size:clamp(.9rem,2.1vw,1.13rem);overflow:auto;color:#f8dc9e}.panel{background:var(--panel);padding:clamp(17px,3vw,28px);border-radius:22px;border:1px solid var(--line);margin-top:20px}.field{margin-bottom:25px}.field-head{display:flex;justify-content:space-between;gap:16px;align-items:baseline}.field-head strong{font-variant-numeric:tabular-nums;color:var(--gold)}.hint{font-size:.87rem;line-height:1.5;color:var(--muted);margin:4px 0 11px}input[type=range]{width:100%;accent-color:var(--gold);cursor:pointer}input[type=number]{width:100%;border:1px solid #536985;border-radius:10px;color:var(--ink);background:#0d1728;padding:10px 11px;font:inherit}label{display:block}input:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}.toggle{display:flex;gap:10px;align-items:center;cursor:pointer}.toggle input{accent-color:var(--gold);width:19px;height:19px}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:550px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line)}th{font-size:.85rem;color:var(--muted)}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}td input{max-width:160px;margin-left:auto}.metric{font-size:2.4rem;letter-spacing:-.045em;font-weight:800;line-height:1.17;font-variant-numeric:tabular-nums}.negative{color:var(--red)}.positive{color:var(--green)}.barrow{margin:17px 0}.barlabel{display:flex;justify-content:space-between;font-size:.91rem;gap:12px}.bartrack{height:13px;background:#0b1525;border-radius:20px;overflow:hidden;margin-top:7px}.barfill{height:100%;background:var(--blue);border-radius:20px;min-width:0}.divider{border:0;border-top:1px solid var(--line);margin:25px 0}.btn{border:1px solid #667994;background:transparent;color:var(--ink);padding:11px 17px;border-radius:10px;cursor:pointer;font:inherit;font-weight:600}.btn:hover{background:#26374f}.note{padding:16px 19px;border-radius:12px;background:#22314a;border-left:3px solid var(--gold);color:#dde9f6}.fixed{display:flex;justify-content:space-between;gap:10px;align-items:center;background:#101b2c;border:1px solid var(--line);padding:14px 17px;border-radius:10px}.fixed strong{color:var(--gold)}footer{padding:40px 0 65px;border-top:1px solid var(--line);color:var(--muted)}@media(max-width:760px){nav{margin-bottom:60px}.statgrid,.grid2,.grid3{grid-template-columns:1fr}header{padding-bottom:55px}.metric{font-size:2rem}.field-head{align-items:flex-start;flex-direction:column;gap:1px}}@media print{body{background:white;color:#111}p,li,.dim,.tiny{color:#333}.panel,.card{background:white;color:#111;border-color:#aaa}nav{margin-bottom:20px}header{padding-bottom:25px}}
-</style><script>window.MathJax={tex:{displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script><script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script><style>
-/* Accessible, touch-friendly help controls */
-.info-wrap{display:inline-flex;position:relative;vertical-align:middle;margin-inline-start:7px;z-index:1}
-.info-trigger{width:26px;height:26px;min-width:26px;border-radius:50%;border:1px solid #7194bd;background:#213550;color:#e8f2ff;font-size:.87rem;font-weight:800;line-height:1;cursor:pointer;touch-action:manipulation}
-.info-trigger:hover,.info-trigger:focus-visible,.info-trigger[aria-expanded=true]{background:#eac477;color:#102034;border-color:#eac477}
-.info-bubble{position:absolute;display:none;z-index:12;left:50%;bottom:calc(100% + 11px);transform:translateX(-50%);width:min(310px,75vw);padding:12px 14px;border-radius:12px;border:1px solid #6d87a7;background:#243a56;box-shadow:0 10px 28px #0009;color:#f5f9ff;font-weight:400;font-size:.86rem;line-height:1.5;text-align:left;white-space:normal;pointer-events:none}
-.info-wrap:hover .info-bubble,.info-wrap:focus-within .info-bubble,.info-wrap.is-open .info-bubble{display:block}
-.math{font-size:1rem;text-align:center;max-width:100%;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
-.math mjx-container{max-width:100%;margin:7px auto!important;min-width:min-content}
-.field-head label,.card .label{display:inline-block}
-@media(max-width:760px){
- body{font-size:15px;line-height:1.58} .wrap{width:calc(100% - 28px)}
- header{padding-top:18px;padding-bottom:40px}nav{margin-bottom:45px;flex-wrap:wrap;gap:10px}nav a{min-height:44px;display:flex;align-items:center}
- h1{font-size:clamp(2.25rem,12vw,4rem)}h2{font-size:clamp(1.55rem,7vw,2.25rem)}.lead{font-size:1.06rem}
- main section{padding:29px 0 43px}.card{padding:17px;border-radius:14px}.panel{padding:17px 13px;border-radius:16px}
- .grid2,.grid3,.statgrid{grid-template-columns:minmax(0,1fr)}.math{padding:13px 10px;font-size:.82rem}
- .field-head{gap:7px}.field-head strong{font-size:1.1rem}.field{margin-bottom:28px}
- input[type=range]{min-height:44px;touch-action:pan-y}input[type=number]{min-height:46px;font-size:16px}
- .btn{min-height:48px;width:100%}.toggle{align-items:flex-start;min-height:44px;gap:12px}
- .toggle input{flex-shrink:0;margin-top:5px}.fixed{flex-wrap:wrap}
- /* Mobile tables are stacked cards with full-size tap targets */
- .tablewrap{overflow:visible}table{min-width:0;display:block}thead{display:none}tbody{display:grid;gap:10px}tr{display:grid;grid-template-columns:1fr 1fr;gap:7px;align-items:center;padding:14px;border:1px solid var(--line);border-radius:13px;background:#101b2e}
- td{padding:4px 0;border:0}td:first-child{font-weight:700;font-size:1.1rem}td:nth-child(2){text-align:right}td:last-child{grid-column:1/-1}td:last-child:before{content:'Dobitek na kombinacijo (€)';display:block;text-align:left;font-size:.8rem;color:var(--muted);margin-bottom:5px}td input{max-width:none;width:100%}
- .barlabel{font-size:.84rem}.barlabel span{max-width:70%}.info-bubble{position:fixed;left:14px;right:14px;top:auto;bottom:calc(16px + env(safe-area-inset-bottom));transform:none;width:auto;max-height:45dvh;overflow:auto;box-shadow:0 0 0 100vmax #0005,0 12px 45px #000a;pointer-events:auto}
- .info-wrap{position:static}.info-wrap.is-open{z-index:90}.metric{font-size:1.85rem}
-}
-@media(max-width:390px){.wrap{width:calc(100% - 22px)}.panel{padding:14px 11px}.card strong.big{overflow-wrap:anywhere;font-size:1.55rem}.math{font-size:.72rem}.statgrid .big{font-size:1.6rem}}
-@media(hover:none){.info-wrap:hover:not(.is-open) .info-bubble{display:none}.info-wrap:focus-within .info-bubble{display:none}.info-wrap.is-open .info-bubble{display:block}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style><style>
-.prize-feature{display:grid;grid-template-columns:minmax(240px,.85fr) minmax(0,1.15fr);gap:24px;align-items:center;background:linear-gradient(120deg,#182943,#111d31);border:1px solid #46607c;border-left:4px solid var(--gold);border-radius:17px;padding:24px;margin:22px 0 30px}
-.prize-feature p{margin:0}.prize-overline{display:block;letter-spacing:.055em;color:var(--gold);font-size:.76rem;font-weight:800}.prize-grand{display:block;font-size:clamp(1.75rem,3vw,2.6rem);line-height:1.25;margin:12px 0 6px;color:var(--ink);font-variant-numeric:tabular-nums}.prize-subtitle{display:block;color:var(--muted);font-size:.88rem}.prize-examples{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0 24px}.prize-example{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:15px;display:flex;flex-direction:column;gap:5px}.prize-kind{color:var(--gold);font-size:.9rem;font-weight:800}.prize-example strong{font-size:clamp(1.06rem,1.5vw,1.4rem);overflow-wrap:anywhere;font-variant-numeric:tabular-nums}.prize-example small{color:var(--muted);font-size:.75rem}
-@media(max-width:760px){.prize-feature{grid-template-columns:minmax(0,1fr);padding:18px;gap:15px}.prize-examples{grid-template-columns:repeat(2,minmax(0,1fr))}.prize-example{padding:13px}}
-@media(max-width:390px){.prize-examples{grid-template-columns:minmax(0,1fr)}}
-</style><style>
-.prize-tablewrap{margin:18px 0 24px}
-.prize-table{width:100%;min-width:0;border-collapse:separate;border-spacing:0;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.prize-table thead th{background:#101b2d;color:#b7c7dc;font-size:.82rem;text-transform:uppercase;letter-spacing:.04em;padding:14px 16px;border-bottom:1px solid var(--line)}
-.prize-table tbody td{padding:16px;border-bottom:1px solid rgba(48,65,88,.75)}
-.prize-table tbody tr:last-child td{border-bottom:0}
-.prize-table tbody td:first-child{font-weight:800;color:var(--gold)}
-.prize-table tbody td:nth-child(2){font-weight:800;font-size:1.07rem;color:var(--ink)}
-.prize-table tbody td:last-child{color:var(--muted)}
-.panel-actions{display:flex;justify-content:flex-start;gap:12px;align-items:center;margin-top:18px;flex-wrap:wrap}
-@media(max-width:760px){.panel-actions .btn{width:100%}}
-</style><style>
-/* Detailed EV ledger: horizontal scrolling on smaller devices instead of broken cell stacking */
-.detailed-tablewrap{overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:15px;margin-top:20px}
-.detailed-table{min-width:1060px;width:100%;border-collapse:collapse}
-.detailed-table th,.detailed-table td{padding:13px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
-.detailed-table th.num,.detailed-table td.num{text-align:right}
-.detailed-table thead th{background:#0f1b2f;vertical-align:bottom;line-height:1.35;font-size:.81rem}
-.detailed-table thead th:nth-child(1){min-width:115px}.detailed-table thead th:nth-child(2){min-width:170px}.detailed-table thead th:nth-child(3){min-width:185px}.detailed-table thead th:nth-child(4){min-width:210px}.detailed-table thead th:nth-child(5){min-width:230px}
-.detailed-table input{width:150px;max-width:100%;font-size:.96rem;text-align:right}
-.detailed-table .computed-value{font-variant-numeric:tabular-nums;white-space:nowrap}
-.detailed-table tfoot th{border-top:2px solid #6882a6;color:var(--gold);background:#192a43;font-weight:800}
-.detailed-table tfoot th:last-child{color:var(--ink);font-size:1.14rem;white-space:nowrap}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-@media(max-width:760px){.detailed-table{display:table;min-width:1060px}.detailed-table thead{display:table-header-group}.detailed-table tbody{display:table-row-group}.detailed-table tfoot{display:table-footer-group}.detailed-table tr{display:table-row;background:transparent;border:0;padding:0}.detailed-table td{display:table-cell;padding:12px 14px;border-bottom:1px solid var(--line);font-size:.92rem}.detailed-table td:first-child{font-size:.95rem}.detailed-table td:nth-child(2){text-align:right}.detailed-table td:last-child{grid-column:auto}.detailed-table td:last-child:before{display:none}.detailed-table td input{width:140px;max-width:140px}.detailed-table th{display:table-cell}.detailed-tablewrap{position:relative}.detailed-tablewrap::after{content:none}}
-</style><style>
-/* Popover displayed in document viewport so wide table cannot crop it. */
-.detailed-table .info-wrap .info-bubble{display:none!important}
-#floatingTableHelp{position:fixed;z-index:999999;display:none;width:min(420px,calc(100vw - 28px));max-height:min(55vh,340px);overflow:auto;border:1px solid #82a3cc;border-radius:13px;padding:14px 17px;background:#263d5c;color:#f4f8ff;box-shadow:0 14px 45px rgba(0,0,0,.65);font-size:14px;line-height:1.55;text-align:left;white-space:normal;pointer-events:none}
-#floatingTableHelp.is-visible{display:block}
-@media(max-width:760px){#floatingTableHelp{bottom:calc(12px + env(safe-area-inset-bottom));left:14px!important;top:auto!important;max-height:45dvh;pointer-events:auto}}
-.detailed-table td.computed-value,.detailed-table tfoot .num{font-variant-numeric:tabular-nums;white-space:nowrap}
-</style><style>.linked-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:22px 0}.linked-controls .field{margin-bottom:0}.linked-controls .field-head{align-items:flex-start;flex-direction:column;gap:3px}.linked-controls .field-head strong{color:var(--gold)}@media(max-width:760px){.linked-controls{grid-template-columns:1fr;gap:23px}}</style><style>.c-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:18px;margin:18px 0;background:#101b2d;border:1px solid var(--line);border-radius:15px}.c-controls .field{margin:0}.c-controls .field-head{display:block}.c-controls label{font-size:.87rem;font-weight:700}.c-controls input{margin-top:9px}@media(max-width:760px){.c-controls{grid-template-columns:1fr;gap:22px}}</style><style>
-/* Keep the selected slider value visually separate from its label. */
-.c-controls .field-head{display:flex;flex-direction:column;align-items:flex-start;gap:7px}
-.c-controls .field-head label,.linked-controls .field-head label{display:block;max-width:100%}
-.c-controls .field-head strong,.linked-controls .field-head strong{display:block;max-width:100%;margin-top:3px;font-variant-numeric:tabular-nums}
-</style><style id="consistent-slider-layout">
-/* Identical slider layout in all calculator sections. */
-.linked-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:start;margin:22px 0 26px}
-.linked-controls .field{min-width:0;margin:0;display:flex;flex-direction:column;align-items:stretch}
-.linked-controls .field-head{display:flex;flex-direction:column;align-items:flex-start;gap:9px;margin-bottom:0}
-.linked-controls .field-head label{display:block;width:100%;max-width:100%;font-weight:650;line-height:1.4}
-.linked-controls .field-head strong{display:block;margin:0;color:var(--gold);font-size:1.1rem;font-weight:750;line-height:1.4;font-variant-numeric:tabular-nums}
-.linked-controls .field>.hint{margin:9px 0 14px;line-height:1.55}
-.linked-controls .field>input[type=range]{display:block;width:100%;margin:0;min-height:25px}
-.linked-controls .field>input[type=range]+.hint{margin:14px 0 0}
-@media(max-width:760px){.linked-controls{grid-template-columns:minmax(0,1fr);gap:25px}.linked-controls .field>input[type=range]{min-height:44px}}
-</style><style>
-.fund-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0}.fund-stats .big{overflow-wrap:anywhere}.fund-stats .hint{margin:7px 0 0}.fund-breakdown{display:grid;gap:15px;margin:23px 0}.fund-row-head{display:flex;justify-content:space-between;gap:12px;margin-bottom:5px}.fund-row-head strong{font-variant-numeric:tabular-nums}.fund-amounts{border:1px solid var(--line);background:#101b2e;border-radius:13px;padding:16px 18px;margin-bottom:20px}.fund-amounts p{margin:0 0 10px}.fund-amounts p:last-child{margin:0}@media(max-width:760px){.fund-stats{grid-template-columns:1fr}.fund-row-head{font-size:.9rem}.fund-amounts{padding:13px}}
-</style><style>
-/* Linked inputs are presented as a single visual control unit. */
-.controls-frame{padding:clamp(15px,2.3vw,25px);border:1px solid #3a506d;border-radius:17px;background:#0e1a2e;margin:18px 0 23px}
-.controls-frame .linked-controls{margin:0 0 10px;padding:0;border:0;background:transparent}
-.controls-action-row{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding-top:15px;border-top:1px solid #2c405a}
-.controls-action-row .toggle{margin:0;flex:1 1 320px}
-.controls-action-row .btn{flex:0 0 auto;white-space:nowrap}
-@media(max-width:760px){.controls-frame{padding:15px 13px}.controls-action-row{align-items:stretch}.controls-action-row .toggle{flex:1 1 100%}.controls-action-row .btn{width:100%}}
-</style><style>
-.fund-story-intro{margin:18px 0 0;color:#d1dced}
-.fund-story-card{display:flex;flex-direction:column;gap:8px;min-width:0}
-.fund-story-card .label{font-size:1rem;color:var(--ink);font-weight:750;line-height:1.4}
-.fund-story-card .big{margin:5px 0 0;font-size:clamp(2rem,3vw,2.7rem)}
-.fund-step{font-weight:800;font-size:.76rem;text-transform:uppercase;letter-spacing:.095em;color:var(--gold)}
-.fund-example{margin:0;font-size:.97rem;color:var(--ink)}
-.fund-story-card .hint{margin:4px 0 0;line-height:1.55}
-@media(max-width:760px){.fund-story-card{gap:7px}}
-</style><style>.carry-details{margin:16px 0 22px;padding:14px 17px;border:1px solid var(--line);border-radius:13px;background:#101b2e}.carry-details summary{cursor:pointer;font-weight:750;color:var(--gold)}.carry-details[open] summary{margin-bottom:12px}.carry-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.carry-item{font-size:.85rem;color:var(--muted)}.carry-item input{display:block;width:100%;margin-top:6px;padding:10px;border:1px solid #536985;border-radius:9px;background:#0d1728;color:var(--ink);font:inherit}@media(max-width:760px){.carry-grid{grid-template-columns:1fr}.carry-item input{font-size:16px;min-height:44px}}</style><style id="fit-prize-table">
-/* Fit all five columns inside the calculator on desktop. */
-.table-scroll-hint{display:none}
-@media(max-width:1000px){.table-scroll-hint{display:block}}
-.detailed-tablewrap{width:100%;max-width:100%;min-width:0;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#87baff #0f1b2f}
-.detailed-table{width:100%;min-width:0;table-layout:fixed;border-collapse:collapse}
-.detailed-table thead th:nth-child(1){width:13%;min-width:0}
-.detailed-table thead th:nth-child(2){width:16%;min-width:0}
-.detailed-table thead th:nth-child(3){width:22%;min-width:0}
-.detailed-table thead th:nth-child(4){width:22%;min-width:0}
-.detailed-table thead th:nth-child(5){width:27%;min-width:0}
-.detailed-table th,.detailed-table td{padding:12px 9px;overflow-wrap:anywhere}
-.detailed-table th{font-size:.79rem}
-.detailed-table td.num{font-size:clamp(.78rem,1.1vw,.95rem);font-variant-numeric:tabular-nums;white-space:nowrap}
-.detailed-table tfoot th:last-child{font-size:1rem;white-space:normal;overflow-wrap:anywhere}
-@media(max-width:1000px){
- .detailed-table{min-width:940px;table-layout:fixed}
- .detailed-tablewrap{overscroll-behavior-x:contain}
-}
-</style><style id="compact-carry-sliders">
-.carry-grid{gap:14px}
-.carry-item{min-width:0;border:1px solid #31445f;border-radius:12px;background:#14233a;padding:12px 13px;display:flex;flex-direction:column;gap:5px}
-.carry-item>label:first-child{font-weight:750;color:var(--ink)}
-.carry-amount{color:var(--gold);font-variant-numeric:tabular-nums;font-size:1.03rem}
-.carry-item .carry-mini-slider{width:100%;height:22px;min-height:22px;margin:2px 0 6px;accent-color:var(--gold)}
-.carry-item .carry-exact-label{color:var(--muted);font-size:.77rem}
-.carry-item .carry-manual{font-size:.91rem;min-height:36px;margin:0;padding:6px 9px;color:var(--ink);background:#0d1728}
-@media(max-width:760px){.carry-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.carry-item .carry-mini-slider{min-height:34px}}
-@media(max-width:460px){.carry-grid{grid-template-columns:1fr}}
-</style><style>
-.other-sharing{margin-top:27px;padding-top:20px;border-top:1px solid var(--line)}
-.other-sharing h4{margin:0 0 9px;font-size:1.13rem}
-.share-detail{border:1px solid var(--line);border-radius:12px;background:#101b2d;margin:10px 0;overflow:hidden}
-.share-detail summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 17px;font-weight:700;min-height:48px}
-.share-detail summary::-webkit-details-marker{display:none}.share-detail summary::after{content:'+';color:var(--gold);font-size:1.35rem;line-height:1}
-.share-detail[open] summary::after{content:'−'}.share-detail[open] summary{border-bottom:1px solid var(--line)}
-.share-detail .share-content{padding:15px 17px}.share-detail .share-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.share-detail .share-stat{padding:13px;background:var(--panel);border:1px solid var(--line);border-radius:10px;min-width:0}
-.share-detail .share-stat span{display:block;color:var(--muted);font-size:.81rem;line-height:1.35}
-.share-detail .share-stat strong{display:block;font-size:clamp(1.1rem,2vw,1.5rem);color:var(--gold);margin-top:8px;overflow-wrap:anywhere}
-@media(max-width:760px){.share-detail .share-stats{grid-template-columns:1fr}.share-detail summary{padding:14px}}
-</style><style>
-/* Privzeto zaprte povezane nastavitve v razdelkih B–E. */
-.calculator-settings-details{margin:18px 0 23px;border:1px solid #3a506d;border-radius:17px;background:#0e1a2e;overflow:visible}
-.calculator-settings-details>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px 22px;color:var(--gold);font-weight:750;min-height:54px}
-.calculator-settings-details>summary::-webkit-details-marker{display:none}
-.calculator-settings-details>summary::after{content:'+';font-size:1.4rem;line-height:1}
-.calculator-settings-details[open]>summary::after{content:'−'}
-.calculator-settings-details[open]>summary{border-bottom:1px solid #2c405a}
-.calculator-settings-details .controls-frame{margin:0;border:0;border-radius:0;background:transparent;}
-@media(max-width:760px){.calculator-settings-details>summary{padding:15px 13px}}
-</style><style id="mobile-safe-sliders">
-/* On touch devices, a deliberate tap on 'Uredi drsnik' is required before dragging.
-   Touches on locked tracks pass through to normal vertical page scrolling. */
-.mobile-slider-enable{display:none}
-@media (pointer:coarse){
-  input[type="range"].touch-slider-locked{pointer-events:none!important;touch-action:pan-y!important;opacity:.76}
-  input[type="range"].touch-slider-active{pointer-events:auto!important;touch-action:none!important;opacity:1}
-  .mobile-slider-enable{display:inline-flex;align-items:center;justify-content:center;gap:6px;margin:9px 0 13px;padding:8px 13px;min-height:44px;border:1px solid #6a87ac;border-radius:9px;background:#203652;color:#f4f7ff;font:600 .87rem system-ui,-apple-system,sans-serif;cursor:pointer}
-  .mobile-slider-enable:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-  .mobile-slider-enable.is-active{background:var(--gold);color:#132033;border-color:var(--gold)}
-}
-</style></head><body><header class="wrap"><nav><span class="brand">LOTO / MATEMATIKA</span><a href="#kalkulator">Odpri kalkulator ↓</a></nav><div class="eyebrow">Informacije za potencialne igralce</div><h1>Koliko stane <span style="color:var(--gold)">upanje?</span></h1><p class="lead">Loto omogoča izjemen dobitek za majhno vplačilo. A možnost zmage, delitev nagrad in pričakovana izguba povedo povsem drugo zgodbo.</p><span class="pill">Slovenski Loto · osnovna igra brez Loto plus in Jokerja</span><div class="hero-number"><span class="dim">Možnost zadetka Šestice z eno kombinacijo</span><strong>1 : 7.059.052</strong><span class="dim">Le približno 0,0000142 %</span></div></header><main class="wrap">
-<section id="pravila"><div class="eyebrow">01 / Pravila</div><h2>Kako deluje Loto?</h2><p>Igralec izbere <b>šest različnih številk od 1 do 44</b>. Posamezna kombinacija stane <b>0,60 €</b>. Ob sredah in nedeljah izžrebajo šest glavnih številk in eno dodatno številko. Obstaja osem vrst dobitkov: 6, 5 + 1, 5, 4 + 1, 4, 3 + 1, 3 in 0 + 1.</p><div class="statgrid"><div class="card"><div class="label">Cena kombinacije</div><strong class="big">0,60 €</strong><span class="tiny">Brez dodatnih iger</span></div><div class="card"><div class="label">Možnih kombinacij</div><strong class="big">7.059.052</strong><span class="tiny">Matematični izraz <span class="tex" data-fallback="44 izberemo 6">\(\binom{44}{6}\)</span></span></div><div class="card"><div class="label">Dobitnih kategorij</div><strong class="big">8</strong><span class="tiny">Od Šestice do 0 + 1</span></div></div><p style="margin-top:20px">Če Šestice nihče ne zadene, se sklad prenese v prihodnje žrebanje. <b>Ne prenese pa se že plačana kombinacija</b>, razen če je igralec vnaprej plačal tudi naslednje kroge.</p></section>
-<section><div class="eyebrow">02 / Verjetnosti</div><h2>Dobitek je redek. Delitev je realna.</h2>
-<p>Vsaka veljavna kombinacija ima enako možnost zadetka Šestice.</p>
-<div class="math"><span class="tex" data-fallback="P(6) = 1 / 7.059.052">\[\displaystyle P(6)=\frac{1}{\binom{44}{6}}=\frac{1}{7\,059\,052}\]</span></div>
-<p style="margin-top:18px">Ko več ljudi kupuje listke, raste možnost, da pravilne številke izbere več kot en listek. Dobitek si v tem primeru razdelijo dobitne kombinacije — ne nujno različni ljudje.</p>
-<p>Če imamo <i>N</i> drugih listkov, je verjetnost, da si ob lastnem zadetku Šestico delimo vsaj z enim drugim listkom:</p>
-<div class="math"><span class="tex" data-fallback="P(delitev | moja Šestica) = 1 − (1 − 1 / 7.059.052)^N">\[\displaystyle P(\text{delitev}\mid\text{moja Šestica})=1-\left(1-\frac{1}{7\,059\,052}\right)^{N}\]</span></div>
-<p style="margin-top:18px">Zgornji model predpostavlja, da drugi igralci kombinacije izbirajo <b>naključno in neodvisno</b>. Resnični igralci pogosto izberejo podobne številke, denimo rojstne dneve, kar lahko spremeni tveganje delitve posamezne kombinacije.</p></section>
-<section id="dobitki"><div class="eyebrow">03 / Povprečni dobitki</div><h2>Koliko v povprečju dobimo?</h2>
-<p>Pri Lotu je pomembno ločiti <b>skupni sklad za posamezno vrsto dobitka</b> od <b>zneska na eno dobitno kombinacijo</b>. Igralec lahko vplača več dobitnih kombinacij, zato povprečje na kombinacijo ni nujno povprečje na človeka.</p>
-<div class="prize-feature"><div><span class="prize-overline">ŠESTICA · povprečje petih obravnavanih dobitkov v letu 2026</span><strong class="prize-grand">886.259,78 €</strong><span class="prize-subtitle">na dobitno kombinacijo, pred davkom</span></div><p>To je aritmetično povprečje <b>petih opaženih izplačil</b>, ne dolgoročna statistika in ne obljubljeni znesek naslednjega zadetka. Če v nekem žrebanju Šestico zadene več kombinacij, se razpoložljivi sklad mednje razdeli. Primer: pri skladu 900.000 € dve dobitni kombinaciji dobita po 450.000 €, tri pa po 300.000 € pred davkom.</p></div>
-<h3>Koliko običajno prinesejo drugi zadetki?</h3>
-<p>Spodnji zneski kažejo <b>ilustrativna povprečna izplačila na dobitno kombinacijo</b> iz omejenega vzorca že obravnavanih žrebanj (4. in 11. oktober 2026). Zneski niso zagotovljeni in niso dolgoročna uradna povprečja. Pri kategoriji 5 + 1 je v tem vzorcu samo en izplačan dobitek.</p>
-<div class="tablewrap prize-tablewrap"><table class="prize-table"><thead><tr><th>Kategorija</th><th class="num">Običajni znesek na dobitno kombinacijo</th><th>Opomba</th></tr></thead><tbody><tr><td>5 + 1</td><td class="num">6.851,90 €</td><td>Ocena iz majhnega vzorca</td></tr><tr><td>Petica (5)</td><td class="num">716,90 €</td><td>Ocena iz majhnega vzorca</td></tr><tr><td>4 + 1</td><td class="num">117,55 €</td><td>Ocena iz majhnega vzorca</td></tr><tr><td>Štirica (4)</td><td class="num">12,10 €</td><td>Ocena iz majhnega vzorca</td></tr><tr><td>3 + 1</td><td class="num">6,72 €</td><td>Ocena iz majhnega vzorca</td></tr><tr><td>Trojka (3)</td><td class="num">2,34 €</td><td>Ocena iz majhnega vzorca</td></tr><tr><td>0 + 1</td><td class="num">1,20 €</td><td>Fiksni znesek</td></tr></tbody></table></div>
-<div class="note"><b>Ali so manjši dobitki fiksni?</b> Pri <b>osnovnem Lotu</b> ne: tudi zneski 5 + 1, 5, 4 + 1, 4, 3 + 1 in 3 se spreminjajo glede na sklad in število dobitnih kombinacij. <b>Fiksen je samo dobitek 0 + 1 (1,20 €)</b>. Zato več dobitnih kombinacij v isti kategoriji običajno pomeni manjši znesek na posamezno kombinacijo, kadar si delijo isti sklad. Pri <b>Lotu plus</b> so nižje kategorije praviloma fiksne — tega ne smemo zamenjati z osnovnim Lotom.</div>
-<p class="hint">V interaktivnem kalkulatorju se skladi izračunajo iz deležev tekočih vplačil po pravilih igre in po želji vnesenih prenosov iz prejšnjih krogov. Pri Šestici velja tudi garantiran sklad ob zadetku. Vir: <a href="https://www.loterija.si/loto/vse-o-igri" rel="noopener noreferrer" target="_blank">Loterija Slovenije – vse o igri</a> in <a href="https://www.loterija.si/loto/rezultati" rel="noopener noreferrer" target="_blank">rezultati žrebanj</a>.</p>
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;scrollbar-width:thin}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;font-weight:500;padding:12px 12px;border-bottom:3px solid transparent}
+nav a:hover,nav a:focus-visible{border-color:var(--red);outline:none}
+@media(max-width:900px){nav{position:static}}
+</style>
+<nav class="band" aria-label="Poglavja"><a href="#uvod">Uvod</a><a href="#model">Model vlog</a><a href="#notranji">Notranji mehanizmi</a><a href="#zunanji">Zunanji mehanizmi</a><a href="#molk">Nepoštenost in molk</a><a href="#pogoji">Pogoji</a><a href="#spremembe">Spremembe</a><a href="#sklep">Sklep</a><a href="#branje">Branje</a></nav>
+
+<style>
+main{max-width:760px;margin:0 auto;padding-block:clamp(24px,4vw,56px) 72px}
+main section{padding-top:8px}
+main h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1;color:var(--head);margin:64px 0 20px;font-weight:800}
+main section:first-child h2{margin-top:8px}
+main h3{font-size:22px;line-height:1.25;color:var(--head);margin:40px 0 10px;font-weight:700}
+main h4{font-size:18px;color:var(--head);margin:26px 0 6px;font-weight:700}
+main p{margin:0 0 1em}
+main ul{padding-left:1.2em;margin:0 0 1.2em}
+main li{margin-bottom:.55em}
+main li::marker{color:var(--red)}
+main strong{font-weight:600}
+main a{color:var(--red)}
+.core{background:var(--ox);color:#fff;padding:24px 28px;margin:32px 0;border-radius:4px}
+.core b{display:block;color:#f6a5b0;font-size:15px;margin-bottom:6px}
+.core p{margin:0;font-size:19px;line-height:1.5}
+.tw{overflow-x:auto;margin:24px 0 32px}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.45}
+th{text-align:left;background:var(--ox);color:#fff;font-size:14px;font-weight:600;padding:10px}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.roles tr:has(td strong){background:var(--soft)}
+.roles td:first-child{white-space:nowrap}
+.refs{list-style:none;padding:0;font-size:15px;line-height:1.5}
+.refs li{padding-left:1.6em;text-indent:-1.6em;margin-bottom:.45em}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;white-space:normal!important}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<main class="band"><div>
+<section id="uvod"><h2>1. Uvod</h2>
+<p>Ideologije, bodisi verske, politične ali ekonomske, redko preživijo zato, ker vanje verjamejo vsi. Preživijo zato, ker se dovolj ljudi vede, kot da vanje verjamejo. Ideologijo vzdržuje javno vedenje, ne zasebno prepričanje: vsak, ki pokaže strinjanje, vsem drugim sporoča, da se strinjajo vsi drugi, in ta skupni vtis drži sistem pokonci. Češki disident Václav Havel je to opisal s podobo branjevca, ki v izložbo svoje trgovine postavi geslo »Proletarci vseh dežel, združite se!«. Najverjetneje nikoli ni razmišljal o tem, kaj geslo pravi, in nihče ga ne bere. Njegovo resnično sporočilo je po Havlu »Sem poslušen«, vsota vseh takih izložb pa vsakemu državljanu sporoča, da je upiranje brezsmiselno.</p>
+<p>Ta dokument se sprašuje, zakaj ideologije vztrajajo, tudi ko mnogi njihovi pripadniki o njih dvomijo in ko se njihove osrednje trditve soočajo z resnimi ugovori. Ne poskuša odločiti, ali je katera koli ideologija resnična. Religiologi temu pristopu pravijo <em>metodološki agnosticizem</em>, izraz, povezan z Ninianom Smartom (sociolog Peter Berger je bolj izzivalno govoril o <em>metodološkem ateizmu</em>): resničnost prepričanja se postavi ob stran, preučuje pa se tisto, kar je mogoče opazovati, namreč kako se prepričanja ohranjajo, prenašajo, branijo, postavljajo pod vprašaj in opuščajo. Ali je prepričanje resnično, je pogosto težko razsoditi. Kako se ga ohranja in brani, je mogoče opazovati in meriti.</p>
+<p>Eno omejitev tega pristopa je treba odkrito povedati. Dokument je agnostičen glede tega, ali je nauk resničen, ni pa agnostičen glede mehanizmov, ki ga ščitijo. Zaščita identitete, strah pred izključitvijo in izogibanje nasprotnim dokazom so nezanesljivi vodniki do resnice, ne glede na to, kateri sklep po naključju ščitijo. Enako branijo resnična in neresnična prepričanja ter enako delujejo pri vernikih, neverujočih in nekdanjih vernikih.</p>
+<p>Glavni primer v celotnem besedilu je religija, ker je najstarejša in najbolj raziskana oblika ideologije in ker so njeni mehanizmi posebej vidni. Skoraj vsak tu opisani mehanizem pa deluje tudi v političnih gibanjih, gospodarskih sistemih, narodih, podjetjih in celo v znanstvenih disciplinah. Zato se vsako od poglavij od 2 do 6 konča s kratkim razdelkom <em>Onkraj religije</em>, ki pokaže, kako se isti mehanizem kaže drugje.</p>
+<p>Dokument je zgrajen takole:</p>
+<ul>
+<li><strong>2. poglavje</strong> predstavi model petih vlog, ki jih ljudje igrajo znotraj ideologije, večinoma s podtipi. Služi kot okvir za vse, kar sledi.</li>
+<li><strong>3. poglavje</strong> opisuje notranje mehanizme: kaj se dogaja v vernikovem lastnem umu, da ne postavlja vprašanj, in zakaj se nekateri ljudje ideologije oklepajo tudi potem, ko vanjo nehajo verjeti.</li>
+<li><strong>4. poglavje</strong> opisuje zunanje mehanizme: kako se skupina odzove, ko eden od njenih članov začne razmišljati drugače.</li>
+<li><strong>5. poglavje</strong> opisuje mehanizme nepoštenosti in molka: zakaj voditelji, ljudje od zunaj in dvomljivci pogosto ne povedo, kaj vedo ali mislijo.</li>
+<li><strong>6. poglavje</strong> preučuje pogoje, ki vse te mehanizme krepijo ali slabijo.</li>
+<li><strong>7. poglavje</strong> pojasnjuje, kako se ideologije kljub njim spreminjajo.</li>
+<li><strong>8. poglavje</strong> poveže vse niti.</li>
+</ul>
+<aside class="core"><b>Osrednja misel</b><p>Ideologijo drži skupaj manj to, kar ljudje verjamejo, in bolj to, kar počnejo in česar ne izrečejo. Mehanizmi, ki jo ščitijo, delujejo v posameznikovem umu, znotraj skupine in v razkoraku med zasebnim prepričanjem in javnim vedenjem.</p></aside>
+</section><section id="model"><h2>2. Model vztrajnosti ideologij</h2>
+<p>Ljudje so z ideologijo povezani na različne načine. Spodnji model opisuje pet značilnih vlog. Vsako vlogo določa <strong>motiv</strong>, torej razlog, zakaj človek ravna, kot ravna: prepričanje, navada ali družbeni pritisk, status, položaj ali korist ali pa zavračanje. Znotraj vloge podtipe določa <strong>zasebno stališče</strong>, torej kaj človek v resnici misli. Podtipe imajo vse vloge razen iskalcev statusa. Model je sinteza, izdelana za ta dokument, in ne uveljavljena teorija, čeprav vsaka vloga temelji na raziskavah, navedenih v nadaljevanju.</p>
+<p>Prve štiri vloge ideologijo vzdržujejo s svojim javnim vedenjem. Peta, disidenti, tega ne počne več. Zasebni dvom ne sledi tej meji: pragmatični verujoči, dvomeči konformisti in obrambni oblastiželjneži vsi zasebno dvomijo o ideologiji, pa jo vsi javno ohranjajo pri življenju. O učinku vloge na ideologijo odloča to, kar ljudje počnejo, ne to, kar verjamejo.</p>
+<p>Zadnji stolpec uporablja preprost preizkus, ki loči vloge, ki so si od zunaj podobne: ali bi človek ideologijo še naprej izvajal, če je ne bi nihče drug?</p>
+<div class="tw"><table class="stack roles">
+
+<thead>
+<tr class="header">
+<th>Vloga</th>
+<th>Zasebno stališče</th>
+<th>Značilno vedenje</th>
+<th>Kaj prispevajo ideologiji</th>
+<th>Bi nadaljevali, če nihče drug ne bi?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Verujoči</strong></td>
+<td>Prepričan je, da je ideologija resnična ali dobra</td>
+<td>Podpira jo iz prepričanja</td>
+<td>Verodostojnost in iskreno zavezanost</td>
+<td>Odvisno od podtipa</td>
+</tr>
+<tr class="even">
+<td>↳ Pravi</td>
+<td>Verjame</td>
+<td>Izvaja in brani</td>
+<td>Pristnost in resnično čustvo</td>
+<td>Da: njegova vera ni odvisna od drugih</td>
+</tr>
+<tr class="odd">
+<td>↳ Pragmatični</td>
+<td>Dvomi o nauku, verjame v njegovo koristnost</td>
+<td>Podpira in brani njegovo družbeno vrednost, sodeluje izbirno</td>
+<td>Ugled in argument »dobro za družbo«</td>
+<td>Verjetno ne: vrednost, ki jo vidi v njem, je družbena</td>
+</tr>
+<tr class="even">
+<td><strong>Konformist</strong></td>
+<td>Različno</td>
+<td>Prilagaja se skupini</td>
+<td>Številčnost in inercija</td>
+<td>Odvisno od podtipa</td>
+</tr>
+<tr class="odd">
+<td>↳ Ravnodušni</td>
+<td>O tem nikoli ni zares razmišljal</td>
+<td>Sledi iz navade in običaja</td>
+<td>Številčnost in inercija</td>
+<td>Nekaj časa: navada traja, dokler običaji ne zbledijo</td>
+</tr>
+<tr class="even">
+<td>↳ Dvomeči</td>
+<td>Ne verjame</td>
+<td>Navzven se prilagaja, dvome zadrži zase</td>
+<td>Molk in številčnost; prikrit potencial za nenadno spremembo</td>
+<td>Ne</td>
+</tr>
+<tr class="odd">
+<td><strong>Iskalec statusa</strong></td>
+<td>Različno, verjame ali ne</td>
+<td>Vidno nadzoruje druge</td>
+<td>Uveljavljanje norm</td>
+<td>Le če verjame, in še takrat brez nadzorovanja drugih: brez občinstva ni statusa, ki bi ga lahko pridobil</td>
+</tr>
+<tr class="even">
+<td><strong>Oblastiželjnež</strong></td>
+<td>Ravna, kot da je resnična, ne glede na to, kaj zasebno misli</td>
+<td>Pretvarja se</td>
+<td>Videz enotnosti; organizacija in sredstva</td>
+<td>Ne</td>
+</tr>
+<tr class="odd">
+<td>↳ Obrambni</td>
+<td>Pogosto dvomi</td>
+<td>Pretvarja se, da bi zaščitil preživetje in pripadnost</td>
+<td>Molk in lažni vtis enotnosti</td>
+<td>Ne: odšel bi, ko bi si to lahko privoščil</td>
+</tr>
+<tr class="even">
+<td>↳ Pridobitniški</td>
+<td>Različno</td>
+<td>Pretvarja se in izkorišča</td>
+<td>Organizacija in sredstva: stroj ohranja v teku, ker se mu splača</td>
+<td>Le če verjame: sicer preklopi na tisto, kar se bolj splača</td>
+</tr>
+<tr class="odd">
+<td><strong>Disident</strong></td>
+<td>Zavrača ideologijo ali njeno sedanjo obliko</td>
+<td>Svoje nestrinjanje odkrito udejanja</td>
+<td>Pritisk za spremembo</td>
+<td>Ne</td>
+</tr>
+<tr class="even">
+<td>↳ Reformator</td>
+<td>Zavrača sedanjo obliko, pogosto verjame v boljšo različico</td>
+<td>Zagovarja spremembo od znotraj</td>
+<td>Pritisk za prenovo</td>
+<td>Le v njeni prenovljeni različici</td>
+</tr>
+<tr class="odd">
+<td>↳ Izstopnik</td>
+<td>Zavrača</td>
+<td>Izstopi iz skupine</td>
+<td>Pritisk z izgubo članov, a tudi bolj enotno jedro</td>
+<td>Ne</td>
+</tr>
+<tr class="even">
+<td>↳ Revolucionar</td>
+<td>Zavrača celoten red</td>
+<td>Prizadeva si ga strmoglaviti od zunaj</td>
+<td>Pritisk za spremembo, a skupino pogosto utrdi</td>
+<td>Ne</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Verujoči</h3>
+<p>Verujoči ideologijo podpirajo iz prepričanja: da je resnična ali da je dobra. Skupno jim je, in to jih loči od vseh drugih vlog, da njihova podpora ni predvsem stvar navade, pritiska, statusa ali interesa.</p>
+<h4>Pravi verujoči</h4>
+<p>Ideologijo sprejemajo kot resnično in iskreno živijo po njej. Dajejo ji pristno čustvo in verodostojnost ter le redko odpadejo, zato so njen najstabilnejši temelj.</p>
+<h4>Pragmatični verujoči</h4>
+<p>O ideologiji so razmišljali in ne verjamejo v njen dobesedni nauk, verjamejo pa, da je dobra: za moralo, za otroke, za družbeni red in skupnost. Filozof Daniel Dennett je to imenoval <em>vera v vero</em> (belief in belief). Za razliko od pravih verujočih imajo ideologijo za koristno, ne za resnično. Za razliko od oblastiželjnežev jo podpirajo iz prepričanja, ne zaradi osebne koristi. Za razliko od ravnodušnih konformistov so jo pretehtali. In za razliko od dvomečih konformistov jo še vedno odobravajo: dvomijo o nauku, ne pa o instituciji.</p>
+<p>Prispevajo nekaj, česar druge vloge ne morejo: ugled. Njihov argument »Ne jemljem je dobesedno, a družba jo potrebuje« je težje zavrniti kot dobesedno vero in ideologiji daje verodostojnost med izobraženimi ljudmi, ki njenega nauka nikoli ne bi sprejeli. Ker verjamejo, da je ideologija dobra za druge, pogosto lastne dvome zadržijo zase, da ne bi spodkopali vere drugih; gre za prikrivanje iz prepričanja (5. poglavje). Njihova zvestoba je deloma odvisna od rezultatov: dokazi, da ideologija škoduje ali da družbam brez nje gre dobro, jih lahko premaknejo. Zato so stabilnejši od tistih, ki jo podpirajo, ne da bi vanjo verjeli, a manj stabilni od pravih verujočih. Razlogi, zakaj se je oklepajo, so opisani v 3. poglavju.</p>
+<h3>Konformisti</h3>
+<p>Pripadajo prek družine, navade ali okolja in se prilagajajo skupini. Običajno so najštevilčnejša skupina in sistem držijo pokonci že s svojo številčnostjo. Navzven sta si podtipa podobna: oba sledita brez vidnega prepričanja. Razlika je notranja.</p>
+<ul>
+<li><strong>Ravnodušni konformisti</strong> se nikoli zares niso vprašali, ali se strinjajo. Nadaljujejo iz navade in običaja, in nič v njih se ideologiji ne upira.</li>
+<li><strong>Dvomeči konformisti</strong> so se vprašali in odgovorili z ne. V sebi se ne čutijo več del skupine, a nadaljujejo, ker to počnejo drugi in ker je spregovoriti drago. Vsak od njih običajno verjame, da je eden redkih (5. poglavje).</li>
+</ul>
+<p>Če bi družbeni pritisk izginil, bi dvomeči konformisti skoraj takoj prenehali, ravnodušni pa bi iz navade nadaljevali, dokler ne bi zbledeli sami običaji. Zato ideologije dvomeče konformiste izgubljajo nenadoma, v kaskadah, ravnodušne pa počasi, skozi generacije (7. poglavje). Dvomeči konformisti so prikrita sprememba: ko se cena spregovorjenja zniža, lahko vsi hkrati stopijo v javnost, in večina nasprotovanja se začne prav pri njih.</p>
+<h3>Iskalci statusa</h3>
+<p>Ideologijo uporabljajo, da bi bili videti moralno večvredni in pridobili družbeni položaj, ne glede na to, ali vanjo verjamejo. Delujejo kot njena policija: opozarjajo na tiste, ki se ne prilagajajo, in jih kaznujejo, pri čemer le malo tvegajo, ker jim stoji ob strani skupina. Filozofa Justin Tosi in Brandon Warmke sta to vedenje opisala kot <em>moralno razkazovanje</em> (moral grandstanding), anketne raziskave Joshue Grubbsa in sodelavcev pa so pokazale, da je uporaba moralnega govora za dvig lastnega statusa resnična in merljiva težnja, povezana z narcističnimi potezami.</p>
+<h3>Oblastiželjneži</h3>
+<p>Ravnajo, kot da je ideologija resnična, ne glede na to, kaj zasebno mislijo, ker je od nje odvisen njihov položaj. Ideologijo vzdržujejo s svojim vedenjem, ne s svojim prepričanjem.</p>
+<ul>
+<li><strong>Obrambni:</strong> pretvarjajo se, da bi ohranili, kar že imajo: dohodek, stanovanje, pripadnost, ugled. Verjetno so številčnejši od obeh podtipov in odpadejo, ko si odhod lahko privoščijo.</li>
+<li><strong>Pridobitniški:</strong> ideologijo dejavno uporabljajo za pridobivanje denarja, vpliva ali položaja. Ko se razmere spremenijo, ne odpadejo. Preklopijo na tisto, kar se bolj splača.</li>
+</ul>
+<p>Razlikovanje je pomembno, ker se podtipa odzivata na različne pritiske. Na obrambni tip deluje znižanje cene odhoda. Na pridobitniškega delujeta le odgovornost in preglednost.</p>
+<p>Obrambni oblastiželjnež je podoben dvomečemu konformistu: oba dvomita in oba se pretvarjata. Razlika je v tem, kaj je na kocki. Oblastiželjnež ima položaj ali preživetje, ki je odvisno od ideologije, kot na primer duhovnik, uradnik ali partijski funkcionar. Dvomeči konformist je navaden član, ki ga poštenost stane predvsem družbeno.</p>
+<h3>Disidenti</h3>
+<p>Ideologijo ali vsaj njeno sedanjo obliko zavračajo in po tem odkrito ravnajo. Ekonomist Albert Hirschman je osnovne možnosti nezadovoljnih članov katere koli organizacije opisal kot <em>izstop</em>, <em>glas</em> in <em>lojalnost</em> (exit, voice, loyalty). V tem modelu lojalnost kljub dvomu udejanjajo dvomeči konformisti. Med disidenti reformatorji izberejo glas, izstopniki pa izstop. Revolucionarji gredo dlje: ne le da zavračajo red, temveč si ga prizadevajo strmoglaviti.</p>
+<p>Tri vrste disidentov so naštete v zaporedju, v katerem si pogosto sledijo. Nasprotovanje se običajno začne pri dvomečih konformistih. Nekateri nato poskušajo svoje dvome izraziti in ideologijo spremeniti od znotraj; če to ne uspe, odidejo; in kjer je onemogočen tudi odhod, se nekateri obrnejo k revoluciji. To je značilen razvoj, ne pa nespremenljiv. Mnogi odidejo, ne da bi kdaj poskušali kaj reformirati, mnogi ostanejo dvomeči konformisti vse življenje, 4. poglavje pa pokaže, kako lahko že odziv skupine reformatorja potisne naravnost v eno od zadnjih dveh stopenj.</p>
+<ul>
+<li><strong>Reformatorji:</strong> ideologijo poskušajo spremeniti od znotraj z razumom in dialogom. To je najbolj konstruktivna pot, a jih pogosto doleti kazen ali izrinjenje, zlasti zunaj znanstvenih okolij.</li>
+<li><strong>Izstopniki:</strong> izstopijo iz skupine. To pritiska na institucijo z izgubo članov, lahko pa preostalo skupino pusti tudi bolj enotno in skrajno. Nekateri zapustijo institucijo, ne pa tudi vere: ohranijo njeno zasebno različico, prikrojeno lastnim potrebam. Sociologinja Grace Davie je to imenovala <em>verovanje brez pripadanja</em> (believing without belonging), izraz <em>šejlaizem</em> (Sheilaism) Roberta Bellaha pa poimenuje njegovo skrajnost, vero enega samega človeka.</li>
+<li><strong>Revolucionarji:</strong> sedanji red želijo strmoglaviti od zunaj, namesto da bi ga reformirali, in pogosto uničiti njegove institucije v upanju, da bo pozneje zgrajeno nekaj boljšega. To je najverjetnejše tam, kjer sta onemogočena tako odhod kot spregovorjenje. Pogosto se izjalovi: združi skupino, upraviči strožje ukrepanje in je v zgodovini praviloma rodilo nove ortodoksije, ne pa razumnejših redov (7. poglavje).</li>
+</ul>
+<h3>Vloge so idealni tipi, ne predalčki</h3>
+<p>Vloge so tisto, kar je sociolog Max Weber imenoval <em>idealni tipi</em>: poenostavljeni profili, ki naredijo mehanizem viden. Resnični ljudje so običajno mešanice. Iskren vernik lahko uživa tudi v statusu, ki mu ga daje vera. Duhovnik lahko verjame v Boga, uživa v svoji moralni avtoriteti, molči o bibličnih raziskavah, da bi zaščitil svojo službo, in mu je kljub temu globoko mar za njegovo občestvo. Ljudje se med vlogami tudi premikajo, ko se spreminjajo njihove okoliščine.</p>
+<p>Skupaj vloge ponujajo grob način, kako oceniti, kako stabilna je ideologija v resnici. Pravi verujoči redko odpade, vsak, ki jo podpira, ne da bi vanjo verjel, pa je potencialni odpadnik, ker je njegova zvestoba odvisna le od stroškov in koristi. Ideologija, ki jo držijo pokonci predvsem pravi verujoči, je trdoživa. Tista, ki jo držijo pokonci predvsem ljudje, ki vanjo ne verjamejo, je lahko od zunaj videti enako trdna, a se nenadoma sesuje, ko cena poštenosti pade.</p>
+<h3>Onkraj religije</h3>
+<p>Iste vloge se pojavljajo v političnih in gospodarskih sistemih. V pozni Sovjetski zvezi so pravi verujoči v komunizem postali redki, sistem pa so držali pokonci konformisti, uradniki, ki so ponavljali uradno linijo, da bi obdržali položaje, in karieristi, ki so jo izrabljali za vzpon. Njegov nenadni zlom v letih 1989–1991 je presenetil skoraj vse, kar je prav tisto, kar model napoveduje za sistem, ki ga držijo pokonci predvsem ljudje, ki vanj ne verjamejo več. V demokracijah se iste vloge pojavljajo v političnih strankah, v aktivističnih gibanjih vseh usmeritev in v podjetjih z močno korporativno ideologijo, kjer zaposleni ponavljajo uradno poslanstvo, zasebno pa o njem dvomijo.</p>
+</section><section id="notranji"><h2>3. Notranji mehanizmi: kaj ljudi odvrača od spraševanja</h2>
+<p>Verniki so pogosto inteligentni, izobraženi in na drugih področjih življenja sposobni skrbnega razmišljanja. Pa vendar dokazi, ki bi jih drugje prepričali, pri njihovi veri pogosto nimajo veliko učinka. To ni predvsem posledica pomanjkanja inteligence ali informacij. Izvira iz miselnih mehanizmov, ki ščitijo prepričanja, ki so postala osrednji del človekove identitete in čustvenega življenja. Delujejo v človeku, pogosto nezavedno, še preden nastopi kakršen koli zunanji družbeni pritisk.</p>
+<p>Mehanizmi v tem poglavju se nanašajo predvsem na prave verujoče, oblikujejo pa tudi ravnodušne konformiste, ki imajo prepričanja, privzeta v otroštvu, ne da bi jih kdaj pretehtali, in vse druge, ki nauk iskreno sprejemajo. V tem poglavju »vernik« pomeni vsakogar, ki ima nauk za resničen. Pragmatični verujoči in dvomeči konformisti, ki so ga že postavili pod vprašaj, so tema zadnjega dela poglavja.</p>
+<h3>Prepričanje kot identiteta</h3>
+<p>Za mnoge vernike vera ni zgolj mnenje, ki ga imajo. Je del tega, kdo so: njihova družina, zgodovina, skupnost, moralni kompas in občutek smisla. Pravnik Dan Kahan in sodelavci rezultat imenujejo <em>identitetno zaščitna kognicija</em> (identity-protective cognition): ko dokaz ogroža prepričanje, povezano z identiteto, ga ljudje nezavedno obravnavajo kot grožnjo sebi, ne kot informacijo. Spraševanje o prepričanju je občutiti kot spraševanje o lastnem jazu, zato se mu um upira.</p>
+<h3>Dvom kot greh</h3>
+<p>Mnoge religije učijo, da je dvom moralni neuspeh: znak ošabnosti, šibke vere, greha ali hudičevega vpliva. Ko je dvom tako opredeljen, vernikova lastna vest deluje proti spraševanju. Poštena misel (»to se ne izide«) sproži krivdo in strah namesto radovednosti. Mnogi verniki take misli ustavijo takoj, ko se pojavijo, pogosto samodejno, in se preusmerijo z molitvijo ali znanimi frazami. Psihiater Robert Lifton, ki je preučeval prevzgojo mišljenja v komunistični Kitajski, je te fraze imenoval <em>klišeji, ki ustavijo misel</em> (thought-terminating clichés). V verskih okoljih so med njimi »Božja pota so nedoumljiva«, »vera je na preizkušnji« in »Božjega načrta ne moremo razumeti«. Miselni tok prekinejo, preden pride do sklepa.</p>
+<h3>Sistem prepričanj, ki ga ni mogoče ovreči</h3>
+<p>Verski sistemi prepričanj pogosto vsebujejo vgrajene razlage za vsak izid. Če je molitev uslišana, jo je Bog slišal. Če ni, je Bog rekel ne ali »še ne« ali pa ima boljši načrt. Sreča je blagoslov; nesreča je preizkušnja ali kazen. Tudi dokaz proti veri je mogoče razumeti kot skušnjavo. Filozof Karl Popper je trdil, da nam teorija, ki lahko pojasni vsak mogoč izid, o resničnosti ne pove ničesar. Verniku pa se to zdi kot nenehna potrditev.</p>
+<h3>Kognitivna disonanca</h3>
+<p>Psiholog Leon Festinger je pokazal, da ljudje, ko imajo dve nasprotujoči si misli, čutijo nelagodje in ga razrešijo na najlažji način, ki le redko pomeni opustitev temeljnega prepričanja. V njegovi študiji <em>When Prophecy Fails</em> (Ko se prerokba ne izpolni, 1956) člani skupine, ki je napovedala konec sveta, niso opustili svojega prepričanja, ko je datum minil. Mnogi so postali še bolj predani in začeli pridobivati nove člane. Najti izgovor za neuspeh jih je stalo manj kot priznati, da so se motili.</p>
+<h3>Potrditvena pristranskost in motivirano sklepanje</h3>
+<p>Ljudje naravno iščejo, si zapomnijo in pripisujejo težo informacijam, ki podpirajo to, kar že verjamejo, nasprotujoče informacije pa presojajo veliko bolj kritično. Vernik lahko poročilo o čudežu sprejme brez vprašanj, od kritika pa zahteva izjemne dokaze, kritik pa lahko ravna ravno obratno. Psiholog Keith Stanovich je ugotovil, da je ta <em>pristranskost v prid lastni strani</em> (myside bias) komajda povezana z inteligenco: pametni ljudje niso manj pristranski, temveč bolj spretni v obrambi svoje strani. Zato lahko izobraženi ljudje zgradijo prefinjene argumente na temelju, ki ga nikoli ne preverijo. Njihovo sklepanje je lahko <em>veljavno</em> (valid), ker sklepi sledijo iz premis, ne da bi bilo <em>utemeljeno</em> (sound), ker prva premisa (na primer »to besedilo je Božja beseda«) nikoli ni preizkušena.</p>
+<h3>Vložek in nepovratni stroški</h3>
+<p>Dlje in globlje ko nekdo verjame, več je vložil: leta prakse, denar, življenjske odločitve, žrtve, javne izpovedi vere, morda kariero ali zakon, zgrajen okoli nje. Priznati, da je bil temelj napačen, bi pomenilo priznati, da je velik del tega vložka temeljil na zmoti. Um se temu močno upira. Psihologi to imenujejo <em>učinek nepovratnih stroškov</em> (sunk cost effect) in <em>potreba po doslednosti</em>: več ko smo dali, bolj želimo verjeti, da se je splačalo.</p>
+<h3>Strah pred smrtjo, kaznijo in brezsmiselnostjo</h3>
+<p>Religija pogosto odgovarja na najgloblje človeške strahove: pred smrtjo, krivico in izgubo ljubljenih. <em>Teorija obvladovanja groze</em> (terror management theory; Greenberg, Solomon in Pyszczynski) nakazuje, da vera v posmrtno življenje in širši red ljudem pomaga obvladovati zavedanje lastne umrljivosti. Opustiti vero lahko pomeni soočiti se s temi strahovi brez zaščite. Mnoge religije dodajo še strah pred kaznijo: če obstaja le majhna možnost, da dvom vodi v pekel, se zdi spraševanje prenevarno, da bi ga poskusili. In mnogi verniki se bojijo, da bi brez Boga življenje in morala izgubila smisel, zato se vprašanju izogibajo.</p>
+<h3>Prepričanja, privzeta v otroštvu</h3>
+<p>Večina vernikov je vero pridobila kot otroci, od staršev in odraslih, ki so jim zaupali, dolgo preden so jo lahko kritično ovrednotili. Tako privzeta prepričanja niso občutena kot prepričanja. Občutena so kot dejstva o svetu, tako osnovna kot imena barv. Antropolog Joseph Henrich je pokazal, da se prepričanja najučinkoviteje prenašajo, ko jih odrasli izkazujejo z dragim vedenjem, kot so post, darovanje in žrtvovanje. Otroci razumno sklepajo, da mora biti nekaj, za kar se ljudje žrtvujejo, resnično. Pozneje to postaviti pod vprašaj je manj podobno ponovnemu pretresu teorije in bolj dvomu o resničnosti sami.</p>
+<h3>Osebna izkušnja in občutek gotovosti</h3>
+<p>Mnogi verniki poročajo o izkušnjah Božje navzočnosti, uslišanih molitvah, globokem občutku miru ali gotovosti. Te izkušnje so kot izkušnje resnične in delujejo kot neposreden dokaz. Vendar se razlagajo skozi okvir, ki ga človek že ima: kristjan doživi Kristusa, hindujec Krišno, nereligiozen človek pa podoben občutek lahko doživi kot strahospoštovanje pred naravo. Nevrolog Robert Burton je opisal, kako možgani <em>občutek vedenja</em> (feeling of knowing) ustvarjajo neodvisno od tega, ali je prepričanje dejansko resnično. To ne dokazuje, da so take izkušnje zmotne. Pomeni pa, da moč občutka gotovosti sama po sebi vprašanja ne more razrešiti.</p>
+<h3>Izogibanje nasprotnim informacijam</h3>
+<p>Mnogi verniki se nikoli resno ne srečajo z najmočnejšimi argumenti proti svoji veri ali z raziskavami o njenem izvoru. Včasih je to namerno: posvarijo jih pred »nevarnimi« knjigami ali pa sami zaznajo, da so nekatere teme tvegane, in se jim izogibajo. Psihologi in ekonomisti temu pravijo <em>izogibanje informacijam</em> (information avoidance): ljudje pogosto raje nečesa ne vedo, če bi bilo vedenje lahko boleče. Tudi ko se s kritičnimi argumenti srečajo, jih navadno spoznajo v različici, ki jo je predstavila in ovrgla njihova lastna skupnost.</p>
+<h3>Predvidevanje družbene cene</h3>
+<p>Ta mehanizem povezuje notranje z zunanjim. Še preden kdor koli izvaja pritisk, si vernik lahko predstavlja, kaj bi se zgodilo, če bi odkrito dvomil: razočarani starši, izgubljeni prijatelji, razdeljena skupnost, morda obremenjen zakon. Ta pričakovana izguba deluje v umu kot razlog, da misli sploh ne domisli do konca. Notranji in zunanji mehanizmi so pogosto isti strah, gledan z dveh strani.</p>
+<h3>Oklepanje brez vere</h3>
+<p>Zgornji mehanizmi pojasnjujejo, zakaj verniki ne postavljajo vprašanj. Mnogi pa so vprašanja postavili, ne verjamejo več v dobesedni nauk in se ideologije še vedno oklepajo. Med njimi so pragmatični verujoči in mnogi dvomeči konformisti iz 2. poglavja. Njihovi razlogi so drugačni.</p>
+<p><strong>Vera v vero.</strong> Mnogi, ki dvomijo o nauku, verjamejo, da je vera vanj dobra: otroke uči morale, drži skupnosti skupaj ter ljudem daje tolažbo in upanje. Voltaire je to držo izrazil z mislijo, da bi Boga, če ga ne bi bilo, morali izumiti. V praksi to pogosto dobi obliko <em>pripadanja brez verovanja</em> (belonging without believing), ki je razširjeno v srednji Evropi: mnogi ostajajo člani Cerkve, praznujejo verske praznike in krščujejo otroke, ne da bi verjeli v nauk. Sociologinja Grace Davie je opisala sorodno zamisel, <em>nadomestno religijo</em> (vicarious religion): manjšina izvaja vero v imenu večjega števila ljudi, ki odobravajo, kar počne, in želijo, da bi bila Cerkev na voljo, ko jo potrebujejo.</p>
+<p><strong>Strah pred praznino.</strong> Če bi ideologija padla, kaj bi jo nadomestilo? Mnogi se bojijo, da bi izginile vrednote, skupnost in morala ali da bi praznino zapolnilo nekaj slabšega. Strah ni iracionalen: v zgodovini so zlomu uveljavljenega reda včasih sledile bolj uničujoče ideologije. »Bolje kot nič« je eden najmočnejših razlogov za ohranjanje ideologije, v katero človek ne verjame.</p>
+<p><strong>Pristranskost do statusa quo in odpor do izgube.</strong> Ekonomista William Samuelson in Richard Zeckhauser sta leta 1988 pokazala, da ljudje dajejo prednost obstoječi možnosti preprosto zato, ker obstaja. Daniel Kahneman in Amos Tversky sta ugotovila, da izgube tehtajo približno dvakrat več kot enako veliki dobički. Skupaj to pomeni, da se tisto, kar bi človek z opustitvijo ideologije lahko izgubil, zdi večje od tistega, kar bi lahko pridobil.</p>
+<p><strong>Strah pred neznanim.</strong> Raziskovalci odločanja razlikujejo tveganje, pri katerem so verjetnosti znane, od dvoumnosti, pri kateri niso. Ellsbergov paradoks kaže, da ljudje dvoumnosti ne marajo še bolj kot tveganja. Znana ideologija je kartirana pot, čeprav morda ne najboljša. Zapustiti jo pomeni stopiti na ozemlje, kjer nevarnosti ni mogoče niti oceniti. Psiholog Arie Kruglanski je opisal sorodno potezo, <em>potrebo po kognitivni zaprtosti</em> (need for cognitive closure): mnogi ljudje odprta vprašanja težje prenašajo kot nepopolne odgovore.</p>
+<p><strong>Upravičevanje sistema.</strong> Psihologa John Jost in Mahzarin Banaji sta ugotovila, da ljudje obstoječe družbene sisteme navadno branijo kot pravične in legitimne, včasih celo takrat, ko delujejo proti njihovim lastnim interesom. Prepričanje, da je red, v katerem živimo, upravičen, zmanjšuje tesnobo in daje občutek stabilnosti.</p>
+<p><strong>Chestertonova ograja.</strong> Obstaja tudi racionalna različica te previdnosti. Pisatelj G. K. Chesterton je trdil, da ograje ne bi smeli odstraniti, dokler ne vemo, zakaj je bila postavljena. Tradicije lahko vsebujejo nakopičene izkušnje, katerih funkcija ni očitna. Premišljen človek lahko dvomi o nauku in je kljub temu previden pri odstranjevanju nečesa, katerega vloge v družbi ne razume povsem.</p>
+<p><strong>Je religija res nujna za dobro družbo?</strong> To prepričanje je mogoče deloma preveriti. Psiholog Ara Norenzayan (<em>Big Gods</em>, 2013) trdi, da je vera v pozorne, moralizirajoče bogove v preteklosti pomagala velikim družbam sodelovati, ko nihče drug ni bdel nad ljudmi. Trdi pa tudi, da so velik del te funkcije prevzele močne posvetne institucije, kot so sodišča, policija in socialna država. Nordijske države so med najbolj sekulariziranimi družbami na svetu in hkrati med tistimi, kjer je zaupanja in sodelovanja največ. Veljata dva pridržka. Korelacija ne pokaže, v katero smer teče vzročnost: morda zaupanje in dobre institucije religijo naredijo manj potrebno, ne pa da sekularizem ustvarja zaupanje. In te institucije so zrasle na luteranskih tleh, kar je samo po sebi opomnik na Chestertonovo ograjo. »Bolje kot nič« je bilo v zgodovini morda res, ni pa nujno res tam, kjer obstajajo dobre institucije.</p>
+<h3>Kako notranji mehanizmi delujejo skupaj</h3>
+<p>Noben od teh mehanizmov ni značilen le za religijo. Delujejo v vsakomur, pri vsakem prepričanju, ki mu je globoko pomembno. Religija in druge totalizirajoče ideologije so posebne v dveh pogledih. Pogosto združujejo vse te mehanizme hkrati, nekaterih od njih (dvoma kot greha ali izdaje, neovrgljivih razlag, strahu pred kaznijo) pa ne prepoznajo kot pristranskosti, temveč jih izrecno učijo kot vrline. Zato so taki sistemi posebej odporni proti dokazom.</p>
+<p>Ti mehanizmi pojasnjujejo, kako ljudje ohranjajo prepričanja, ne pa, ali so ta prepričanja resnična. Pokazati, da je prepričanje zaščiteno s pristranskostjo, ne dokazuje, da je napačno. Pokaže le, da vernikove gotovosti ni mogoče šteti za dokaz. Ista orodja je mogoče obrniti na katero koli prepričanje, tudi na lastno. Prepričanja neverujočega ali nekdanjega vernika so lahko prav tako povezana z identiteto, prav tako zaščitena pred nasprotnimi dokazi in prav tako težko spremenljiva. Psihologa Igor Grossmann in Ethan Kross sta dokumentirala pojav, ki ga imenujeta <em>Salomonov paradoks</em>: ljudje o težavah drugih razmišljajo modreje kot o svojih. Človek od zunaj pogosto jasno vidi vernikove nepreverjene temelje, vernik pa pogosto enako jasno vidi njegove.</p>
+<h3>Onkraj religije</h3>
+<p>Isti mehanizmi ščitijo politična prepričanja, narodno identiteto in zvestobo ekonomskemu modelu. Kahanove raziskave identitetno zaščitne kognicije so potekale predvsem na političnih temah, kot sta podnebne spremembe in nadzor nad orožjem, kjer so bili ljudje z več izobrazbe in boljšo matematično pismenostjo pogosto bolj polarizirani, ne manj. Zagrizeni privrženci politične ideologije neuspehe navadno pojasnjujejo s sabotažo, slabim vodstvom ali nezadostno izvedbo (»pravega komunizma še nihče ni preizkusil«, »prosti trg ni bil dovolj prost«), zaradi česar je ideologijo enako težko ovreči kot neovrgljivo versko trditev. Politična gibanja tudi dvom uokvirjajo kot izdajo, člani pa se izogibajo virom, povezanim z drugo stranjo. Liftonovi klišeji, ki ustavijo misel, so bili prvič opisani v politični prevzgoji, ne v religiji. Isto pragmatično sklepanje ohranja ljudi zveste političnim in gospodarskim sistemom, v katere ne verjamejo več povsem: stranka, o kateri človek dvomi, se še vedno zdi boljša od alternativ, nepopoln gospodarski sistem pa varnejši od negotovega eksperimenta.</p>
+</section><section id="zunanji"><h2>4. Zunanji mehanizmi: kako se skupine odzovejo na človeka, ki misli drugače</h2>
+<p>Ko član skupine začne zagovarjati prepričanja, ki jih skupina ne deli, ga skupina le redko prezre. Socialna psihologija ta odziv preučuje že več kot sedemdeset let in ta poteka v dokaj predvidljivem zaporedju štirih stopenj. Zaporedje navadno ni načrtovano ali celo zavestno. Izhaja iz tega, kako skupine ohranjajo občutek skupne resničnosti, njegove korenine v človeški evoluciji pa so opisane na koncu poglavja.</p>
+<h3>1. stopnja: pozornost in prepričevanje</h3>
+<p>Prvi odziv ni sovražnost, temveč pozornost. V klasičnem poskusu iz leta 1951 je Stanley Schachter v diskusijske skupine postavil podtaknjenega »odklonskega« člana. Člani so sprva namenili veliko več komunikacije njemu kot komur koli drugemu in ga poskušali vrniti k strinjanju. Od znotraj je to videti kot skrb: ljudje mu razlagajo, ga popravljajo, molijo zanj ter mu priporočajo knjige ali pogovore s kom modrejšim. Sporočilo je: <em>še vedno si eden od nas, samo narobe si razumel.</em></p>
+<h3>2. stopnja: pritisk</h3>
+<p>Če prepričevanje ne uspe, se ton spremeni. Dvomi so preoblikovani v moralni ali osebni problem namesto intelektualnega: ošabnost, greh, slabi vplivi, osebne rane, »hudič dela na tebi«, pomanjkanje zvestobe. To je isti okvir, ki ga verniki uporabljajo za lastne dvome (3. poglavje), le da je zdaj uporabljen od zunaj. Razprava se odmakne od vprašanja, ali je prepričanje resnično, k vprašanju, kaj je narobe s človekom, ki o njem dvomi. Argumentov nihče več ne presoja po njihovi vsebini.</p>
+<h3>3. stopnja: umik in etiketiranje</h3>
+<p>V Schachterjevi študiji je komunikacija z odklonskim članom sčasoma močno upadla, ocenjen je bil kot najmanj priljubljen in dodeljene so mu bile najmanj pomembne vloge. V resničnih skupinah se to kaže kot izključevanje iz pogovorov, izguba odgovornosti, manj povabil in etiketa: odpadnik, heretik, izdajalec, »izgubljen«, »problematičen«. Etiketa je pomembna, ker skupini omogoči, da neha poslušati. Ko je nekdo kategoriziran, na njegove argumente ni več treba odgovarjati.</p>
+<h3>4. stopnja: izključitev in kazen</h3>
+<p>Zadnja stopnja je odstranitev: formalno izobčenje ali sistematično izogibanje (shunning) ali neformalna izguba prijateljev, podpore, poslovnih stikov in včasih družine. Ostracizem je ena najmočnejših družbenih kazni, kar jih poznajo ljudje; doživljamo ga kot resnično bolečino (gl. razdelek <em>Zakaj se skupine tako odzivajo</em> spodaj). Zato že sama grožnja večino ljudi drži v vrsti.</p>
+<h3>Zakaj z notranjimi ravnajo slabše kot z zunanjimi</h3>
+<p>Skupine so do članov, ki se ne strinjajo, pogosto strožje kot do ljudi od zunaj, ki nikoli niso verjeli. Psihologi José Marques, Vincent Yzerbyt in Jacques-Philippe Leyens so to imenovali <em>učinek črne ovce</em>. Nestrinjanje človeka od zunaj je pričakovano in neškodljivo. Nestrinjanje člana nakazuje, da je nekdo, ki ideologijo dobro pozna, v njej našel pomanjkljivosti, in to ogroža samozavest skupine. Zato z odpadniki pogosto ravnajo huje kot z neverniki.</p>
+<h3>Kaj izključitev naredi za skupino</h3>
+<p>Odstranitev disidenta ima poleg kaznovanja še druge funkcije:</p>
+<ul>
+<li><strong>Obnovi občutek soglasja.</strong> Ko nasprotni glas izgine, se zdi, da se vsi preostali spet strinjajo.</li>
+<li><strong>Postavi zgled.</strong> Vsi, ki opazujejo, se naučijo, koliko stane dvom. Sociolog Émile Durkheim je trdil, da kaznovanje odklonskosti predvsem utrjuje norme skupine v očeh tistih, ki se jim prilagajajo.</li>
+<li><strong>Potrdi zgodbo skupine.</strong> Disidentov odhod je mogoče brati kot dokaz, da dvom vodi stran od skupnosti, kar je skupina tudi napovedala.</li>
+</ul>
+<h3>Kaj odziv krepi ali slabi</h3>
+<ul>
+<li><strong>Kako osrednje je prepričanje.</strong> Dvom o manjšem običaju se tolerira. Dvom o temelju (Božjem obstoju, legitimnosti partije) ne.</li>
+<li><strong>Povezanost in ogroženost.</strong> Tesno povezane skupine ali skupine, ki se čutijo napadene od zunaj, strožje uveljavljajo konformnost.</li>
+<li><strong>Disidentov status.</strong> Edwin Hollander je opisal <em>kredite idiosinkratičnosti</em> (idiosyncrasy credits): spoštovani člani, ki so veliko prispevali, imajo več svobode za odstopanje. Novinec, ki reče isto, je kaznovan hitreje.</li>
+<li><strong>Ali ima zaveznika.</strong> V poskusih s konformnostjo Solomona Ascha je že en sam drug udeleženec, ki se ni strinjal z večino, močno zmanjšal konformnost. Prav osamljenost je tisto, zaradi česar skupinski pritisk deluje.</li>
+</ul>
+<h3>Kako vloge v tem procesu delujejo skupaj</h3>
+<p>Vsaka vloga iz 2. poglavja ima v odzivu skupine svoj del.</p>
+<div class="tw"><table class="parts">
+
+<thead>
+<tr class="header">
+<th>Vloga</th>
+<th>Glavni del v procesu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Pravi verujoči</td>
+<td>Vodijo stopnjo prepričevanja</td>
+</tr>
+<tr class="even">
+<td>Pragmatični verujoči</td>
+<td>Med prepričevanjem in pritiskom branijo družbeno vrednost ideologije</td>
+</tr>
+<tr class="odd">
+<td>Ravnodušni konformisti</td>
+<td>Omogočijo, da izključitev deluje</td>
+</tr>
+<tr class="even">
+<td>Dvomeči konformisti</td>
+<td>So občinstvo, ki mu je proces namenjen</td>
+</tr>
+<tr class="odd">
+<td>Iskalci statusa</td>
+<td>Poganjajo stopnji pritiska in etiketiranja</td>
+</tr>
+<tr class="even">
+<td>Oblastiželjneži, obrambni</td>
+<td>Ščitijo sami sebe: pridružijo se pritisku ali se umaknejo</td>
+</tr>
+<tr class="odd">
+<td>Oblastiželjneži, pridobitniški</td>
+<td>Primer tiho izkoristijo v svoj prid</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Pravi verujoči vodijo stopnjo prepričevanja.</strong> Njihova skrb je večinoma iskrena. Disidenta želijo nazaj, ker verjamejo, da izgublja nekaj resničnega. Prav ta iskrenost naredi zgodnjo stopnjo tako učinkovito in tako bolečo za zavrnitev, saj se disident upira ljudem, ki jim je zanj iskreno mar. Verniki so lahko pozneje tudi ostri, zlasti ko v disidentu vidijo nevarnost za druge.</p>
+<p><strong>Pragmatični verujoči stopnjama prepričevanja in pritiska dodajo drugačen argument.</strong> Disidenta ne poskušajo prepričati, da je nauk resničen. Trdijo, da je javno spraševanje o njem neodgovorno: lahko bi škodilo veri drugih, oslabilo skupnost ali pustilo praznino. To skupini omogoča, da nasprotovanje obravnava kot družbeno nevarnost, tudi ko na disidentove argumente ne zna odgovoriti.</p>
+<p><strong>Ravnodušni konformisti omogočijo, da izključitev deluje.</strong> Redko kaj začnejo, a sledijo. Človeka nehajo vabiti, se mu izogibajo na dogodkih in sprejmejo etiketo, ne da bi jo preverili. Ostracizem boli le zato, ker sodeluje toliko ljudi, in večina od njih je konformistov. Njihova pasivnost deluje tudi kot odobravanje: ko nihče ne ugovarja, je dejanje videti legitimno.</p>
+<p><strong>Dvomeči konformisti so občinstvo, ki mu je ves proces namenjen.</strong> Izključitev je manj namenjena disidentu kot tistim, ki opazujejo, in največ se iz nje lahko naučijo prav tisti, ki zasebno delijo njegove dvome. Vidijo, koliko stane spregovoriti, in molčijo. Nekateri se celo pridružijo pritisku, da bi prikrili lastne dvome, in se vedejo kot obrambni oblastiželjneži.</p>
+<p><strong>Iskalci statusa poganjajo stopnji pritiska in etiketiranja.</strong> Disident je zanje priložnost. Biti prvi, ki poimenuje problem (»nanj je vplival …«), izrazi zaskrbljenost ali prilepi etiketo, javno pokaže njihovo zvestobo, obsojanje disidenta pa jih postavi v položaj moralne večvrednosti. Ker je zasluga odvisna od tega, da so videni, delujejo tam, kjer drugi gledajo: na sestankih, v pogovorih med člani in na spletu. Zadevo stopnjujejo in zasebno vprašanje spremenijo v moralni primer. S tem se pokažejo kot branilci vrednot in pripovedi skupine ter postanejo hkrati pomembni in strah vzbujajoči. Nekateri člani se z njimi strinjajo in občudujejo njihovo odločnost; drugi jim sledijo le iz strahu, da bi postali naslednja tarča. To je kombinacija prestiža in dominance, opisana spodaj. Ko tekmuje več iskalcev statusa, skuša vsak druge preseči v moralni odločnosti, kar Tosi in Warmke imenujeta <em>stopnjevanje</em> (ramping up), in pritisk na disidenta lahko naraste daleč čez tisto, kar bi upravičevalo prvotno vprašanje. Pri vsem tem malo tvegajo, ker za njimi stojijo vrednote skupine.</p>
+<p><strong>Obrambni oblastiželjneži ščitijo sami sebe.</strong> Skrbi jih, da bi primer lahko pritegnil pozornost k njihovim lastnim dvomom ali jih pokazal kot nelojalne, zato se pritisku bodisi vidno pridružijo bodisi se umaknejo. Predvsem pa ne nasprotujejo razlagi primera, ki jo ima skupina, tudi ko zasebno sumijo, da ima disident prav.</p>
+<p><strong>Pridobitniški oblastiželjneži primer izkoristijo.</strong> Za razliko od iskalcev statusa redko iščejo javno priznanje in pogosto ostajajo v ozadju. Zanje je disident priložnost, ki jo je treba izrabiti. Primer lahko tiho usmerjajo, medtem ko vidno delo opravljajo drugi, oslabijo tekmeca tako, da ga povežejo z disidentom, ali pa, če se veter obrne, stopijo na disidentovo stran. Ne zanima jih izid sam, temveč to, kaj lahko od njega pridobijo.</p>
+<p><strong>Kdo odloči o izidu?</strong> V večini današnjih skupin nihče. Izključitev poteka neformalno, prek zgoraj opisane skupinske dinamike: povabila prenehajo, etiketa se širi in nihče posebej ničesar ne odloči. Formalne odločitve so še vedno pomembne v dveh vrstah okolij: v skupinah z visoko stopnjo nadzora, na primer v skupnostih, ki člane formalno izključijo in se jih nato izogibajo, in povsod, kjer je ideologija povezana s preživetjem, na primer ko cerkveni delodajalec odpusti uslužbenca ali stranka izključi člana. Tudi brez formalnih odločitev ljudje z avtoriteto ali visokim ugledom izid oblikujejo s signali, ki jih pošiljajo. Pripomba, hladen pozdrav ali opazen molk skupini sporoči, kako naj ravna z disidentom, jasna beseda podpore pa lahko proces ustavi. Taki ljudje lahko pripadajo kateri koli vlogi, njihova vloga pa spremeni razlog za signal. Za oblastiželjneža ne štejejo disidentovi argumenti, temveč to, kaj primer pomeni za njegov lastni položaj.</p>
+<p><strong>Proces odloči, ali disident ostane reformator ali postane izstopnik ali revolucionar.</strong> Kdor začne kot reformator in dobronamerno argumentira, pa namesto odgovorov dobi etikete, navadno bodisi odide bodisi postane dovolj zagrenjen, da si želi uničenja. Prav odziv skupine je tisto, kar morebitne reformatorje spremeni v izstopnike ali revolucionarje.</p>
+<p>Sistem ne potrebuje nobene zarote ali usklajevanja. Vsaka vloga deluje po svojem motivu in skupaj ustvarijo zanesljiv mehanizem, ki odstrani nasprotovanje in odvrne vse druge. Zato deluje tako dolgo in zato ga je težko reformirati: noben posameznik ni zanj odgovoren.</p>
+<h3>Zakaj se skupine tako odzivajo</h3>
+<p>Odzivi, opisani v tem poglavju, niso značilni le za religijo ali katero koli posamezno ideologijo. Koreninijo v tem, kako se je razvil človek. Večino človeške zgodovine so ljudje živeli v majhnih skupinah po nekaj ducatov, vpetih v širše skupnosti do približno 150 ljudi, kar je številka, ki jo je antropolog Robin Dunbar predlagal kot naravno velikost človeške družbene mreže. Več teženj, ki so se razvile v takem okolju, še danes oblikuje, kako skupine ravnajo z disidenti.</p>
+<p><strong>Izključitev je nekoč pomenila smrt.</strong> Sam človek ni mogel najti dovolj hrane, se braniti pred plenilci ali preživeti bolezni. Izgon iz skupine je bil skoraj smrtna obsodba. Psihologa Roy Baumeister in Mark Leary sta trdila, da je zaradi tega <em>potreba po pripadnosti</em> postala temeljno človeško gonilo. Raziskava Naomi Eisenberger, Matthewa Liebermana in Kiplinga Williamsa je pokazala, da ostracizem aktivira možganske sisteme, ki se prekrivajo s tistimi, ki sodelujejo pri telesni bolečini, kar nakazuje, da socialna bolečina deluje kot alarm, tako kot telesna. Kako tesno je to prekrivanje, je še predmet razprave, da pa je izključitev doživeta kot resnično boleča, je dobro potrjeno.</p>
+<p><strong>Konformnost kot strategija učenja.</strong> V svetu brez znanosti in pisnih zapisov je bilo posnemanje tega, kar je počela večina okoli tebe, navadno dobra strategija, ker so navade večine te ljudi praviloma ohranile pri življenju. Antropologa Robert Boyd in Peter Richerson to imenujeta <em>konformistični prenos</em> (conformist transmission). Težnja vztraja še danes, tudi ko se večina moti, in zaradi nje je disident videti ne le drugačen, temveč v zmoti.</p>
+<p><strong>Prepričanja kot znaki članstva.</strong> Skupna prepričanja kažejo, kdo pripada skupini. Prepričanja, ki so draga ali nenavadna, so posebej zanesljivi signali, ker jih nihče ne sprejme brez resnične zavezanosti. Antropolog Richard Sosis je ugotovil, da so verske komune iz 19. stoletja z zahtevnejšimi pravili preživele dlje od tistih, ki so zahtevale manj. Presenetljivo to ni veljalo za posvetne komune, kjer draga pravila niso pomagala. To pojasnjuje, zakaj se spraševanje o prepričanju bere kot spraševanje o zvestobi: prepričanje deluje kot članska izkaznica.</p>
+<p><strong>Kaznovanje tistih, ki kršijo pravila.</strong> Sodelovanje v skupinah deluje le, če so kaznovani tisti, ki druge izkoriščajo. Ekonomista Ernst Fehr in Simon Gächter sta v poskusih pokazala, da so ljudje pripravljeni plačati iz lastnega žepa, da bi kaznovali zastonjkarje, tudi ko od tega nimajo ničesar. Isti nagon se obrne proti nekomu, ki krši norme prepričanj skupine, tudi če ta nikomur ne škoduje.</p>
+<p><strong>Mi in oni.</strong> Socialni psiholog Henri Tajfel je v svojih poskusih z <em>minimalnimi skupinami</em> pokazal, da celo skupine, oblikovane na nepomembni podlagi, na primer po tem, kateremu od dveh slikarjev kdo daje prednost, hitro začnejo favorizirati lastne člane. Skupinsko identiteto je lahko sprožiti in težko izklopiti. Disident se premika od »nas« proti »njim«, in ker je bil nekoč del »nas«, ga presojajo še posebej strogo.</p>
+<p><strong>Prezir do zunanjih.</strong> Favoriziranje lastne skupine ne pomeni samodejno sovraštva do drugih. Psihologinja Marilynn Brewer je pokazala, da sta ljubezen do lastne skupine in sovraštvo do tuje ločeni težnji: sovražnost se razvije predvsem, ko skupine tekmujejo za vire ali se čutijo ogrožene. Muzafer Sherif je to pokazal v poskusu Robbers Cave (1954). Dve skupini običajnih dečkov na poletnem taboru sta hitro razvili prezir druga do druge, ko so ju postavili v medsebojna tekmovanja: prišlo je do zmerjanja, vpadov v koče nasprotnikov in pretepov v jedilnici. Evolucijski modeli Jung-Kyoo Choija in Samuela Bowlesa nakazujejo, da je <em>parohialni altruizem</em> (parochial altruism), velikodušnost do lastne skupine v kombinaciji s sovražnostjo do zunanjih, morda pomagal skupinam zmagovati v spopadih v človeški prazgodovini. Prezir ima funkcijo tudi znotraj skupine: prikazovanje zunanjih kot neumnih, nemoralnih ali nevarnih naredi skupino v primerjavi boljšo, odhod pa je videti kot korak navzdol. V skrajni obliki prezir postane <em>dehumanizacija</em>, dojemanje pripadnikov drugih skupin kot ne povsem človeških, za katero so psiholog Nick Haslam in drugi pokazali, da znižuje zavore pred slabim ravnanjem z njimi. Za disidenta to pomeni, da prestop meje nikoli ni nevtralen: premika se proti kategoriji, ki se jo je skupina naučila prezirati.</p>
+<p><strong>Gnus in čistost.</strong> Ljudje so razvili to, kar psiholog Mark Schaller imenuje <em>vedenjski imunski sistem</em> (behavioral immune system): težnjo, da čutijo gnus do vsega, kar bi lahko prenašalo bolezen, vključno z neznanimi ljudmi in običaji. Ta gnus se zlahka prenese na moralna in ideološka vprašanja. Mnoge religije in ideologije govorijo o čistosti in onečiščenju: neverniki so »nečisti«, drugačne ideje so »strup« ali »okužba«, stik z zunanjimi je nevarnost za dušo. Psiholog Jonathan Haidt opisuje svetost in čistost kot enega od temeljev, s katerimi ljudje presojajo, kaj je prav in kaj narobe. Ko je nasprotovanje občuteno kot onečiščenje, se ljudje disidentu ne izogibajo zaradi njegovih argumentov, temveč zato, ker se ob njem nagonsko ne počutijo varne.</p>
+<p><strong>Status in prestiž.</strong> Človeške skupine so od nekdaj imele hierarhije. Joseph Henrich in Francisco Gil-White razlikujeta dve poti do visokega statusa: <em>dominanco</em>, pridobljeno s silo in strahom, in <em>prestiž</em>, pridobljen z znanji ali lastnostmi, ki jih drugi občudujejo. V ideoloških skupinah postaneta vidna predanost in zvestoba vir prestiža. To pojasnjuje iskalce statusa iz 2. poglavja, ki uporabljajo obe poti hkrati: njihova vidna zvestoba prinaša prestiž, nadzorovanje in kaznovanje drugih pa je oblika dominance. Disident ponuja priložnost za oboje.</p>
+<p><strong>Ugled in opravljanje.</strong> Robin Dunbar je trdil, da se je opravljanje razvilo kot način spremljanja, komu je mogoče zaupati, v skupinah, prevelikih, da bi lahko vsak opazoval vsakega. Ugled odloča, ali bodo drugi s teboj sodelovali. Zato etiketiranje (3. stopnja) deluje tako dobro: ko je nekdo v pogovorih, v katerih ne sodeluje, opisan kot »izgubljen« ali »nevaren«, njegov ugled potuje hitreje od njegovih argumentov in ljudje, ki z njim niso nikoli govorili, spremenijo svoje ravnanje z njim.</p>
+<p><strong>Ogroženost skupino bolj poveže.</strong> Ko se skupina čuti ogroženo od zunaj, se člani tesneje povežejo, sprejmejo močnejše vodstvo in manj tolerirajo notranje nasprotovanje. V politiki je to znano kot učinek <em>zbiranja okoli zastave</em> (rally around the flag). V evolucijskem smislu je povezanost ob ogroženosti skupinam pomagala preživeti spopade. Pojasnjuje tudi, zakaj so ideologije, ki se opisujejo kot obkrožene s sovražniki, kot so sovražen posvetni svet, pokvarjena elita ali tuja sila, posebej nestrpne do nasprotovanja: dvomljivca zlahka vidijo kot zaveznika sovražnika.</p>
+<p><strong>Neskladje.</strong> Te težnje so se razvile za majhne skupine, v katerih je bilo preživetje odvisno od ene same skupine. Danes lahko človek zapusti eno skupnost in se pridruži drugi, preživetje pa ni več odvisno od nobene posamezne skupine. Alarm pa se še vedno sproži, kot da bi bilo. Evolucijski psihologi temu pravijo <em>neskladje</em> (mismatch) med razvitim odzivom in sodobnim okoljem. To se neposredno navezuje na 6. poglavje: socialna država in eksistencialna varnost zmanjšata dejansko nevarnost izključitve, ne pa tudi nagonskega strahu pred njo.</p>
+<p>Evolucijske razlage so deloma rekonstrukcije preteklosti, ki je ni mogoče neposredno opazovati, in kritiki upravičeno svarijo pred »zgodbicami po meri« (just-so stories), ki za nazaj pojasnijo vse. Dokazi so najmočnejši za težnje, ki so bile preizkušene eksperimentalno, kot so socialna bolečina, konformnost, kaznovanje zastonjkarjev, favoriziranje lastne skupine in sovražnost med tekmujočimi skupinami. Šibkejši so za specifične trditve o tem, kako so se razvila posamezna vedenja. Skupaj pa te težnje pojasnjujejo, zakaj se štiri stopnje pojavljajo tako zanesljivo, v tolikih skupinah, ne da bi jih kdo načrtoval.</p>
+<h3>Onkraj religije</h3>
+<p>Iste štiri stopnje se pojavljajo v političnih strankah, ki izključijo člane, ki prekršijo linijo, v sovjetskih čistkah in v Ameriki McCarthyjeve dobe, kjer so osumljeni komunisti izgubljali kariere in prijateljstva. Pojavljajo se v spletnih skupnostih vseh političnih usmeritev, kjer drugače misleča objava sproži najprej popravljanje, nato obtožbe, nato množični napad in blokiranje. Pojavijo se lahko tudi v skupnostih nekdanjih vernikov in v posvetnih aktivističnih skupinah, ki lahko s članom, ki se znova približuje religiji, ravnajo podobno kot Cerkev z odpadnikom. Psiholog Irving Janis je sorodni vzorec v vladnem in korporativnem odločanju opisal kot <em>skupinsko mišljenje</em> (groupthink): tesno povezane ekipe zatrejo dvome, da bi ohranile enotnost, kot pri načrtovanju neuspele invazije v Prašičjem zalivu leta 1961. Niti znanost ni imuna. Zdravnik Ignaz Semmelweis, ki je v 1840-ih na Dunaju pokazal, da umivanje rok preprečuje smrtonosno porodniško vročico, je tam izgubil položaj, kolegi pa so njegove ugotovitve večinoma prezrli, ker se jim je posledica, da bolezen prenašajo zdravniki, zdela nesprejemljiva.</p>
+</section><section id="molk"><h2>5. Mehanizmi nepoštenosti in molka</h2>
+<p>Ideologija je videti bolj enotna, kot je, ker mnogi ne povedo, kaj vedo ali mislijo. Nekateri namerno zavajajo, nekateri pomembno znanje zadržijo zase, nekateri pa preprosto molčijo. Motivi segajo od lastnega interesa do sočutja, učinek na ideologijo pa je podoben: dvomi ostanejo nevidni in videz strinjanja preživi.</p>
+<h3>Tri ravni zadrževanja</h3>
+<p>Ni vse zadrževanje enako in razlike so pomembne.</p>
+<ul>
+<li><strong>Aktivno zavajanje</strong> pomeni namerno ustvarjanje napačnega prepričanja pri drugih: pretvarjanje, da verjameš v nekaj, v kar ne verjameš, pridiganje nauka, ki si ga zavrnil, ali uporabo besed, za katere veš, da bodo razumljene zavajajoče. Ekonomist Timur Kuran splošni pojav imenuje <em>potvarjanje preferenc</em> (preference falsification): javno izražanje preference, ki se razlikuje od zasebne. Z vidika vlog iz 2. poglavja je potvarjanje preferenc tisto, kar imajo skupnega dvomeči konformisti, večina oblastiželjnežev in iskalci statusa, ki ne verjamejo: njihova javna podpora ne temelji na zasebnem prepričanju. Zato je ideologija, ki jo držijo pokonci predvsem oni, lahko videti trdna in se kljub temu nenadoma sesuje (7. poglavje).</li>
+<li><strong>Prikrivanje</strong> pomeni, da veš nekaj pomembnega in to skrivaš pred ljudmi, ki se zanašajo nate, da jim poveš resnico. Pastor, ki pozna zgodovinske raziskave Svetega pisma, a jih nikoli ne omeni občestvu, ki mu zaupa, da ga bo poučeval, prikriva.</li>
+<li><strong>Molk</strong> pomeni, da svojega mnenja ne izraziš tam, kjer nihče ni odvisen od tega, da ga sliši. Sodelavec, ki v službi nikoli ne govori o religiji, ne ustvari nobenega napačnega prepričanja, prispeva pa k splošnemu vtisu, da nihče ne dvomi.</li>
+</ul>
+<p>Prvi dve ravni sta nepoštenost v polnem pomenu. Tretja ni laž, prispeva pa k istemu učinku. Skupaj so razlog, da je dejansko stanje prepričanj v skupini skoraj vedno skrito.</p>
+<h3>Zakaj duhovniki in voditelji morda ne povedo vse resnice</h3>
+<p>Mnogi duhovniki in pastorji vedo o temeljih svoje religije več, kot delijo s svojimi občestvi. Osrednja semenišča poučujejo zgodovinsko-kritično metodo, ki Sveto pismo obravnava kot zbirko človeških besedil, ki jih je skozi stoletja napisalo veliko avtorjev, s protislovji, poznejšimi predelavami in prevzemi iz starejših izročil. Novozavezni strokovnjak Bart Ehrman je opazil (<em>Jesus, Interrupted</em>, 2009), da se mnogi duhovniki tega naučijo med izobraževanjem, nato pa to s prižnice le redko omenijo. Daniel Dennett in Linda LaScola sta šla dlje in intervjuvala duhovnike, ki so povsem nehali verjeti, a so še naprej pridigali (<em>Caught in the Pulpit</em>, 2013). Navadno je hkrati vpletenih več motivov.</p>
+<ul>
+<li><strong>Preživetje.</strong> Duhovnikova izobrazba ga usposablja le za malo drugega. V mnogih Cerkvah so njegov dohodek, stanovanje, zavarovanje in pokojnina odvisni od njegovega položaja. Povedati vso resnico bi ga lahko naenkrat stalo vsega. <em>(Prikrivanje ali aktivno zavajanje; obrambni oblastiželjnež.)</em></li>
+<li><strong>Pripadnost in identiteta.</strong> Za mnoge duhovnike je Cerkev ves njihov družbeni svet: prijatelji, skupnost, vsakdanjik in občutek sebe, včasih tudi zakon in družinski odnosi. Izguba tega je pogosto večja cena od finančne.</li>
+<li><strong>Pastoralna skrb.</strong> Nekateri duhovniki molčijo iz iskrene želje, da ne bi komu vzeli tolažbe, na primer starejši vdovi, ki upa, da bo spet videla moža. Morda verjamejo, da preprosta vera ljudem daje smisel in skupnost, ne glede na to, ali je vsak nauk dobesedno resničen. <em>(Prikrivanje iz prepričanja; pragmatični verujoči iz 2. poglavja.)</em></li>
+<li><strong>Strah pred pohujšanjem.</strong> Krščansko izročilo močno svari pred tem, da bi kdo pohujšal »katerega od teh malih« (Mt 18,6). Pastor se lahko boji, da bi njegovi dvomi omajali vero šibkejših vernikov in škodovali skupnosti, za služenje kateri je bil posvečen.</li>
+<li><strong>Dve ravni resnice.</strong> Zamisel, da izobraženi lahko vedo stvari, ki jih množicam ne bi smeli povedati, je starodavna: Platonova »plemenita laž«, srednjeveška razprava o »dvojni resnici«. Nekateri duhovniki sami gojijo prefinjeno, simbolno vero, ljudsko verovanje pa puščajo nedotaknjeno.</li>
+<li><strong>Dvojni pomen.</strong> Mnogi pridigarji uporabljajo jezik, ki ga je mogoče slišati na dveh ravneh. »Kristus je vstal od mrtvih« lahko za občestvo pomeni dobesedni dogodek, za pridigarja pa simbolno prenovo. Nihče ne reče ničesar napačnega, a občestvo ostane s prepričanjem, ki ga pridigar ne deli. <em>(Aktivno zavajanje z izbiro besed.)</em></li>
+<li><strong>Institucionalni interes.</strong> Cerkve imajo od ljudske vere korist prek romanj, relikvij, čudežnih kultov, darov in duhovniške avtoritete. Duhovnike vežejo tudi zaobljube, nauk in predstojniki, poučevanje v nasprotju z uradnim naukom pa lahko vodi v disciplinski ukrep ali odstavitev. <em>(Pridobitniški oblastiželjnež ali institucija, ki ravna kot on.)</em></li>
+<li><strong>Lastna negotovost.</strong> Ni vsak duhovnik, ki pozna raziskave, nehal verjeti. Mnogi ohranjajo oboje hkrati. Drugi niso prepričani in svoje dvome zadržijo zase, ker jih niso razrešili, občestva pa s prižnice navadno pričakujejo samozavest.</li>
+</ul>
+<p>Ne molčijo vsi verski voditelji. Nekateri teologi in pastorji kritične raziskave poučujejo odkrito in trdijo, da bi morala vera preživeti resnico o lastnih virih. Drugi so zapustili svoje položaje in našli podporo prek mrež, kot je Clergy Project. Njihov obstoj kaže, da je molk izbira, čeprav sprejeta pod močnim pritiskom.</p>
+<h3>Zakaj ljudje od zunaj morda ne povedo vse resnice</h3>
+<p>Tudi ljudje zunaj religije, kot so neverujoči, pripadniki drugih ver, znanstveniki, prijatelji, družinski člani in sodelavci, pogosto ne povedo, kaj v resnici mislijo. Nekatera prepričanja imajo morda za napačna, škodljiva ali čudna, pa vendar ne rečejo ničesar, spremenijo temo ali vljudno pokimajo.</p>
+<ul>
+<li><strong>Ohranjanje odnosov.</strong> Sin noče prizadeti svoje pobožne matere, prijatelj noče izgubiti prijateljstva. Dvom o temelju življenja drugega človeka deluje kot napad nanj in ga ta pogosto tudi tako doživi.</li>
+<li><strong>Norme vljudnosti.</strong> Mnoge kulture si delijo nenapisano pravilo, da se o religiji in politiki ne govori. Kdor ga prekrši, pogosto velja za problem, ne glede na to, ali ima prav. Že sama norma prepričanja ščiti pred razpravo.</li>
+<li><strong>Sočutje.</strong> Malo neverujočih bi umirajoči babici reklo, da po njihovem mnenju nihče ne posluša njenih molitev. Ko vera nekomu očitno daje moč, se zdi molk prijaznejši od poštenosti.</li>
+<li><strong>Spoštovanje avtonomije.</strong> Mnogi ljudje od zunaj menijo, da je to, kar verjame odrasel človek, njegova stvar. To razmišljanje je vredno spoštovanja, a se pogosto razširi tudi na prepričanja, ki škodujejo otrokom ali tretjim osebam.</li>
+<li><strong>Občutek, da ne bo pomagalo.</strong> Pri prepričanjih, povezanih z identiteto, neposredno soočenje pogosto sproži obrambo namesto premisleka. Če spregovoriti nekaj stane in nič ne doseže, se zdi molk racionalen.</li>
+<li><strong>Poklicna in družbena cena.</strong> V verskih okoljih lahko odkrito kritičen neverujoči izgubi stranke, poklicne priložnosti ali sprejetost v kraju. Raziskave Willa Gervaisa in sodelavcev so pokazale, da so ateisti v mnogih državah med skupinami, ki jim ljudje najmanj zaupajo.</li>
+<li><strong>Pravna in fizična nevarnost.</strong> V nekaterih državah je kritika religije kazniva kot bogokletje ali odpadništvo. Tudi v sekularnih državah so se kritiki religije soočali z grožnjami in nasiljem.</li>
+<li><strong>Strah, da bi veljali za predsodkarske.</strong> Kritika manjšinskih religij se zlahka pomeša s sovražnostjo do njihovih pripadnikov kot ljudi, včasih pa to res je sovražnost. Ljudje od zunaj, ki želijo kritizirati ideje, ne da bi napadali ljudi, to razliko v javnosti pogosto težko ohranijo. V močno religioznih družbah stigmo nosi kritika večinske religije.</li>
+<li><strong>Strategija.</strong> Politiki potrebujejo verne volivce, podjetja pa nočejo izgubiti strank. Biolog Stephen Jay Gould je predlagal, da sta znanost in religija »neprekrivajoča se magisterija« (non-overlapping magisteria). Kritiki so trdili, da to ni bilo toliko filozofsko stališče kot mirovna pogodba, namenjena temu, da bi poučevanje evolucije ostalo politično sprejemljivo.</li>
+<li><strong>Kulturna pripadnost.</strong> Mnogi ljudje od zunaj so zunaj le deloma. V Avstriji in podobnih državah mnogi ne verjamejo več, a ostajajo člani Cerkve, krščujejo otroke in se poročijo v cerkvi. Odkrita kritika vere bi jih oddaljila od lastne kulture in družinske zgodovine.</li>
+<li><strong>Lastna negotovost.</strong> Pošteni ljudje od zunaj vedo, da se tudi sami lahko motijo, in o določeni veri morda vedo premalo, da bi jo pošteno kritizirali.</li>
+</ul>
+<p>Nekateri od teh razlogov vključujejo aktivno zavajanje (pritrjevanje, medtem ko misliš nasprotno), večina pa molk. Učinek se kljub temu sešteva: verniki le redko slišijo resne dvome v spoštljivi obliki od ljudi, ki jih spoštujejo. Kar slišijo, navadno prihaja od najbolj napadalnih kritikov, kar potrjuje podobo, da je dvom sovražen.</p>
+<h3>Dvomeči konformisti</h3>
+<p>Največja skrita skupina je znotraj ideologije: dvomeči konformisti iz 2. poglavja, ki zasebno dvomijo, a se še naprej vedejo kot verniki. Politologinja Elisabeth Noelle-Neumann je opisala <em>spiralo molka</em>: ljudje, ki mislijo, da je njihovo stališče manjšinsko, molčijo, zaradi česar je stališče videti še redkejše, kar utiša še več ljudi. Rezultat je tisto, kar socialni psihologi od Daniela Katza in Floyda Allporta naprej imenujejo <em>pluralistična nevednost</em> (pluralistic ignorance): mnogi člani zasebno dvomijo in vsak verjame, da je sam. To se dogaja na vseh ravneh, tudi med duhovniki, kjer vsak dvomeči pastor morda domneva, da so njegovi kolegi iskreni.</p>
+<h3>Kako nepoštenost in molk držita ideologijo skupaj</h3>
+<p>Aktivno zavajanje, prikrivanje in molk skupaj ustvarijo razkorak med tem, kar ljudje zasebno mislijo, in tem, kar javno kažejo. Kuran trdi, da zaradi tega razkoraka ideologija deluje veliko močnejša, kot je. Ker nihče ne vidi dejanske porazdelitve prepričanj, vsakdo svoje javno vedenje prilagodi namišljenemu soglasju, namišljeno soglasje pa se ohranja prav s tem prilagajanjem. Ideologija ne vztraja zato, ker bi bili ljudje prepričani, temveč zato, ker vsakdo verjame, da so prepričani vsi drugi.</p>
+<h3>Onkraj religije</h3>
+<p>V Sovjetski zvezi so državljani zasebno pripovedovali politične šale, javno pa hvalili sistem, načrtovalci pa so navzgor poročali izmišljene proizvodne številke, ker so vsi nad njimi pričakovali uspeh. V podjetjih zaposleni pogosto vedo, da izdelek ne deluje ali da so številke napihnjene, a molčijo, da bi obdržali službo, kot v podjetju za krvne preiskave Theranos, preden je bila razkrita njegova goljufija. V demokracijah ankete redno ugotavljajo, da ljudje skrivajo politična mnenja, za katera pričakujejo, da bodo v njihovem okolju nepriljubljena, in to v obe smeri, odvisno od okolja. Kjer koli je poštenost draga in molk poceni, se pojavijo iste tri ravni.</p>
+</section><section id="pogoji"><h2>6. Pogoji: zakaj so mehanizmi v nekaterih družbah močnejši</h2>
+<p>Doslej opisani mehanizmi obstajajo povsod, njihova moč pa se zelo razlikuje. Najbolje raziskan pogoj je eksistencialna varnost: države, v katerih se ljudje počutijo varne, so praviloma veliko manj religiozne. Pomembnih je še več drugih pogojev, ki so opisani na koncu poglavja.</p>
+<h3>Teorija eksistencialne varnosti</h3>
+<p>Politologa Pippa Norris in Ronald Inglehart sta okoli tega vzorca zgradila teorijo, <em>teorijo eksistencialne varnosti</em> (<em>Sacred and Secular</em>, 2004; 2. izdaja 2011). Eksistencialno varnost opredeljujeta kot občutek, da je človekovo preživetje dovolj zagotovljeno, da ga lahko jemlje kot samoumevno. Njuna osrednja trditev je, da je občutek ranljivosti za fizična, družbena in osebna tveganja eno glavnih gonil religioznosti. Ko se človekova varnost izboljšuje, pomen religije v življenju ljudi navadno upada.</p>
+<h3>Kako varnost slabi mehanizme</h3>
+<p>Številni notranji in zunanji mehanizmi so odvisni od strahu in potrebe. Varnost slabi prav te:</p>
+<ul>
+<li><strong>Strah pred smrtjo, boleznijo in nesrečo.</strong> Kjer je zdravstvo dobro in pričakovana življenjska doba dolga, se ljudje s smrtjo srečujejo redkeje in pozneje v življenju. Tolažbo religije še vedno cenijo, a jo potrebujejo manj nujno.</li>
+<li><strong>Odvisnost od skupnosti.</strong> V revnejših ali negotovih družbah je verska skupnost pogosto glavna varnostna mreža: pomaga v bolezni, daje hrano v težkih časih in je mreža za delo in poroko. V varnih družbah to vlogo prevzamejo socialna država, pokojnine in zdravstveno zavarovanje. Odhod ne ogroža več preživetja, kar močno zniža ceno spraševanja in izključitve.</li>
+<li><strong>Potreba po razlagi trpljenja.</strong> Ko je življenje manj nepredvidljivo, se vprašanje »zakaj se je to zgodilo prav meni?« pojavlja redkeje in manj boleče.</li>
+<li><strong>Medgeneracijski prenos.</strong> Inglehart je poudarjal, da se sprememba dogaja predvsem med generacijami. Odrasli se vere le redko odrečejo, otroci, ki odraščajo v varnosti, pa jo potrebujejo manj, zato vsaka generacija začne manj religiozna od prejšnje.</li>
+</ul>
+<p>Z vidika modela vlog varnost deluje predvsem na tiste, ki ideologijo podpirajo, ne da bi vanjo verjeli. Z znižanjem cene odhoda obrambnim oblastiželjnežem in dvomečim konformistom omogoči, da ravnajo po tem, kar že mislijo, običajem, ki držijo ravnodušne konformiste, pa pusti, da iz generacije v generacijo zbledijo. Varnost le redko spremeni mišljenje tistih, ki so že pravi verujoči, spremeni pa, koliko je novih: otroci, ki odraščajo v varnosti, vero potrebujejo manj in manj jih postane pravih verujočih. Negotovost lahko deluje v nasprotni smeri. Po potresu v Christchurchu leta 2011 je religiozna vera med ljudmi na prizadetem območju narasla, drugod po Novi Zelandiji pa je še naprej upadala, v prvih mesecih pandemije covida-19 pa je spletno iskanje molitve doseglo najvišjo raven, kar so jih kdaj zabeležili. Težki časi pa lahko vero tudi zlomijo in takšni porasti niso vedno trajni.</p>
+<h3>Dokazi</h3>
+<ul>
+<li><strong>Med državami:</strong> religioznost močno korelira z revščino, neenakostjo in šibko socialno zaščito. Nordijske države in Japonska so med najvarnejšimi in najmanj religioznimi družbami.</li>
+<li><strong>Znotraj držav:</strong> revnejši in manj varni ljudje so praviloma bolj religiozni.</li>
+<li><strong>Skozi čas:</strong> študije, ki države spremljajo desetletja, ugotavljajo, da rast varnosti spremlja upad religioznosti, upad varnosti pa večji poudarek na religiji. Po padcu komunizma v 1990-ih se je religija v več postsovjetskih državah okrepila. Ekonomska varnost se je takrat zrušila, kar se ujema s teorijo, hkrati pa se je končala tudi državna represija nad religijo, zato je oba učinka težko ločiti.</li>
+<li><strong>Združene države:</strong> dolgo so veljale za izjemo (bogate, a religiozne), a se s teorijo deloma ujemajo. Imajo večjo neenakost in šibkejšo socialno varnostno mrežo kot Zahodna Evropa in so se od 1990-ih naprej hitro sekularizirale. Raziskava Religious Landscape Study 2023–24 središča Pew Research Center je ugotovila, da je delež kristjanov med prebivalstvom približno od leta 2019 razmeroma stabilen in da se je rast deleža ljudi brez verske pripadnosti ustavila, vsaj za zdaj. Ker so mladi odrasli še vedno veliko manj religiozni od starejših, bi generacijska zamenjava upad lahko še nadaljevala.</li>
+</ul>
+<h3>Zapleti</h3>
+<ul>
+<li><strong>Bogastvo ni isto kot varnost.</strong> Zalivske države so bogate, a ostajajo zelo religiozne. Varnost je tam porazdeljena neenakomerno, religijo pa uveljavlja država, kar družbeno in pravno ceno spraševanja ohranja visoko.</li>
+<li><strong>Zgodovina je pomembna.</strong> Češka je ena najmanj religioznih držav v Evropi, Poljska pa ob podobni ravni varnosti ostaja veliko bolj religiozna. Razliko navadno pojasnjujejo z zgodovino: v češkem spominu je bilo katolištvo povezano s habsburško oblastjo in zatiranjem husitskega izročila, na Poljskem pa je bila Katoliška cerkev simbol narodnega upora, zlasti v času komunizma.</li>
+<li><strong>Konkurenčne razlage.</strong> Rodney Stark in Roger Finke sta predlagala teorijo »verskega trga«: religija uspeva tam, kjer za člane tekmuje veliko Cerkva, in upada tam, kjer prevladuje ena sama državna Cerkev. Norris in Inglehart sta odgovorila, da se ta pogled preveč opira na izbrane anomalije in na Združene države kot nenavaden primer.</li>
+<li><strong>Prepleteni dejavniki.</strong> Izobrazba, urbanizacija, verska svoboda in stik z drugimi svetovnimi nazori rastejo skupaj z varnostjo. Težko je ločiti, kateri od njih povzroča upad; najverjetneje gre za kombinacijo.</li>
+<li><strong>Globalni preobrat.</strong> Religiozno, manj varno prebivalstvo ima praviloma več otrok. Svet kot celota bi zato lahko postal bolj religiozen, čeprav se bogate države sekularizirajo.</li>
+</ul>
+<h3>Drugi pogoji</h3>
+<p>Varnost ni edini pogoj, ki spreminja moč mehanizmov:</p>
+<ul>
+<li><strong>Državno uveljavljanje in pravo.</strong> Kjer sta bogokletje in odpadništvo kazniva ali kjer je religija povezana z državljanstvom ali družinskim pravom, ostaja cena spraševanja visoka ne glede na bogastvo.</li>
+<li><strong>Povezanost in zunanja ogroženost.</strong> Kot je opisano v 4. poglavju, skupine, ki se čutijo oblegane, strožje uveljavljajo konformnost. Manjšine pod pritiskom in večine, ki verjamejo, da so pod pritiskom, navadno manj tolerirajo notranje nasprotovanje.</li>
+<li><strong>Pluralizem in verodostojnost.</strong> Sociolog Peter Berger je trdil, da prepričanja ostanejo samoumevna le, dokler jih podpira <em>struktura verodostojnosti</em> (plausibility structure): družbeni svet, v katerem jih delijo vsi okoli nas. Kjer se ljudje vsak dan srečujejo s številnimi svetovnimi nazori, se noben ne more zdeti samoumeven in notranji mehanizmi izgubijo del svoje moči.</li>
+<li><strong>Informacijsko okolje.</strong> Internet je kritične raziskave, pričevanja nekdanjih članov in druge svetovne nazore naredil dostopne skoraj vsem, kar slabi izogibanje informacijam. Hkrati spletne skupnosti in algoritmi priporočanja bolj kot kdaj koli prej olajšajo življenje v zaprtem krogu strinjanja. Neto učinek je odvisen od tega, kako ga ljudje uporabljajo.</li>
+<li><strong>Neposredna cena odhoda.</strong> Formalna pravila lahko delujejo v obe smeri. V Avstriji in Nemčiji izstop iz Cerkve odpravi obveznost plačevanja cerkvenega prispevka (<em>Kirchenbeitrag</em>, <em>Kirchensteuer</em>), zato odhod prihrani denar, in mnogi izstopijo prav v trenutku, ko prispe opomin za plačilo. Kjer članstvo prinaša dostop do šol, služb ali poroke, odhod stane več.</li>
+</ul>
+<h3>Kaj varnost pojasni in česa ne</h3>
+<p>Teorija pojasnjuje, zakaj potreba po religiji upade, ko se ljudje počutijo varne. Ne pokaže pa, da so ljudje, ki religijo zapustijo, pretehtali njene trditve. Varen človek lahko preprosto neha izvajati vero, ne da bi kdaj premislil argumente. Varnost predvsem odstrani motivacijo za obrambo prepričanja. Ali ljudje nato o njem razmišljajo kritično, je drugo vprašanje. To nakazuje tudi, da najboljši napovednik upada religije morda ni to, ali se ljudem zdijo argumenti za religijo prepričljivi, temveč to, ali čutijo, da jo potrebujejo. Dokazi kažejo, da jo potrebujejo veliko manj, ko je svet okoli njih postal varnejši.</p>
+<h3>Onkraj religije</h3>
+<p>Ista logika velja za politične ideologije. Negotovost, bodisi gospodarska kriza, vojna, množična brezposelnost ali hitre družbene spremembe, navadno krepi ideologije, ki obljubljajo zaščito, red in jasnega sovražnika. Klasičen primer je vzpon ekstremističnih gibanj v Evropi med veliko gospodarsko krizo v 1930-ih. Varnost pa ljudem daje svobodo, da imajo ohlapnejše, bolj pragmatične politične identitete, in zniža ceno nestrinjanja z lastno stranjo.</p>
+</section><section id="spremembe"><h2>7. Kako se ideologije spreminjajo</h2>
+<p>Kljub vsem tem mehanizmom se ideologije spreminjajo, včasih počasi, včasih nenadoma. Sprememba prihaja predvsem od dvomečih konformistov in treh vrst disidentov, njihovi učinki pa so zelo različni.</p>
+<h3>Kaj dosežejo dvomljivci in disidenti</h3>
+<ul>
+<li><strong>Dvomeči konformisti</strong> kratkoročno ne dosežejo ničesar vidnega, a kopičijo skrit potencial za nenadno spremembo.</li>
+<li><strong>Reformatorji</strong> ubirajo najbolj konstruktivno pot in so ideologije močno spremenili: protestantska reformacija, drugi vatikanski koncil, postopna liberalizacija mnogih veroizpovedi in Gorbačovov poskus reforme sovjetskega socializma. Reformatorji so pogosto pravi verujoči, a v novo različico ideologije, ne v sedanjo. Luther je verjel v krščanstvo, ne pa v Cerkev svojega časa; Gorbačov je verjel v socializem, ne pa v sovjetski sistem, kakršen je bil. Njihova zvestoba pripada različici, ki si jo želijo, ne tisti, ki obstaja, zato sodijo med disidente in ne med prave verujoče. Reforma pa nosi svoje tveganje. Luthrova reforma je razcepila zahodno krščanstvo, sledilo pa ji je več kot stoletje verskih vojn. Gorbačovova odprtost (<em>glasnost</em>) je znižala ceno spregovorjenja, dvomeči konformisti, ki jih je sprostila, pa so končali sistem, ki ga je želel prenoviti. Reforma lahko odpre vrata prav kaskadi, opisani spodaj.</li>
+<li><strong>Izstopniki</strong> delujejo predvsem s številom. Ko odide dovolj ljudi, institucija izgubi denar, člane in legitimnost ter je morda prisiljena v reformo. Upadanje članstva v Avstriji in Nemčiji na Cerkve izvaja resničen pritisk. Hirschman pa je svaril, da lahko lahek izstop odplakne tudi glasove, ki bi pritiskali za reformo, in za seboj pusti manjše in bolj togo jedro.</li>
+<li><strong>Revolucionarji</strong> imajo najslabšo bilanco, kot je pojasnjeno spodaj.</li>
+</ul>
+<h3>Kako manjšine pridobijo vpliv</h3>
+<p>Socialni psiholog Serge Moscovici je preučeval, kdaj manjšine spremenijo večine. Vpliv je bil najverjetnejši, ko je bila manjšina skozi čas <strong>dosledna</strong>, <strong>ni bila sovražna</strong> in jo je stališče <strong>vidno nekaj stalo</strong>, kar pomeni, da očitno ni imela ničesar pridobiti. Učinek se je pogosto pokazal pozno in zasebno: ljudje, ki so manjšino javno zavrnili, so svoje poglede pozneje tiho spremenili. Disident, ki ostane miren, dosleden in povezan, lahko zaseje ideje, ki rastejo še dolgo po pogovoru, tudi če jih skupina takrat zavrne. Aschova ugotovitev o enem samem zavezniku (4. poglavje) kaže v isto smer: disidenti so veliko učinkovitejši, kadar niso sami.</p>
+<h3>Nenadni zlom, ko se pretvarjanje konča</h3>
+<p>Timur Kuran je pojasnil, zakaj se ideologije, ki se zdijo stabilne, lahko sesujejo skoraj čez noč, pri čemer je gradil na <em>modelu praga</em> (threshold model) kolektivnega vedenja sociologa Marka Granovetterja. Vsak človek ima prag: število drugih, ki morajo spregovoriti, preden bo spregovoril sam. Ker toliko ljudi skriva svoja resnična stališča, nihče ne ve, kako blizu prelomne točke je sistem. Ko spregovori nekaj ljudi z nizkimi pragovi, jim sledijo drugi, kar opogumi ljudi z višjimi pragovi, in proces lahko preraste v kaskado. Prav to se je zgodilo v Vzhodni Evropi leta 1989. Režimi, ki so bili leta 1988 videti trdni, so padli v nekaj mesecih, pozneje pa so mnogi trdili, da vanje nikoli niso verjeli. Z vidika modela se take kaskade zgodijo, ko dvomeči konformisti in obrambni oblastiželjneži odkrijejo, da so večina.</p>
+<h3>Generacijska zamenjava</h3>
+<p>Največje gonilo ideoloških sprememb verjetno sploh niso argumenti. Posamezniki le redko spremenijo svoja najgloblja prepričanja. Namesto tega vsaka generacija odrašča v drugačnih razmerah in začne z drugačnimi prepričanji, starejša generacija pa sčasoma umre. Raziskave sekularizacije (David Voas, Ronald Inglehart) ugotavljajo, da se večina upada religioznosti v zahodnih državah zgodi na ta način. Po tej poti ideologije izgubljajo tudi ravnodušne konformiste: ne z odločitvijo, temveč zato, ker se običaji, ki so jih nosili, ne prenašajo več. Fizik Max Planck je enako opazil za znanost: nove ideje redko zmagajo tako, da prepričajo nasprotnike, temveč zato, ker nasprotniki sčasoma umrejo in odraste nova generacija, ki ji je ideja domača. Študija Pierra Azoulayja in sodelavcev (2019) je to empirično preverila in ugotovila, da se po nenadni smrti vrhunskega znanstvenika prispevki zunanjih raziskovalcev na njegovem področju opazno povečajo.</p>
+<h3>Zakaj uničenje navadno ne uspe</h3>
+<p>Kjer sta onemogočena tako odhod kot spregovorjenje, nekateri disidenti postanejo revolucionarji: sklenejo, da je treba sedanji red strmoglaviti in pogosto uničiti, da bi lahko zgradili nekaj boljšega. Dokazi kažejo, da je to navadno slaba stava.</p>
+<ul>
+<li><strong>Nenasilne kampanje so uspešnejše.</strong> Erica Chenoweth in Maria Stephan sta preučili 323 kampanj proti vladam in okupacijam med letoma 1900 in 2006. Nenasilne kampanje so svoje cilje dosegle več kot dvakrat pogosteje kot nasilne, države z nenasilnim odporom pa so imele pozneje približno desetkrat večjo verjetnost, da postanejo demokracije. Poznejše delo Chenowethove je pokazalo, da sta obe vrsti kampanj od leta 2010 manj uspešni, a nasilne so nazadovale še bolj: v tistem desetletju so nenasilne kampanje uspele približno štirikrat pogosteje. Šlo je za kampanje proti vladam, zato je prenos ugotovitve na ideologije analogija, ne neposreden rezultat.</li>
+<li><strong>Nasilne revolucije navadno rodijo trajne diktature.</strong> Steven Levitsky in Lucan Way sta ugotovila, da so avtoritarni režimi, rojeni iz nasilne družbene revolucije, v povprečju trajali skoraj trikrat dlje od drugih avtoritarnih režimov. Revolucija uniči konkurenčna središča moči, kot so vojske, Cerkve in zemljiški posestniki, z njimi pa tudi protiuteži, ki bi v novem redu omogočale nasprotovanje.</li>
+<li><strong>Novi red poustvari stare mehanizme.</strong> Človeška psihologija se po revoluciji ne ponastavi. Notranji in zunanji mehanizmi se vrnejo pod novo ideologijo, pogosto s strožjim uveljavljanjem. Iskalce statusa in oblastiželjneže revolucionarna gibanja privlačijo, ker ponujajo hitro napredovanje, kot je opazil Eric Hoffer v knjigi <em>The True Believer</em> (1951).</li>
+<li><strong>Premišljeni ljudje so pogosto prve žrtve.</strong> Žirondinci v francoski revoluciji, stari boljševiki pod Stalinom in številni intelektualci po iranski revoluciji leta 1979 so pomagali zrušiti stari red, nato pa jih je odstranilo gibanje, ki so se mu pridružili.</li>
+</ul>
+<p>Tudi gospodarski in politični redi so se močno spremenili brez uničenja. Kapitalizem se je iz svoje oblike iz 19. stoletja v sodobno socialno državo razvil večinoma z glasom: s sindikati, socialnodemokratskimi strankami, New Dealom in v Avstriji s socialnim partnerstvom, zgrajenim po letu 1945. Pritisk od spodaj je deloval tudi posredno: Bismarck je v 1880-ih socialno zavarovanje uvedel od zgoraj, deloma zato, da bi vzel veter iz jader socialističnemu gibanju, ki ga je hkrati zatiral. Državni socializem v srednji Evropi se je leta 1989 končal večinoma z množično nenasilno zavrnitvijo. Uporabno je razlikovati med zamenjavo tistih, ki imajo oblast, ali načina, kako delujejo pravila, kar je lahko radikalno in vseeno ohrani delovanje institucij, ter uničenjem samih institucij v upanju, da bo v praznini zraslo nekaj boljšega. Prvo ima spodobno bilanco. Drugo večinoma koristi tistemu, ki je najbolje organiziran za nasilje.</p>
+</section><section id="sklep"><h2>8. Sklep</h2>
+<p>Ideologije vztrajajo zaradi treh plasti zaščite. V posamezniku identiteta, strah, vložek in uokvirjanje dvoma kot greha vernike odvračajo od spraševanja. V skupini predvidljivo zaporedje prepričevanja, pritiska, etiketiranja in izključitve odstrani disidente in vse druge nauči, koliko stane dvom. Med ljudmi pa aktivno zavajanje, prikrivanje in molk skrivajo dejansko stanje prepričanj, tako da se vsi prilagajajo strinjanju, ki morda ne obstaja.</p>
+<p>Vloge kažejo, da ni potrebna nobena zarota. Pravi verujoči prispevajo iskrenost, pragmatični verujoči ugled, konformisti številčnost, iskalci statusa uveljavljanje norm, obrambni oblastiželjneži videz enotnosti, pridobitniški oblastiželjneži pa organizacijo in sredstva, ker se jim vodenje institucije splača. Celo dvomeči konformisti, ki ne verjamejo več, ideologijo ohranjajo pri življenju s svojim molkom. Vsaka vloga deluje po svojih motivih, skupaj pa ustvarijo sistem, ki ga je od znotraj zelo težko spremeniti.</p>
+<p>Pa vendar se ideologije spreminjajo. Mehanizmi oslabijo, ko življenje postane varno in cena spraševanja pade. Manjšine, ki so dosledne, mirne in povezane, postopoma premikajo mnenje. Sistemi, ki jih držijo pokonci ljudje, ki vanje ne verjamejo več, se lahko nenadoma sesujejo, ko ljudje odkrijejo, koliko drugih deli njihove dvome. In predvsem: vsaka nova generacija odrašča z nekoliko drugačnimi potrebami in prepričanji.</p>
+<p>Havel je svoj esej končal s trenutkom, ko branjevec preneha postavljati napis v izložbo. Pri geslu se ni spremenilo nič, a en človek se je nehal pretvarjati in s tem vsem drugim pokazal, da je pretvarjanje izbira. Tako se začne večina tu opisanih sprememb.</p>
+<p>Noben od teh mehanizmov ni značilen le za religijo in noben ne dokazuje, da je katera koli ideologija napačna. Opisujejo, kako ideologije ohranjajo oblast nad ljudmi in kako se ljudje oklepajo ideologij, v Cerkvah, strankah, narodih, podjetjih in znanstvenih disciplinah. Najzahtevnejša uporaba te analize zato ni uporaba na ideologijah drugih ljudi, temveč na tistih, ki jim pripadamo sami: vprašati se, katero vlogo igramo v njih in kateri od teh mehanizmov ščiti ideje, ki bi jih najbolj neradi postavili pod vprašaj.</p>
+</section><section id="branje"><h2>Nadaljnje branje</h2>
+<ul class="refs">
+<li>Asch, S. E. (1956). Studies of independence and conformity. <em>Psychological Monographs</em>, 70(9).</li>
+<li>Azoulay, P., Fons-Rosen, C. &amp; Graff Zivin, J. S. (2019). Does science advance one funeral at a time? <em>American Economic Review</em>, 109(8).</li>
+<li>Baumeister, R. F. &amp; Leary, M. R. (1995). The need to belong. <em>Psychological Bulletin</em>, 117(3).</li>
+<li>Bellah, R. N., Madsen, R., Sullivan, W. M., Swidler, A. &amp; Tipton, S. M. (1985). <em>Habits of the Heart.</em> University of California Press.</li>
+<li>Bentzen, J. S. (2021). In crisis, we pray: Religiosity and the COVID-19 pandemic. <em>Journal of Economic Behavior &amp; Organization</em>, 192.</li>
+<li>Berger, P. L. (1967). <em>The Sacred Canopy.</em> Doubleday.</li>
+<li>Boyd, R. &amp; Richerson, P. J. (1985). <em>Culture and the Evolutionary Process.</em> University of Chicago Press.</li>
+<li>Brewer, M. B. (1999). The psychology of prejudice: Ingroup love or outgroup hate? <em>Journal of Social Issues</em>, 55(3).</li>
+<li>Burton, R. A. (2008). <em>On Being Certain.</em> St. Martin’s Press.</li>
+<li>Chenoweth, E. (2020). The future of nonviolent resistance. <em>Journal of Democracy</em>, 31(3).</li>
+<li>Chenoweth, E. &amp; Stephan, M. J. (2011). <em>Why Civil Resistance Works.</em> Columbia University Press.</li>
+<li>Chesterton, G. K. (1929). <em>The Thing.</em> Sheed &amp; Ward.</li>
+<li>Choi, J.-K. &amp; Bowles, S. (2007). The coevolution of parochial altruism and war. <em>Science</em>, 318(5850).</li>
+<li>Davie, G. (1994). <em>Religion in Britain since 1945: Believing without Belonging.</em> Blackwell.</li>
+<li>Davie, G. (2000). <em>Religion in Modern Europe: A Memory Mutates.</em> Oxford University Press.</li>
+<li>Dennett, D. C. (2006). <em>Breaking the Spell.</em> Viking.</li>
+<li>Dennett, D. C. &amp; LaScola, L. (2013). <em>Caught in the Pulpit.</em> Pitchstone.</li>
+<li>Dunbar, R. I. M. (1992). Neocortex size as a constraint on group size in primates. <em>Journal of Human Evolution</em>, 22(6).</li>
+<li>Dunbar, R. I. M. (1996). <em>Grooming, Gossip, and the Evolution of Language.</em> Harvard University Press.</li>
+<li>Durkheim, É. (1893/1984). <em>The Division of Labour in Society.</em> Free Press.</li>
+<li>Durkheim, É. (1895/1982). <em>The Rules of Sociological Method.</em> Free Press.</li>
+<li>Ehrman, B. D. (2009). <em>Jesus, Interrupted.</em> HarperOne.</li>
+<li>Eisenberger, N. I., Lieberman, M. D. &amp; Williams, K. D. (2003). Does rejection hurt? <em>Science</em>, 302(5643).</li>
+<li>Ellsberg, D. (1961). Risk, ambiguity, and the Savage axioms. <em>Quarterly Journal of Economics</em>, 75(4).</li>
+<li>Fehr, E. &amp; Gächter, S. (2002). Altruistic punishment in humans. <em>Nature</em>, 415.</li>
+<li>Festinger, L., Riecken, H. W. &amp; Schachter, S. (1956). <em>When Prophecy Fails.</em> University of Minnesota Press.</li>
+<li>Gervais, W. M. et al. (2017). Global evidence of extreme intuitive moral prejudice against atheists. <em>Nature Human Behaviour</em>, 1.</li>
+<li>Golman, R., Hagmann, D. &amp; Loewenstein, G. (2017). Information avoidance. <em>Journal of Economic Literature</em>, 55(1).</li>
+<li>Gould, S. J. (1999). <em>Rocks of Ages.</em> Ballantine.</li>
+<li>Granovetter, M. (1978). Threshold models of collective behavior. <em>American Journal of Sociology</em>, 83(6).</li>
+<li>Grossmann, I. &amp; Kross, E. (2014). Exploring Solomon’s paradox. <em>Psychological Science</em>, 25(8).</li>
+<li>Grubbs, J. B., Warmke, B., Tosi, J., James, A. S. &amp; Campbell, W. K. (2019). Moral grandstanding in public discourse. <em>PLOS ONE</em>, 14(10).</li>
+<li>Haidt, J. (2012). <em>The Righteous Mind.</em> Pantheon.</li>
+<li>Haslam, N. (2006). Dehumanization: An integrative review. <em>Personality and Social Psychology Review</em>, 10(3).</li>
+<li>Havel, V. (1978/1985). The power of the powerless. In J. Keane (Ed.), <em>The Power of the Powerless.</em> Hutchinson.</li>
+<li>Henrich, J. (2009). The evolution of costly displays, cooperation and religion. <em>Evolution and Human Behavior</em>, 30(4).</li>
+<li>Henrich, J. &amp; Gil-White, F. J. (2001). The evolution of prestige. <em>Evolution and Human Behavior</em>, 22(3).</li>
+<li>Hirschman, A. O. (1970). <em>Exit, Voice, and Loyalty.</em> Harvard University Press.</li>
+<li>Hoffer, E. (1951). <em>The True Believer.</em> Harper &amp; Row.</li>
+<li>Hollander, E. P. (1958). Conformity, status, and idiosyncrasy credit. <em>Psychological Review</em>, 65(2).</li>
+<li>Inglehart, R. (2021). <em>Religion’s Sudden Decline.</em> Oxford University Press.</li>
+<li>Janis, I. L. (1972). <em>Victims of Groupthink.</em> Houghton Mifflin.</li>
+<li>Jost, J. T. &amp; Banaji, M. R. (1994). The role of stereotyping in system-justification and the production of false consciousness. <em>British Journal of Social Psychology</em>, 33(1).</li>
+<li>Kahan, D. M. (2013). Ideology, motivated reasoning, and cognitive reflection. <em>Judgment and Decision Making</em>, 8(4).</li>
+<li>Kahan, D. M., Braman, D., Gastil, J., Slovic, P. &amp; Mertz, C. K. (2007). Culture and identity-protective cognition. <em>Journal of Empirical Legal Studies</em>, 4(3).</li>
+<li>Kahneman, D. &amp; Tversky, A. (1979). Prospect theory. <em>Econometrica</em>, 47(2).</li>
+<li>Katz, D. &amp; Allport, F. H. (1931). <em>Students’ Attitudes.</em> Craftsman Press.</li>
+<li>Kruglanski, A. W. (2004). <em>The Psychology of Closed Mindedness.</em> Psychology Press.</li>
+<li>Kuran, T. (1995). <em>Private Truths, Public Lies.</em> Harvard University Press.</li>
+<li>Levitsky, S. &amp; Way, L. (2022). <em>Revolution and Dictatorship.</em> Princeton University Press.</li>
+<li>Lifton, R. J. (1961). <em>Thought Reform and the Psychology of Totalism.</em> Norton.</li>
+<li>Marques, J. M., Yzerbyt, V. Y. &amp; Leyens, J.-P. (1988). The “black sheep effect”. <em>European Journal of Social Psychology</em>, 18(1).</li>
+<li>Moscovici, S. (1976). <em>Social Influence and Social Change.</em> Academic Press.</li>
+<li>Noelle-Neumann, E. (1984). <em>The Spiral of Silence.</em> University of Chicago Press.</li>
+<li>Norenzayan, A. (2013). <em>Big Gods.</em> Princeton University Press.</li>
+<li>Norris, P. &amp; Inglehart, R. (2011). <em>Sacred and Secular: Religion and Politics Worldwide</em> (2nd ed.). Cambridge University Press.</li>
+<li>Pew Research Center (2025). <em>Decline of Christianity in the U.S. Has Slowed, May Have Leveled Off.</em> 2023–24 Religious Landscape Study.</li>
+<li>Popper, K. R. (1963). <em>Conjectures and Refutations.</em> Routledge.</li>
+<li>Prentice, D. A. &amp; Miller, D. T. (1993). Pluralistic ignorance and alcohol use on campus. <em>Journal of Personality and Social Psychology</em>, 64(2).</li>
+<li>Samuelson, W. &amp; Zeckhauser, R. (1988). Status quo bias in decision making. <em>Journal of Risk and Uncertainty</em>, 1(1).</li>
+<li>Schachter, S. (1951). Deviation, rejection, and communication. <em>Journal of Abnormal and Social Psychology</em>, 46(2).</li>
+<li>Schaller, M. &amp; Park, J. H. (2011). The behavioral immune system (and why it matters). <em>Current Directions in Psychological Science</em>, 20(2).</li>
+<li>Sherif, M. et al. (1961). <em>Intergroup Conflict and Cooperation: The Robbers Cave Experiment.</em> University of Oklahoma Book Exchange.</li>
+<li>Sibley, C. G. &amp; Bulbulia, J. (2012). Faith after an earthquake: A longitudinal study of religion and perceived health before and after the 2011 Christchurch New Zealand earthquake. <em>PLOS ONE</em>, 7(12).</li>
+<li>Smart, N. (1973). <em>The Science of Religion and the Sociology of Knowledge.</em> Princeton University Press.</li>
+<li>Sosis, R. &amp; Bressler, E. R. (2003). Cooperation and commune longevity. <em>Cross-Cultural Research</em>, 37(2).</li>
+<li>Stanovich, K. E. (2021). <em>The Bias That Divides Us.</em> MIT Press.</li>
+<li>Stark, R. &amp; Finke, R. (2000). <em>Acts of Faith.</em> University of California Press.</li>
+<li>Tajfel, H. (1970). Experiments in intergroup discrimination. <em>Scientific American</em>, 223(5).</li>
+<li>Tosi, J. &amp; Warmke, B. (2020). <em>Grandstanding.</em> Oxford University Press.</li>
+<li>Voas, D. (2009). The rise and fall of fuzzy fidelity in Europe. <em>European Sociological Review</em>, 25(2).</li>
+<li>Weber, M. (1904/1949). “Objectivity” in social science and social policy. In <em>The Methodology of the Social Sciences.</em> Free Press.</li>
+<li>Williams, K. D. (2001). <em>Ostracism: The Power of Silence.</em> Guilford Press.</li>
+<li>Woo, C.-W. et al. (2014). Separate neural representations for physical pain and social rejection. <em>Nature Communications</em>, 5.</li>
+</ul>
 </section>
-<section><div class="eyebrow">04 / Pričakovana donosnost</div><h2>Kaj je ROI?</h2><p>Pričakovana vrednost izplačila (EV) je vsota možnih izplačil, pomnoženih z njihovimi verjetnostmi. Strošek listka odštejemo šele pri izračunu neto rezultata oziroma ROI. ROI pove pričakovani rezultat kot delež vplačila.</p><div class="math"><span class="tex" data-fallback="EV = vsota verjetnosti × izplačilo">\[\displaystyle \operatorname{EV}=\sum_{i=1}^{8}P_i\cdot D_i\]</span></div><div class="math" style="margin-top:12px"><span class="tex" data-fallback="ROI = (EV − cena) / cena × 100 %">\[\displaystyle \operatorname{ROI}=\frac{\operatorname{EV}-c}{c}\cdot100\%\]</span></div><p style="margin-top:20px"><b>Negativen ROI</b> ne pomeni, da nihče ne zadene. Pomeni, da je povprečni matematični izid pri ponavljanju igre finančno neugoden. Šestica ima lahko visoko vrednost, a izjemno majhno verjetnost.</p></section>
-<section id="kalkulator"><div class="eyebrow">05 / Interaktivni model</div><h2>Preizkusi predpostavke</h2><p>Spremeni število vplačanih kombinacij, prenos sklada Šestice, svoje vplačilo in po potrebi prenose drugih skladov. Pravila <b>6 od 44</b> so fiksna, ker model predstavlja dejansko slovensko osnovno igro Loto.</p><div class="panel"><h3>A. Nastavitve žrebanja</h3><div class="field"><div class="field-head"><label for="tickets">Skupno število vplačanih kombinacij<span class="info-wrap"><button aria-expanded="false" aria-label="Pojasnilo: Skupno število vplačanih kombinacij" class="info-trigger" type="button">?</button><span class="info-bubble" role="tooltip">Skupno število vseh vplačanih kombinacij v žrebanju, vključno s tvojimi. Če dodaš svoje kombinacije, se skupno število poveča za enako število, kombinacije drugih igralcev pa ostanejo nespremenjene. Vpliva na nagradne sklade in možnost delitve dobitkov.</span></span></label><strong id="ticketsLabel"></strong></div><p class="hint">Skupno število vseh vplačanih kombinacij v žrebanju, vključno s tvojimi. Če dodaš svoje kombinacije, se skupno število poveča za enako število, kombinacije drugih igralcev pa ostanejo nespremenjene. Vpliva na nagradne sklade in možnost delitve dobitkov.</p><input id="tickets" max="10000000" min="100000" step="1" type="range" value="1000000"/></div><div class="field"><div class="field-head"><label for="carry">Prenos sklada Šestice iz prejšnjega kroga</label><strong id="carryLabel"></strong></div><p class="hint">Znesek Šestice, prenesen iz prejšnjega kroga. Prišteje se deležu iz tekočih vplačil; ob zadetku se v modelu upošteva garantirani sklad najmanj 400.000 €. Vneseni prenos je predpostavka, ne preverjeni podatek trenutnega žrebanja.</p><input aria-label="Preneseni sklad Šestice" id="carry" max="10000000" min="0" step="10000" type="range" value="800000"/></div><div class="note" style="margin:-7px 0 24px">Sklad Šestice za primer zadetka: <b id="computedJackpotA"></b></div><div class="field"><div class="field-head"><label for="mine">Število tvojih različnih kombinacij<span class="info-wrap"><button aria-expanded="false" aria-label="Pojasnilo: Število tvojih različnih kombinacij" class="info-trigger" type="button">?</button><span class="info-bubble" role="tooltip">Število tvojih različnih vplačanih kombinacij v enem žrebanju. Vsaka dodatna kombinacija poveča skupno število vplačil in tvoj strošek ter možnost zadetka. Kombinacije drugih igralcev ostanejo nespremenjene.</span></span></label><strong id="mineLabel"></strong></div><p class="hint">Število tvojih različnih vplačanih kombinacij v enem žrebanju. Vsaka dodatna kombinacija poveča skupno število vplačil in tvoj strošek ter možnost zadetka. Kombinacije drugih igralcev ostanejo nespremenjene.</p><input id="mine" max="1000" min="1" step="1" type="range" value="1"/></div><div class="grid2"><div class="field"><span class="label">Cena ene kombinacije (€)<span class="info-wrap"><button aria-expanded="false" aria-label="Pojasnilo: Cena ene kombinacije (€)" class="info-trigger" type="button">?</button><span class="info-bubble" role="tooltip">Cena ene kombinacije je fiksno 0,60 €. Iz te cene so izračunani vložek, ROI in skladi po pravilih igre.</span></span></span><p class="hint">Fiksna cena ene kombinacije osnovnega slovenskega Lota. Enaka cena se uporablja za vložek, izračun ROI in sklade dobitkov.</p><div class="fixed"><span>Cena kombinacije</span><strong>0,60 € 🔒</strong></div></div><div class="field"><span class="label">Števila v igri — fiksno<span class="info-wrap"><button aria-expanded="false" aria-label="Pojasnilo: Števila v igri — fiksno" class="info-trigger" type="button">?</button><span class="info-bubble" role="tooltip">Pravila slovenskega Lota so fiksna: 6 različnih številk od 1 do 44. Zato je število možnih Šestic vedno 7.059.052.</span></span></span><p class="hint">Slovenski Loto uporablja šest izbranih številk od 1 do 44; teh pravil ni mogoče spreminjati. Možnih je 7.059.052 kombinacij.</p><div class="fixed"><span>Pravila igre</span><strong>6 od 44 🔒</strong></div></div></div><label class="toggle"><input checked="" id="tax" type="checkbox"/> Upoštevaj 15 % davka pri posameznem dobitku od 300 € naprej<span class="info-wrap"><button aria-expanded="false" aria-label="Pojasnilo: Upoštevaj 15 % davka pri posameznem dobitku od 300 € naprej" class="info-trigger" type="button">?</button><span class="info-bubble" role="tooltip">Preklopi na približni izračun po davku. Davek se obračuna na posamezen dobitek v višini najmanj 300 €, vključno s posameznimi deleži pri delitvi Šestice.</span></span></label><p class="hint">Davek se obračuna na posamezen dejanski dobitek. Pri deljeni Šestici je pomemben znesek posameznega deleža.</p><p class="hint">Osnovni zbrani sklad Šestice = prenos + (vplačane kombinacije × 0,60 € ÷ 1,10 × 57 % × 31 %). Za primer zadetka model uporabi najmanj 400.000 € garantirane vrednosti; razlika do garancije ne pomeni dodatnega prenosa v naslednji krog. Posebna povečanja in prilagoditve iz rezervnega sklada niso v celoti modelirani.</p><div class="panel-actions" style="margin-top:18px"><button class="btn reset-control" type="button">↺ Ponastavi predpostavke</button></div></div>
-<div class="panel"><h3>B. Tvoj rezultat</h3><details class="calculator-settings-details" data-section="B"><summary>Prikaži nastavitve in ponastavitev</summary><div class="controls-frame"><div aria-label="Povezane nastavitve rezultata" class="linked-controls">
-<div class="field"><div class="field-head"><label for="ticketsD">Skupno število vplačanih kombinacij</label><strong id="ticketsLabelD"></strong></div><p class="hint">Skupno število vseh vplačanih kombinacij v žrebanju, vključno s tvojimi. Če dodaš svoje kombinacije, se skupno število poveča za enako število, kombinacije drugih igralcev pa ostanejo nespremenjene. Vpliva na nagradne sklade in možnost delitve dobitkov.</p><input id="ticketsD" max="10000000" min="100000" step="1" type="range" value="1000000"/></div>
-<div class="field"><div class="field-head"><label for="carryD">Prenos sklada Šestice iz prejšnjega kroga</label><strong id="carryLabelD"></strong></div><p class="hint">Znesek Šestice, prenesen iz prejšnjega kroga. Prišteje se deležu iz tekočih vplačil; ob zadetku se v modelu upošteva garantirani sklad najmanj 400.000 €. Vneseni prenos je predpostavka, ne preverjeni podatek trenutnega žrebanja.</p><input id="carryD" max="10000000" min="0" step="10000" type="range" value="800000"/><p class="hint">Sklad Šestice za primer zadetka: <b id="computedJackpotD"></b></p></div>
-<div class="field"><div class="field-head"><label for="mineD">Število tvojih različnih kombinacij</label><strong id="mineLabelD"></strong></div><p class="hint">Število tvojih različnih vplačanih kombinacij v enem žrebanju. Vsaka dodatna kombinacija poveča skupno število vplačil in tvoj strošek ter možnost zadetka. Kombinacije drugih igralcev ostanejo nespremenjene.</p><input id="mineD" max="1000" min="1" step="1" type="range" value="1"/></div>
-</div><div class="controls-action-row"><label class="toggle tax-mirror"><input checked="" id="taxD" type="checkbox"/> Upoštevaj 15 % davka na posamezne dobitke od 300 € naprej</label><button class="btn reset-control" type="button">↺ Ponastavi predpostavke</button></div></div></details><div class="grid3"><div class="card"><span class="label">Pričakovani ROI<span class="info-wrap"><button aria-expanded="false" aria-label="Pojasnilo: Pričakovani ROI" class="info-trigger" type="button">?</button><span class="info-bubble" role="tooltip">Pričakovana odstotna donosnost glede na ceno listka: (pričakovano izplačilo − vložek) / vložek × 100 %. Negativna vrednost pomeni matematično pričakovano izgubo.</span></span></span><strong class="big" id="roi"></strong></div><div class="card"><span class="label">Pričakovano izplačilo / kombinacijo<span class="info-wrap"><button aria-expanded="false" aria-label="Pojasnilo: Pričakovano izplačilo / kombinacijo" class="info-trigger" type="button">?</button><span class="info-bubble" role="tooltip">Vsota vseh možnih izplačil, uteženih z verjetnostjo posamezne dobitne kategorije. To ni znesek, ki bi ga igralec prejel ob vsakem nakupu.</span></span></span><strong class="big" id="ev"></strong></div><div class="card"><span class="label">Možnost Šestice z vsemi tvojimi različnimi kombinacijami<span class="info-wrap"><button aria-expanded="false" aria-label="Pojasnilo: Možnost Šestice z vsemi tvojimi različnimi kombinacijami" class="info-trigger" type="button">?</button><span class="info-bubble" role="tooltip">Ker izbereš različne kombinacije, je verjetnost vsaj ene Šestice enaka številu tvojih kombinacij, deljenemu s 7.059.052.</span></span></span><strong class="big" id="mineChance"></strong></div></div><div class="grid2" style="margin-top:15px"><div class="card"><div class="label">Skupni vložek<span class="info-wrap"><button aria-expanded="false" aria-label="Pojasnilo: Skupni vložek" class="info-trigger" type="button">?</button><span class="info-bubble" role="tooltip">Število tvojih kombinacij pomnoženo s ceno ene kombinacije. To je dejanski strošek simuliranega nakupa.</span></span></div><strong class="big" id="investment"></strong><div class="label">Pričakovana izplačila<span class="info-wrap"><button aria-expanded="false" aria-label="Pojasnilo: Pričakovana izplačila" class="info-trigger" type="button">?</button><span class="info-bubble" role="tooltip">Pričakovano izplačilo ene kombinacije pomnoženo s številom tvojih kombinacij. Gre za statistično pričakovanje in ne zagotovljeno vračilo.</span></span></div><strong class="big" id="returns"></strong></div><div class="card"><div class="label">Pričakovani neto rezultat<span class="info-wrap"><button aria-expanded="false" aria-label="Pojasnilo: Pričakovani neto rezultat" class="info-trigger" type="button">?</button><span class="info-bubble" role="tooltip">Pričakovana izplačila minus skupni vložek. Negativni rezultat pomeni pričakovano izgubo.</span></span></div><strong class="big" id="netResult"></strong><div class="label"><span id="winShareLabel">Pričakovana Šestica ob zadetku (pred davkom)</span><span class="info-wrap"><button aria-expanded="false" aria-label="Pojasnilo: Pričakovana Šestica ob zadetku (pred davkom)" class="info-trigger" type="button">?</button><span class="info-bubble" role="tooltip">Povprečno izplačilo ob zadetku ene Šestice, pri čemer se upošteva možna delitev nagradnega sklada. To ni napoved dejanskega dobitka.</span></span></div><strong class="big" id="winShare"></strong></div></div><div style="margin-top:22px"><div class="barrow"><div class="barlabel"><span>Vložek</span><b id="investBarLabel"></b></div><div class="bartrack"><div class="barfill" style="width:100%;background:#72849f"></div></div></div><div class="barrow"><div class="barlabel"><span>Pričakovano izplačilo</span><b id="returnBarLabel"></b></div><div class="bartrack"><div class="barfill" id="returnBar"></div></div></div></div><hr class="divider"/><p class="tiny" style="margin:15px 0 0">Rezultat je matematično pričakovanje, ne napoved posameznikovega dobitka. Kalkulator predpostavlja, da so druge kombinacije neodvisno in enakomerno naključno izbrane; pri tvojem številu kombinacij predpostavlja različne izbire. Ne modelira soodvisnosti izplačil pri sistemskih listkih, financiranja garancije iz rezervnega sklada ali združevanja kategorij.</p></div>
-<div class="panel"><h3>C. Verjetnost delitve glavnega dobitka</h3><details class="calculator-settings-details" data-section="C"><summary>Prikaži nastavitve in ponastavitev</summary><div class="controls-frame"><div aria-label="Povezane nastavitve delitve glavnega dobitka" class="linked-controls">
-<div class="field"><div class="field-head"><label for="ticketsB">Skupno število vplačanih kombinacij</label><strong id="ticketsLabelB"></strong></div><p class="hint">Skupno število vseh vplačanih kombinacij v žrebanju, vključno s tvojimi. Če dodaš svoje kombinacije, se skupno število poveča za enako število, kombinacije drugih igralcev pa ostanejo nespremenjene. Vpliva na nagradne sklade in možnost delitve dobitkov.</p><input aria-label="Skupno število kombinacij, povezano z nastavitvijo A" id="ticketsB" max="10000000" min="100000" step="1" type="range" value="1000000"/></div>
-<div class="field"><div class="field-head"><label for="carryB">Prenos sklada Šestice iz prejšnjega kroga</label><strong id="carryLabelB"></strong></div><p class="hint">Znesek Šestice, prenesen iz prejšnjega kroga. Prišteje se deležu iz tekočih vplačil; ob zadetku se v modelu upošteva garantirani sklad najmanj 400.000 €. Vneseni prenos je predpostavka, ne preverjeni podatek trenutnega žrebanja.</p><input aria-label="Preneseni sklad Šestice" id="carryB" max="10000000" min="0" step="10000" type="range" value="800000"/><p class="hint">Sklad Šestice za primer zadetka: <b id="computedJackpotB"></b></p></div>
-<div class="field"><div class="field-head"><label for="mineB">Število tvojih različnih kombinacij</label><strong id="mineLabelB"></strong></div><p class="hint">Število tvojih različnih vplačanih kombinacij v enem žrebanju. Vsaka dodatna kombinacija poveča skupno število vplačil in tvoj strošek ter možnost zadetka. Kombinacije drugih igralcev ostanejo nespremenjene.</p><input aria-label="Tvoje kombinacije, povezano z nastavitvijo A" id="mineB" max="1000" min="1" step="1" type="range" value="1"/></div>
-</div><div class="controls-action-row"><label class="toggle tax-mirror"><input checked="" id="taxB" type="checkbox"/> Upoštevaj 15 % davka na posamezne dobitke od 300 € naprej</label><button class="btn reset-control" type="button">↺ Ponastavi predpostavke</button></div></div></details><div class="grid2"><div class="card"><span class="label">Verjetnost, da si Šestico deliš z vsaj eno drugo kombinacijo<span class="info-wrap"><button aria-expanded="false" aria-label="Pojasnilo: Verjetnost, da si Šestico deliš z vsaj eno drugo kombinacijo" class="info-trigger" type="button">?</button><span class="info-bubble" role="tooltip">Če tvoja kombinacija zadene Šestico, ta odstotek pove, kako verjetno je, da je enake številke vplačal še vsaj en drug listek. Ne pomeni verjetnosti tvojega zadetka.</span></span></span><strong class="big" id="sharePct"></strong></div><div class="card"><span class="label">Kolikšen delež sklada v povprečju prejmeš, če zadeneš Šestico<span class="info-wrap"><button aria-expanded="false" aria-label="Pojasnilo: Kolikšen delež sklada v povprečju prejmeš, če zadeneš Šestico" class="info-trigger" type="button">?</button><span class="info-bubble" role="tooltip">Če zadeneš Šestico, ta odstotek pove, kolikšen delež celotnega sklada bi v povprečju pripadel tvoji dobitni kombinaciji. Upošteva tako primere, ko zadeneš sam, kot primere delitve. Delež je pred davkom.</span></span></span><strong class="big" id="sharePart"></strong></div></div><p class="tiny">Naslednje verjetnosti so <b>pogojne na to, da ena od tvojih različnih kombinacij zadene</b>. Pri Šestici druge tvoje različne kombinacije istega dobitka ne morejo zadeti; pri nižjih kategorijah pa lahko zadenejo isto kategorijo. Njihov vpliv ocenjujemo statistično, saj izbranih številk ne poznamo. Gre za dobitne kombinacije, ne za število posameznih oseb.</p><div aria-live="polite" id="sharingBars"></div><p class="note" id="sharingText"></p>
-<div class="other-sharing"><h4>Delitev drugih dobitkov</h4><p class="hint">Razširi posamezno kategorijo za statistično oceno delitve sklada. Prikaz je pogojen s tem, da <b>ena tvoja kombinacija</b> zadene to kategorijo, in predpostavlja neodvisno naključno izbiro drugih listkov. Število dobitnih kombinacij ni isto kot število ljudi.</p>
-<div id="otherSharingPanels"></div><p class="tiny">Kategorija 0 + 1 ni vključena: zanjo je praviloma določen fiksen dobitek 1,20 € in se ne deli na enak način. Uradna posebna pravila združevanja kategorij niso simulirana.</p></div></div>
-<div class="panel"><h3>D. Ocenjena izplačila</h3><div class="note"><b>Uradna metodologija:</b> od 0,60 € plačane cene kombinacije se najprej izloči davek od srečk, nato je 57 % vplačila namenjenih skladu za dobitke. Deleži sklada so določeni v 15. členu pravil. Prenos Šestice nastaviš med glavnimi drsniki; prenose drugih kategorij lahko vneseš spodaj. Če dejanskih prenosov ne poznaš, ostanejo prikazani kot neznani z modelno predpostavko 0 €. <a href="https://www.loterija.si/files/za-igralce/pravila-iger/precisceno-besedilo-pravil-igre-na-sreco-loto-010725.pdf" rel="noopener" target="_blank">Preberi pravila</a>.</div>
-<details class="calculator-settings-details" data-section="D"><summary>Prikaži nastavitve in ponastavitev</summary><div class="controls-frame"><div aria-label="Povezane nastavitve izplačil" class="linked-controls">
-<div class="field"><div class="field-head"><label for="ticketsC">Skupno število vplačanih kombinacij</label><strong id="ticketsLabelC"></strong></div><p class="hint">Skupno število vseh vplačanih kombinacij v žrebanju, vključno s tvojimi. Če dodaš svoje kombinacije, se skupno število poveča za enako število, kombinacije drugih igralcev pa ostanejo nespremenjene. Vpliva na nagradne sklade in možnost delitve dobitkov.</p><input id="ticketsC" max="10000000" min="100000" step="1" type="range" value="1000000"/></div>
-<div class="field"><div class="field-head"><label for="carryC">Prenos sklada Šestice iz prejšnjega kroga</label><strong id="carryLabelC"></strong></div><p class="hint">Znesek Šestice, prenesen iz prejšnjega kroga. Prišteje se deležu iz tekočih vplačil; ob zadetku se v modelu upošteva garantirani sklad najmanj 400.000 €. Vneseni prenos je predpostavka, ne preverjeni podatek trenutnega žrebanja.</p><input aria-label="Preneseni sklad Šestice" id="carryC" max="10000000" min="0" step="10000" type="range" value="800000"/><p class="hint">Sklad Šestice za primer zadetka: <b id="computedJackpotC"></b></p></div>
-<div class="field"><div class="field-head"><label for="mineC">Število tvojih različnih kombinacij</label><strong id="mineLabelC"></strong></div><p class="hint">Število tvojih različnih vplačanih kombinacij v enem žrebanju. Vsaka dodatna kombinacija poveča skupno število vplačil in tvoj strošek ter možnost zadetka. Kombinacije drugih igralcev ostanejo nespremenjene.</p><input id="mineC" max="1000" min="1" step="1" type="range" value="1"/></div>
-</div><div class="controls-action-row"><label class="toggle tax-mirror"><input checked="" id="taxC" type="checkbox"/> Upoštevaj 15 % davka na posamezne dobitke od 300 € naprej</label><button class="btn reset-control" type="button">↺ Ponastavi predpostavke</button></div></div></details><p class="hint">Šestica ima ob zadetku garantiran sklad najmanj <b>400.000 €</b>. Tabela temelji na <b>uradnih odstotkih razdelitve sklada</b> (15. člen pravil), ne na zgodovinskih ocenah izplačil. Prikazuje trenutni ocenjeni sklad, pričakovani dobitek ob zadetku in prispevek k izplačilu ene vplačane kombinacije.</p>
-<details class="carry-details"><summary>Napredne nastavitve: preneseni skladi drugih kategorij</summary><p class="hint">Z drsniki nastavi predpostavljeni prenos za vsako kategorijo (0–500.000 €); za večje ali natančnejše zneske uporabi ročni vnos. Privzeta vrednost 0 € pomeni, da prenosa ne poznamo oziroma ga v scenariju ne predpostavljamo; ne pomeni, da prenosa v resnici ni. Vnosi veljajo za celoten sklad kategorije pred delitvijo, ne za posameznega dobitnika.</p><div class="carry-grid" id="otherCarryInputs"></div></details><p class="hint table-scroll-hint">Na ožjih zaslonih povleci tabelo levo ali desno, da vidiš vse stolpce in skupne zneske.</p><div aria-label="Tabela ocenjenih izplačil; na ožjih zaslonih vodoravno pomična" class="tablewrap detailed-tablewrap" role="region" tabindex="0"><table class="detailed-table"><thead><tr>
-<th>Kategorija</th><th class="num">Verjetnost (približno)</th>
-<th class="num">Sklad kategorije pred delitvijo <span class="info-wrap"><button aria-expanded="false" aria-label="Razlaga predvidenega dobitka" class="info-trigger" type="button">?</button><span class="info-bubble" role="tooltip">Skupni modelirani sklad posamezne kategorije, pred davkom in delitvijo. Pri Šestici se upošteva izračunani sklad oziroma garancija ob zadetku; pri drugih kategorijah se sklad izračuna iz uradnih deležev tekočih vplačil in morebitnih ročno vnesenih prenosov.</span></span></th>
-<th class="num"><span id="taxColumnHeading">Povprečen dobitek po davku</span> <span class="info-wrap"><button aria-expanded="false" aria-label="Razlaga povprečnega dobitka po davku" class="info-trigger" type="button">?</button><span class="info-bubble" role="tooltip">Pričakovano izplačilo ob zadetku posamezne kategorije, z upoštevano statistično delitvijo sklada. Če je davek vključen, model upošteva še 15 % davka pri posameznem dobitku od 300 € naprej. Gre za modelno oceno, ne za zagotovljeno izplačilo.</span></span></th>
-<th class="num">Povprečno izplačilo na eno vplačano kombinacijo <span class="info-wrap"><button aria-expanded="false" aria-label="Razlaga pričakovanega izplačila na kombinacijo" class="info-trigger" type="button">?</button><span class="info-bubble" role="tooltip">Verjetnost zadetka te kategorije krat pričakovano izplačilo ob zadetku. Seštevek vseh kategorij je matematično pričakovano izplačilo na ENO kombinacijo, enako kot kazalnik »Pričakovano izplačilo / kombinacijo« v B. Tvoj rezultat; za vse tvoje kombinacije se pomnoži z njihovim številom.</span></span></th>
-</tr></thead><tbody id="prizeRows"></tbody><tfoot><tr><th colspan="4">Skupno pričakovano izplačilo na eno kombinacijo</th><th aria-live="polite" class="num" id="prizeTotalEV"></th></tr><tr><th colspan="4">Pričakovana izplačila za <span id="prizeMineCount">1</span> tvojih vplačanih kombinacij</th><th aria-live="polite" class="num" id="prizeAllEV"></th></tr></tfoot></table></div>
-<p class="tiny">Skladi kategorij 5 + 1, 5, 4 + 1, 4, 3 + 1 in 3 se izračunajo iz 57 % vplačil brez davka od srečk in uradnih deležev 2 %, 8 %, 3 %, 5,5 %, 4,5 % in 17 %. Pri delitvi se upoštevajo tudi druge tvoje različne kombinacije, če lahko zadenejo isto kategorijo. Gre za statistični približek, ker dejanskih izbranih številk ne poznamo. Prenosi iz prejšnjih krogov so vključeni le, če jih ročno vneseš; izjema je nastavljeni prenos Šestice. Rezervni sklad in združevanje kategorij ob preseganju dobitka višje kategorije niso avtomatsko vključeni. Pri 0 + 1 ostane dobitek fiksen. Izklopljen davek pomeni, da stolpec prikazuje zneske <b>pred davkom</b>. Seštevek zadnjega stolpca velja za eno kombinacijo; v razdelku B »Pričakovana izplačila« prikazuje modelno vsoto za <b>vse tvoje kombinacije</b>.</p></div>
-<div class="panel" id="razdelitev-vplacil"><h3>E. Kam gre denar od vplačil?</h3><details class="calculator-settings-details" data-section="E"><summary>Prikaži nastavitve in ponastavitev</summary><div class="controls-frame"><div aria-label="Povezane nastavitve razdelitve vplačil" class="linked-controls">
-<div class="field"><div class="field-head"><label for="ticketsDFund">Skupno število vplačanih kombinacij</label><strong id="ticketsLabelDFund"></strong></div><p class="hint">Skupno število vseh vplačanih kombinacij v žrebanju, vključno s tvojimi. Če dodaš svoje kombinacije, se skupno število poveča za enako število, kombinacije drugih igralcev pa ostanejo nespremenjene. Vpliva na nagradne sklade in možnost delitve dobitkov.</p><input id="ticketsDFund" max="10000000" min="100000" step="1" type="range" value="1000000"/></div>
-<div class="field"><div class="field-head"><label for="carryDFund">Prenos sklada Šestice iz prejšnjega kroga</label><strong id="carryLabelDFund"></strong></div><p class="hint">Znesek Šestice, prenesen iz prejšnjega kroga. Prišteje se deležu iz tekočih vplačil; ob zadetku se v modelu upošteva garantirani sklad najmanj 400.000 €. Vneseni prenos je predpostavka, ne preverjeni podatek trenutnega žrebanja.</p><input id="carryDFund" max="10000000" min="0" step="10000" type="range" value="800000"/><p class="hint">Sklad Šestice za primer zadetka: <b id="computedJackpotDFund"></b></p></div>
-<div class="field"><div class="field-head"><label for="mineDFund">Število tvojih različnih kombinacij</label><strong id="mineLabelDFund"></strong></div><p class="hint">Število tvojih različnih vplačanih kombinacij v enem žrebanju. Vsaka dodatna kombinacija poveča skupno število vplačil in tvoj strošek ter možnost zadetka. Kombinacije drugih igralcev ostanejo nespremenjene.</p><input id="mineDFund" max="1000" min="1" step="1" type="range" value="1"/></div>
-</div><div class="controls-action-row"><label class="toggle tax-mirror"><input checked="" id="taxFund" type="checkbox"/> Upoštevaj 15 % davka na posamezne dobitke od 300 € naprej</label><button class="btn reset-control" type="button">↺ Ponastavi predpostavke</button></div></div></details>
-<p>Pravila določajo, da se za sklade dobitkov nameni <strong>57 % vplačil brez 10-odstotnega davka od srečk</strong>. Odstotek zato ni 57 % celotne cene, ki jo plačaš. Primerjaj uradno razdelitev vplačil s pričakovanim izplačilom in ROI, ki ju izračuna ta model.</p>
-<p class="fund-story-intro">Poglejmo razdelitev cene ene kombinacije ter modelni pričakovani donos v izbranem žrebanju. <strong>Delež za nagrade</strong> določa, koliko se nameni nagradnim skladom, <strong>pričakovano vračilo</strong> pa pove, koliko bi statistično prejel igralec glede na izbrani scenarij.</p>
-<div class="fund-stats">
-<div class="card fund-story-card"><span class="fund-step">1 · Pravila igre</span><span class="label">Od vplačila gre v sklade za dobitke</span><strong class="big" id="fundShare">51,82 %</strong><p class="fund-example">Približno <strong id="fundCents">31,09 centa</strong> od 0,60 €.</p><p class="hint">57 % cene brez davka od srečk pomeni 51,82 % celotne plačane cene. Denar je namenjen vsem dobitnim kategorijam, ne posameznemu igralcu.</p></div>
-<div class="card fund-story-card"><span class="fund-step">2 · Matematično pričakovanje</span><span class="label">Igralec v povprečju prejme nazaj</span><strong class="big" id="modelReturnShare">—</strong><p class="fund-example">Približno <strong id="returnCents">—</strong> pri ceni kombinacije <strong id="returnPriceLabel">0,60 €</strong>.</p><p class="hint">Ocena za izbrani krog temelji na verjetnostih, delitvah, ročno nastavljenih prenosih in izbrani obdavčitvi; prenosi so denar iz prejšnjih krogov, ne del novih vplačil. Ne gre za zagotovljeno izplačilo.</p></div>
-<div class="card fund-story-card"><span class="fund-step">3 · Rezultat za igralca</span><span class="label" id="returnResultLabel">Pričakovana izguba glede na vplačilo</span><strong class="big" id="compareRoi">—</strong><p class="fund-example" id="roiCents">—</p><p class="hint">ROI primerja pričakovano izplačilo s celotnim stroškom kombinacije. Negativna vrednost pomeni pričakovano izgubo.</p></div>
-</div>
-<div aria-label="Razdelitev vplačil" class="fund-breakdown">
-<div class="fund-row"><div class="fund-row-head"><span>Davek od srečk</span><strong id="ticketTaxPct"></strong></div><div class="bartrack"><div class="barfill" id="ticketTaxBar" style="background:#a1b3cb"></div></div></div>
-<div class="fund-row"><div class="fund-row-head"><span>Za sklade dobitkov</span><strong id="fundPct"></strong></div><div class="bartrack"><div class="barfill" id="fundBar" style="background:#f2c66d"></div></div></div>
-<div class="fund-row"><div class="fund-row-head"><span>Preostali del cene</span><strong id="remainingPct"></strong></div><div class="bartrack"><div class="barfill" id="remainingBar" style="background:#63748d"></div></div></div>
-</div>
-<div class="fund-amounts"><p><b>Za eno kombinacijo:</b> od <span id="costOne"></span> gre približno <b id="fundOne"></b> v sklade.</p><p><b>Za vse vplačane kombinacije:</b> skupna vplačila <b id="allPaid"></b>, od tega za sklade <b id="allFund"></b>.</p><p><b>Primerjava z ROI:</b> če se v modelu igralcu v povprečju vrne <b id="returnOne"></b> na kombinacijo, je njegov pričakovani ROI <b id="roiText"></b>. <span id="comparisonNote"></span></p></div>
-<div class="note"><b>Zakaj je pričakovani donos navadno negativen?</b> Nagradni skladi so financirani le iz vnaprej določenega dela vplačil, ne iz celotne cene listkov. Verjetnosti zadetkov določajo, kako se ta sredstva porazdelijo med redke večje in številne manjše dobitke; večina kombinacij zato ne povrne stroška vplačila. <b>57 % ni enako pričakovanemu ROI</b>: računamo ga od osnove brez davka, ROI pa od cele plačane cene. Poleg tega so lahko prisotni prenosi iz prejšnjih krogov, neizplačani skladi, posebna pravila in davek na dobitke. Zato se lahko pričakovano izplačilo v posameznem scenariju razlikuje od deleža tekočih vplačil za sklade.</div>
-</div>
-</section>
-<section><div class="eyebrow">06 / Kaj pomeni v praksi?</div><h2>Zakaj Loto dolgoročno praviloma ni donosna naložba?</h2><p>Z vsakim dodatnim listkom plačaš novo priložnost. Čeprav več listkov poveča možnost zadetka, se hkrati povečajo tudi skupni stroški. Visok jackpot lahko izboljša pričakovano vrednost, vendar je treba upoštevati tudi njegovo možno delitev in obdavčitev.</p><p>Pričakovani donos osnovne igre je v običajnih okoliščinah negativen. Posameznik lahko vseeno zadene izjemno visoko nagrado — to je ravno razlog za privlačnost igre — toda redki veliki dobitki ne pomenijo, da je igranje zanesljiv način povečevanja premoženja.</p><div class="note"><b>Loto je lahko plačana zabava. A s srečkami se ljudem prodaja tudi upanje:</b> za majhen znesek dobijo občutek možnosti, da bi se jim življenje korenito spremenilo. To upanje je resnično kot občutek, ni pa enako ugodni matematični možnosti ali smiselni finančni naložbi. Če igraš, določi omejen znesek, ki ga lahko brez težav izgubiš.</div></section>
-</main><footer><div class="wrap"><b>Viri in metodologija</b><p class="tiny">Uradna <a href="https://www.loterija.si/loto/vse-o-igri" rel="noopener noreferrer" target="_blank">pravila in osnovne informacije</a>, <a href="https://www.loterija.si/pravila-iger-na-sreco" rel="noopener noreferrer" target="_blank">prečiščena pravila igre</a>, <a href="https://www.loterija.si/loto/rezultati" rel="noopener noreferrer" target="_blank">rezultati žrebanj</a>, <a href="https://www.loterija.si/vplacila-izplacila-zrebanja" rel="noopener noreferrer" target="_blank">podatki o obdavčitvi dobitkov</a>. Razdelitev skladov temelji na deležih iz pravil igre. Prenos Šestice je nastavljiv, prenose drugih kategorij pa je mogoče po želji vnesti v naprednih nastavitvah (privzeto 0 €). Število dobitnih kombinacij je statistično modelirano; pri nižjih dobitkih upoštevamo tudi druge igralčeve različne kombinacije s približkom pogojne porazdelitve, ne z njihovimi dejanskimi številkami; združevanje oziroma poravnava kategorij, uporaba rezervnega sklada in druge posebne prilagoditve niso v celoti vključeni. Zato ne gre za uradno napoved izplačil. Spletna stran deluje lokalno, brez zunanjih knjižnic ali pošiljanja podatkov. Matematični zapis formul uporablja MathJax (za prvi prikaz je potrebna internetna povezava); vsi izračuni kalkulatorja delujejo tudi brez nje.</p></div></footer>
-<script>
-const M=7059052, fmt=(x,d=2)=>Number(x).toLocaleString('sl-SI',{minimumFractionDigits:d,maximumFractionDigits:d}),$=id=>document.getElementById(id);
-const C=(n,k)=>{if(k>n||k<0)return 0;let x=1;for(let j=1;j<=k;j++)x*= (n-j+1)/j;return x};
-const counts=[1,6,6*37,15*37,15*C(37,2),20*C(37,2),20*C(37,3),C(37,5)];
-const probs=counts.map(x=>x/M);
-const names=['5 + 1','5','4 + 1','4','3 + 1','3','0 + 1'];
-// Official allocation of the total 57%-of-net-wagers prize fund.
-const allocations=[0.02,0.08,0.03,0.055,0.045,0.17];
-// 0.60 EUR ticket price includes 10% ticket tax (9.09% of gross amount).
-const TICKET_TAX_RATE=0.10, PRIZE_FUND_RATE=0.57;
-const prizeRows=$('prizeRows');
-const carryNames=['5 + 1','5','4 + 1','4','3 + 1','3'];
-// Details remain collapsed by default, and calculations use the same probabilities as section D.
-$('otherSharingPanels').innerHTML=carryNames.map((name,i)=>`<details class="share-detail"><summary>Dobitek ${name} — verjetnost delitve in delež sklada</summary><div class="share-content"><div class="share-stats"><div class="share-stat"><span>Verjetnost, da poleg tvoje zadene še vsaj ena druga kombinacija</span><strong id="otherShareChance${i}">—</strong></div><div class="share-stat"><span>Ocenjeno število drugih dobitnih kombinacij</span><strong id="otherShareCount${i}">—</strong></div><div class="share-stat"><span>Ocenjeni povprečni delež sklada za tvojo kombinacijo</span><strong id="otherShareFraction${i}">—</strong></div></div><p class="hint" id="otherShareNote${i}" style="margin-top:13px"></p></div></details>`).join('');
+</div></main>
 
-$('otherCarryInputs').innerHTML=carryNames.map((name,i)=>`<div class="carry-item"><label for="lowerCarrySlider${i}">Prenos ${name}</label><strong id="lowerCarryLabel${i}" class="carry-amount">0 €</strong><input class="carry-mini-slider" id="lowerCarrySlider${i}" type="range" min="0" max="500000" step="1000" value="0" aria-label="Preneseni sklad ${name}, drsnik v evrih"><label class="carry-exact-label" for="lowerCarry${i}">Natančen znesek (€)</label><input class="carry-manual" id="lowerCarry${i}" type="text" inputmode="decimal" value="0" aria-label="Preneseni sklad ${name}, ročni vnos v evrih"></div>`).join('');
-const lastValidCarry=carryNames.map(()=>0);
-function readCarry(i){
- const raw=$('lowerCarry'+i).value.trim().replace(/\s/g,'').replace(',','.');
- if(raw==='' || !/^(?:\d+(?:\.\d*)?|\.\d+)$/.test(raw))return lastValidCarry[i];
- const value=Number(raw);
- if(!Number.isFinite(value)||value<0||value>1e9)return lastValidCarry[i];
- lastValidCarry[i]=value;
- return value;
-}
-// The player's other selections are distinct from their winning combination.
-// For every category their conditional probability differs slightly from an
-// independent outsider's entry; keep these two groups separate.
-function conditionalCompetition(categoryIndex,tickets,mine){
- const outsiders=Math.max(0,tickets-mine), ownOthers=Math.max(0,mine-1);
- const qOutside=counts[categoryIndex]/M;
- const qOwn=(counts[categoryIndex]-1)/(M-1);
- const mean=outsiders*qOutside+ownOthers*qOwn;
- const variance=outsiders*qOutside*(1-qOutside)+ownOthers*qOwn*(1-qOwn);
- return {outsiders,ownOthers,qOutside,qOwn,mean,variance,
-   pNone:Math.exp(outsiders*Math.log1p(-qOutside)+ownOthers*Math.log1p(-qOwn))};
-}
-function groupMass(n,p,limit){
- const arr=new Array(limit+1).fill(0);
- arr[0]=Math.exp(n*Math.log1p(-p));
- for(let k=1;k<=limit;k++)arr[k]=arr[k-1]*(n-k+1)/k*p/(1-p);
- return arr;
-}
-// Distribution of X = X_outsiders + X_own, each a separate binomial.
-// Use exact convolution for sparse winners; a normal approximation is needed
-// only when the expected winner count is very large.
-function categoryEstimate(pool,comp,tax){
- const {outsiders,ownOthers,qOutside,qOwn,mean,variance}=comp;
- let gross=0,after=0;
- const awardFor=k=>Math.floor((pool/(k+1))*10+1e-8)/10;
- const netFor=k=>{const a=awardFor(k);return tax&&a>=300?a*.85:a};
- if(mean<120){
-   const limit=Math.min(1100,Math.ceil(mean+14*Math.sqrt(variance+1)+30));
-   const outsider=groupMass(outsiders,qOutside,Math.min(outsiders,limit));
-   const own=groupMass(ownOthers,qOwn,Math.min(ownOthers,limit));
-   const dist=new Float64Array(limit+1);
-   for(let j=0;j<own.length;j++)for(let k=0;k<outsider.length&&j+k<=limit;k++)dist[j+k]+=own[j]*outsider[k];
-   let massTotal=0;
-   for(let k=0;k<=limit;k++){
-     const mass=dist[k];massTotal+=mass;
-     gross+=mass*pool/(k+1);
-     after+=mass*netFor(k);
-   }
-   // The omitted binomial tail is negligible by construction.
-   if(massTotal<0.999999)return {gross:NaN,after:NaN};
- }else{
-   // Numerically integrate a normal approximation to the same two-group
-   // sum; unlike taxing the mean award, this applies the threshold per case.
-   const std=Math.sqrt(variance),step=0.05;
-   let weight=0;
-   for(let i=-140;i<=140;i++){
-     const z=i*step,k=Math.max(0,Math.round(mean+std*z));
-     const w=Math.exp(-0.5*z*z);
-     weight+=w;gross+=w*pool/(k+1);after+=w*netFor(k);
-   }
-   gross/=weight;after/=weight;
- }
- return {gross,after,pool};
-}
-const helpEV='Vsota verjetnosti × povprečni dobitek v vsaki kategoriji';
-function moneyCell(id){return `<td class="num computed-value" id="${id}">—</td>`}
-prizeRows.insertAdjacentHTML('beforeend',`<tr><td><strong>Šestica (6)</strong></td><td class="num">1 : ${fmt(M,0)}</td>${moneyCell('grandBefore')}${moneyCell('grandAfter')}${moneyCell('grandEV')}</tr>`);
-names.forEach((name,i)=>{let tr=document.createElement('tr');tr.innerHTML=`<td>${name}</td><td class="num">1 : ${fmt(1/probs[i+1],0)}</td>${moneyCell('prizePool'+i)}${moneyCell('prizeAfter'+i)}${moneyCell('prizeEV'+i)}`;prizeRows.append(tr)});
-// Distribution of other winning combinations conditional on this ticket being a winner.
-// Binomial PMF recursively, with a stopping point far beyond the expected count.
-function distribution(n){const p=1/M;let mass=Math.pow(1-p,n),out=[];for(let k=0;k<=Math.min(n,100);k++){out.push(mass);if(k===n)break;mass*=((n-k)/(k+1))*p/(1-p)}return out}
-function update(){let tickets=+$('tickets').value, mine=+$('mine').value, carry=+$('carry').value, price=0.60,tax=$('tax').checked;
-const collectedJackpot=carry+(tickets*0.60/(1+TICKET_TAX_RATE))*PRIZE_FUND_RATE*0.31;
-// The guaranteed amount applies if Six is won; it is not part of the actual carryover.
-const jackpot=Math.max(400000,collectedJackpot);
-$('ticketsLabel').textContent=fmt(tickets,0);$('mineLabel').textContent=fmt(mine,0);$('carryLabel').textContent=fmt(carry,0)+' €';$('computedJackpotA').textContent=fmt(jackpot,2)+' €'+(collectedJackpot<400000?' (garantirano ob zadetku)':'');
-[['ticketsB','tickets',tickets],['carryB','carry',carry],['mineB','mine',mine]].forEach(([mirror,primary,value])=>{if($(mirror).value!==String(value))$(mirror).value=value});
-$('ticketsLabelB').textContent=fmt(tickets,0);$('mineLabelB').textContent=fmt(mine,0);$('carryLabelB').textContent=fmt(carry,0)+' €';$('computedJackpotB').textContent=fmt(jackpot,2)+' €'+(collectedJackpot<400000?' (garantirano ob zadetku)':'');
-[['ticketsC',tickets],['carryC',carry],['mineC',mine]].forEach(([id,value])=>{if($(id).value!==String(value))$(id).value=value});
-$('ticketsLabelC').textContent=fmt(tickets,0);$('mineLabelC').textContent=fmt(mine,0);$('carryLabelC').textContent=fmt(carry,0)+' €';$('computedJackpotC').textContent=fmt(jackpot,2)+' €'+(collectedJackpot<400000?' (garantirano ob zadetku)':'');
-[['ticketsD',tickets],['carryD',carry],['mineD',mine],['ticketsDFund',tickets],['carryDFund',carry],['mineDFund',mine]].forEach(([id,value])=>{if($(id).value!==String(value))$(id).value=value});
-$('ticketsLabelDFund').textContent=fmt(tickets,0);$('mineLabelDFund').textContent=fmt(mine,0);$('carryLabelDFund').textContent=fmt(carry,0)+' €';$('computedJackpotDFund').textContent=fmt(jackpot,2)+' €'+(collectedJackpot<400000?' (garantirano ob zadetku)':'');$('ticketsLabelD').textContent=fmt(tickets,0);$('mineLabelD').textContent=fmt(mine,0);$('carryLabelD').textContent=fmt(carry,0)+' €';$('computedJackpotD').textContent=fmt(jackpot,2)+' €'+(collectedJackpot<400000?' (garantirano ob zadetku)':'');
-['taxB','taxC','taxD','taxFund'].forEach(id=>$(id).checked=tax);
-let dist=distribution(Math.max(0,tickets-mine));const d0=dist[0]||0,d1=dist[1]||0,d2=dist[2]||0;const share=1-d0;
-$('sharePct').textContent=fmt(100*share)+' %';
-let shareFactor=0, sixGross=0,sixNet=0;
-for(let k=0;k<dist.length;k++){const portion=jackpot/(k+1),mass=dist[k];shareFactor+=mass/(k+1);sixGross+=mass*portion;sixNet+=mass*(tax&&portion>=300?portion*.85:portion)}
-$('sharePart').textContent=fmt(shareFactor*100)+' %';
-let data=[['Samo tvoja dobitna kombinacija',d0],['Skupaj 2 dobitni kombinaciji',d1],['Skupaj 3 dobitne kombinacije',d2],['4 ali več dobitnih kombinacij',Math.max(0,1-d0-d1-d2)]];
-$('sharingBars').innerHTML=data.map(([label,v])=>`<div class="barrow"><div class="barlabel"><span>${label}</span><b>${fmt(v*100)} %</b></div><div class="bartrack"><div class="barfill" style="width:${Math.min(100,Math.max(0,v*100))}%"></div></div></div>`).join('');
-$('sharingText').textContent='Če tvoja kombinacija zadene Šestico, je ob navedenem številu vplačanih kombinacij pričakovani delež nagradnega sklada '+fmt(shareFactor*100)+' % oziroma '+fmt(sixGross)+' € pred davkom. To je povprečje čez možne delitve, ne zagotovljen znesek.';
-$('grandBefore').textContent=fmt(jackpot)+' €';
-$('grandAfter').textContent=fmt(tax?sixNet:sixGross)+' €';$('taxColumnHeading').textContent='Povprečen dobitek '+(tax?'po davku':'pred davkom');
-$('grandEV').textContent=fmt((tax?sixNet:sixGross)/M,9)+' €';
-// Official rules art. 6 and 15: net wagers and category shares.
-// Conditional sharing estimates for each non-fixed category; independent of taxes and carried amounts.
-for(let i=0;i<6;i++){
-  const comp=conditionalCompetition(i+1,tickets,mine);
-  const avgOthers=comp.mean;
-  const divided=1-comp.pNone;
-  const avgFraction=categoryEstimate(1,comp,false).gross;
-  $('otherShareChance'+i).textContent=fmt(divided*100,4)+' %';
-  $('otherShareCount'+i).textContent=fmt(avgOthers,2);
-  $('otherShareFraction'+i).textContent=fmt(avgFraction*100,4)+' %';
-  $('otherShareNote'+i).textContent='Če tvoja kombinacija zadene '+carryNames[i]+', je ocenjena verjetnost delitve '+fmt(divided*100,2)+' %. Upoštevamo '+fmt(comp.ownOthers,0)+' tvojih drugih različnih kombinacij in '+fmt(comp.outsiders,0)+' tujih kombinacij. Povprečni delež sklada pred davkom znaša približno '+fmt(avgFraction*100,4)+' %. Dejanske številke tvojih kombinacij niso znane, zato gre za statistično oceno.';
-}
-const netWagers=tickets*0.60/(1+TICKET_TAX_RATE);
-const baseFund=netWagers*PRIZE_FUND_RATE;
-let other=0;
-for(let i=0;i<7;i++){
-  if(i<6){$('lowerCarryLabel'+i).textContent=fmt(readCarry(i),0)+' €';}
-  const pool=i===6?1.2:baseFund*allocations[i]+readCarry(i);
-  const comp=i===6?null:conditionalCompetition(i+1,tickets,mine);
-  const category=i===6?{gross:1.2,after:1.2}:categoryEstimate(pool,comp,tax);
-  const contrib=probs[i+1]*category.after;
-  other+=contrib;
-  $('prizePool'+i).textContent=i===6?'1,20 € (fiksno)':fmt(pool)+' € (sklad)';
-  $('prizeAfter'+i).textContent=fmt(category.after)+' €';
-  $('prizeEV'+i).textContent=fmt(contrib,9)+' €';
-}
-let ev=(tax?sixNet:sixGross)/M+other,roi=(ev/price-1)*100,investment=mine*price,returns=mine*ev,profit=returns-investment;
-
-// Decomposition of the paid ticket price: VAT-like ticket tax, prize funds and remainder.
-const ticketTaxShare=TICKET_TAX_RATE/(1+TICKET_TAX_RATE);
-const fundShare=PRIZE_FUND_RATE/(1+TICKET_TAX_RATE);
-const remainder=1-ticketTaxShare-fundShare;
-const paidPrice=0.60; // Fiksna cena ene kombinacije osnovnega Lota
-const returnRatio=ev/price;
-$('fundShare').textContent=fmt(fundShare*100)+' %';
-$('fundCents').textContent=fmt(paidPrice*fundShare*100,2)+' centa';
-$('returnCents').textContent=fmt(ev*100,2)+' centa';
-$('returnPriceLabel').textContent=fmt(price,2)+' €';
-$('returnResultLabel').textContent=roi<0?'Pričakovana izguba glede na vplačilo':'Pričakovani donos glede na vplačilo';
-$('roiCents').textContent=(ev-price<0?'V povprečju izgubiš ':'V povprečju pridobiš ')+fmt(Math.abs(ev-price)*100,2)+' centa na kombinacijo.';
-$('modelReturnShare').textContent=fmt(returnRatio*100)+' %';
-$('compareRoi').textContent=(roi>=0?'+':'')+fmt(roi)+' %';
-$('compareRoi').className='big '+(roi<0?'negative':'positive');
-[['ticketTaxPct','ticketTaxBar',ticketTaxShare],['fundPct','fundBar',fundShare],['remainingPct','remainingBar',remainder]].forEach(([label,bar,v])=>{$(label).textContent=fmt(v*100)+' %';$(bar).style.width=(v*100)+'%'});
-$('costOne').textContent=fmt(paidPrice)+' €';
-$('fundOne').textContent=fmt(paidPrice*fundShare,4)+' €';
-$('allPaid').textContent=fmt(tickets*paidPrice)+' €';
-$('allFund').textContent=fmt(tickets*paidPrice*fundShare)+' €';
-$('returnOne').textContent=fmt(ev,9)+' €';
-$('roiText').textContent=(roi>=0?'+':'')+fmt(roi)+' %';
-$('comparisonNote').textContent='Izplačila vključujejo tudi morebitne prenose in garantirano Šestico ob zadetku; zato niso enaka samo skladom iz novih vplačil.';
-$('prizeTotalEV').textContent=fmt(ev,9)+' €';$('prizeMineCount').textContent=fmt(mine,0);$('prizeAllEV').textContent=fmt(returns,2)+' €';$('roi').textContent=(roi>0?'+':'')+fmt(roi)+' %';$('roi').className='big '+(roi<0?'negative':'positive');
-$('ev').textContent=fmt(ev,9)+' €';$('mineChance').textContent=fmt(mine/M*100,9)+' %';$('investment').textContent=fmt(investment)+' €';$('returns').textContent=fmt(returns)+' €';$('netResult').textContent=(profit>0?'+':'')+fmt(profit)+' €';$('netResult').className='big '+(profit<0?'negative':'positive');$('winShare').textContent=fmt(tax?sixNet:sixGross)+' €';$('winShareLabel').textContent='Pričakovana Šestica ob zadetku ('+(tax?'po davku':'pred davkom')+')';$('investBarLabel').textContent=fmt(investment)+' €';$('returnBarLabel').textContent=fmt(returns)+' €';$('returnBar').style.width=Math.min(100,Math.max(0,100*returns/investment))+'%';
-}
-// Every slider showing the total follows one shared set of limits and validation.
-// Changing own combinations changes the total by the same amount: other players'
-// tickets are not replaced. The maximum is 10 million total tickets.
-const TOTAL_IDS=['tickets','ticketsB','ticketsC','ticketsD','ticketsDFund'];
-const TOTAL_MIN=100000, TOTAL_MAX=10000000;
-const DEFAULT_TOTAL=1000000, DEFAULT_MINE=1;
-let previousMine=DEFAULT_MINE;
-function normalizeTotal(value){
- const x=Number(value);
- return Math.max(TOTAL_MIN,Math.min(TOTAL_MAX,Number.isFinite(x)?Math.round(x):DEFAULT_TOTAL,));
-}
-function setTotal(total){
- const value=Math.max(Number($('mine').value),normalizeTotal(total));
- TOTAL_IDS.forEach(id=>{const slider=$(id);slider.min=String(TOTAL_MIN);slider.max=String(TOTAL_MAX);slider.step='1';slider.value=String(value)});
- update();
-}
-function changeMine(next){
- const parsed=Number(next);
- const wanted=Math.max(1,Math.min(1000,Number.isFinite(parsed)?Math.round(parsed):DEFAULT_MINE));
- const total=Number($('tickets').value);
- const nextTotal=Math.min(TOTAL_MAX,Math.max(TOTAL_MIN,wanted,total+(wanted-previousMine)));
- $('mine').value=String(wanted);
- previousMine=wanted;
- setTotal(nextTotal);
-}
-$('mine').addEventListener('input',()=>changeMine($('mine').value));
-$('tickets').addEventListener('input',()=>setTotal($('tickets').value));
-['carry','tax'].forEach(id=>$(id).addEventListener('input',update));
-carryNames.forEach((_,i)=>{
-  $('lowerCarrySlider'+i).addEventListener('input',()=>{
-    $('lowerCarry'+i).value=$('lowerCarrySlider'+i).value;
-    update();
-  });
-  $('lowerCarry'+i).addEventListener('input',()=>{
-    const value=readCarry(i);
-    $('lowerCarrySlider'+i).value=Math.min(500000,value);
-    update();
-  });
-  $('lowerCarry'+i).addEventListener('blur',()=>{
-    const valid=readCarry(i);
-    $('lowerCarry'+i).value=String(valid).replace('.',',');
-    update();
-  });
-});
-[['ticketsC','tickets'],['carryC','carry'],['mineC','mine']].forEach(([mirror,primary])=>$(mirror).addEventListener('input',()=>{if(primary==='mine')changeMine($(mirror).value);else if(primary==='tickets')setTotal($(mirror).value);else{$(primary).value=$(mirror).value;update()}}));
-[['ticketsB','tickets'],['carryB','carry'],['mineB','mine']].forEach(([mirror,primary])=>$(mirror).addEventListener('input',()=>{if(primary==='mine')changeMine($(mirror).value);else if(primary==='tickets')setTotal($(mirror).value);else{$(primary).value=$(mirror).value;update()}}));
-[['ticketsD','tickets'],['carryD','carry'],['mineD','mine'],['ticketsDFund','tickets'],['carryDFund','carry'],['mineDFund','mine']].forEach(([mirror,primary])=>$(mirror).addEventListener('input',()=>{if(primary==='mine')changeMine($(mirror).value);else if(primary==='tickets')setTotal($(mirror).value);else{$(primary).value=$(mirror).value;update()}}));
-['taxB','taxC','taxD','taxFund'].forEach(id=>$(id).addEventListener('change',()=>{$('tax').checked=$(id).checked;update()}));
-document.querySelectorAll('.reset-control').forEach(btn=>btn.addEventListener('click',()=>{$('mine').value=DEFAULT_MINE;previousMine=DEFAULT_MINE;TOTAL_IDS.forEach(id=>{const slider=$(id);slider.min=String(TOTAL_MIN);slider.max=String(TOTAL_MAX);slider.step='1';slider.value=String(DEFAULT_TOTAL)});$('carry').value=800000;$('tax').checked=true;carryNames.forEach((_,i)=>{lastValidCarry[i]=0;$('lowerCarry'+i).value='0';$('lowerCarrySlider'+i).value='0'});document.querySelectorAll('details').forEach(panel=>{panel.open=false});document.querySelectorAll('.info-wrap.is-open').forEach(w=>{w.classList.remove('is-open');const b=w.querySelector('.info-trigger');if(b)b.setAttribute('aria-expanded','false')});const popup=document.getElementById('floatingTableHelp');if(popup){popup.classList.remove('is-visible');popup.style.display='none'}update()}));update();
-</script><script>
-// Tooltip buttons work with mouse, keyboard and touch, and close on outside tap / Escape.
-document.querySelectorAll('.info-trigger').forEach(btn=>{
- btn.addEventListener('click',event=>{
-  event.preventDefault();event.stopPropagation();const wrap=btn.closest('.info-wrap');const open=!wrap.classList.contains('is-open');
-  document.querySelectorAll('.info-wrap.is-open').forEach(w=>{w.classList.remove('is-open');w.querySelector('button').setAttribute('aria-expanded','false')});
-  wrap.classList.toggle('is-open',open);btn.setAttribute('aria-expanded',String(open));
- });
-});
-function closeInfo(){document.querySelectorAll('.info-wrap.is-open').forEach(w=>{w.classList.remove('is-open');w.querySelector('button').setAttribute('aria-expanded','false')})}
-document.addEventListener('click',e=>{if(!e.target.closest('.info-wrap'))closeInfo()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeInfo()});
-</script><script>
-// Portal tooltip: position independently of the horizontally scrolling table.
-(()=>{
- const tips=document.querySelectorAll('.detailed-table .info-trigger');
- const overlay=document.createElement('div');overlay.id='floatingTableHelp';overlay.setAttribute('role','tooltip');document.body.appendChild(overlay);
- let active=null;
- function place(btn){const r=btn.getBoundingClientRect();const wide=Math.min(420,innerWidth-28);const left=Math.max(14,Math.min(innerWidth-wide-14,r.left+r.width/2-wide/2));overlay.style.left=left+'px';if(innerWidth>760){overlay.style.bottom='auto';const height=overlay.offsetHeight||180;const above=r.top-height-12;overlay.style.top=(above>=10?above:Math.min(innerHeight-height-10,r.bottom+12))+'px'}}
- function show(btn){const bubble=btn.parentElement.querySelector('.info-bubble');if(!bubble)return;active=btn;overlay.textContent=bubble.textContent;overlay.classList.add('is-visible');place(btn)}
- function hide(){active=null;overlay.classList.remove('is-visible')}
- tips.forEach(btn=>{btn.addEventListener('mouseenter',()=>show(btn));btn.addEventListener('mouseleave',()=>{if(!btn.closest('.info-wrap').classList.contains('is-open'))hide()});btn.addEventListener('focus',()=>show(btn));btn.addEventListener('click',()=>{if(active===btn&&btn.getAttribute('aria-expanded')==='false')hide();else show(btn)})});
- document.addEventListener('click',e=>{if(!e.target.closest('.detailed-table .info-wrap'))hide()});document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});window.addEventListener('resize',()=>{if(active)place(active)});document.addEventListener('scroll',()=>{if(active)place(active)},true);
-})();
-</script><script id="mobile-safe-sliders-script">
-(function(){
-  const touch=window.matchMedia('(pointer: coarse)');
-  const states=[];
-  document.querySelectorAll('input[type="range"]').forEach((slider,i)=>{
-    const btn=document.createElement('button');
-    btn.type='button'; btn.className='mobile-slider-enable';
-    btn.textContent='↔ Uredi drsnik';
-    btn.setAttribute('aria-label','Omogoči premikanje drsnika: '+(slider.getAttribute('aria-label')||document.querySelector('label[for="'+slider.id+'"]')?.textContent.trim()||'nastavitev'));
-    slider.insertAdjacentElement('afterend',btn);
-    const item={slider,btn,active:false};states.push(item);
-    function lock(){item.active=false;slider.classList.remove('touch-slider-active');slider.classList.add('touch-slider-locked');btn.classList.remove('is-active');btn.textContent='↔ Uredi drsnik';}
-    function unlock(){states.forEach(x=>{if(x!==item&&x.active){x.active=false;x.slider.classList.add('touch-slider-locked');x.slider.classList.remove('touch-slider-active');x.btn.classList.remove('is-active');x.btn.textContent='↔ Uredi drsnik'}});item.active=true;slider.classList.remove('touch-slider-locked');slider.classList.add('touch-slider-active');btn.classList.add('is-active');btn.textContent='Povleci vodoravno';}
-    btn.addEventListener('click',()=>{if(!touch.matches)return; if(item.active)lock();else unlock();});
-    slider.addEventListener('pointerup',e=>{if(touch.matches&&item.active&&e.pointerType!=='mouse')setTimeout(lock,100)});
-    slider.addEventListener('pointercancel',()=>{if(touch.matches&&item.active)lock()});
-    slider.addEventListener('touchend',()=>{if(touch.matches&&item.active)setTimeout(lock,130)},{passive:true});
-    item.lock=lock;
-    if(touch.matches) lock();
-  });
-  touch.addEventListener('change',()=>{states.forEach(x=>{if(touch.matches)x.lock();else{x.slider.classList.remove('touch-slider-locked','touch-slider-active');x.btn.classList.remove('is-active')}})});
-  document.querySelectorAll('.reset-control').forEach(btn=>btn.addEventListener('click',()=>states.forEach(x=>x.lock())));
-})();
-</script></body></html>
+<style>
+footer{background:var(--ox);color:#f0e4e6;padding-block:32px;font-size:15px}
+footer div{max-width:760px;margin:0 auto}
+footer a{color:#fff}
+</style>
+<footer class="band"><div>Vztrajnost ideologij · slovenski prevod · <a href="#uvod">Nazaj na začetek</a></div></footer>
+</body>
+</html>
